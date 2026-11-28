@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "61128.1.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.16/yeojoaphoto-61128.1.16.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.16/yeojoaphoto-61128.1.16.apk",
-  "sha256": "ccdaa5a1ce84204e26e265b2bfbd32a10cea0788099ef8d6f6e16b8a12c8b064",
+  "versionCode": 18,
+  "versionName": "61128.1.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.17/yeojoaphoto-61128.1.17.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.17/yeojoaphoto-61128.1.17.apk",
+  "sha256": "c7e464136dc2a601105d93e160518783f258415b0eb6f7fd46f11d52d7a750ff",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.16: 턱 이음매·흐림 수정(모양 조절 한 번에 선명하게), 이마 게이지 강화",
-  "size": 24843346
+  "notes": "1.17: 얼굴 점 478개(정밀 인식, 옆얼굴 대응), 화사함 경계선 없앰·피부결 살림, 속눈썹 실제 눈선에 맞춤+5가지 스타일(자연·또렷·고양이·인형·풍성), 이마·광대·턱·얼굴/머리크기 윤곽 보정 정확도 개선",
+  "size": 43370888
 }
