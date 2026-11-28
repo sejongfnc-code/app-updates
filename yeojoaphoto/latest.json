@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "61128.1.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.11/yeojoaphoto-61128.1.11.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.11/yeojoaphoto-61128.1.11.apk",
-  "sha256": "6678eea0378a608f92bf4647e553abf2bbe441d029e8d7f225d5debb9c426790",
+  "versionCode": 13,
+  "versionName": "61128.1.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.12/yeojoaphoto-61128.1.12.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.12/yeojoaphoto-61128.1.12.apk",
+  "sha256": "38c338e0ad886104eb15a7fc5fcdb09d917a358a207274f7f224d1aa61c1ed69",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.11: 크게 보기 확대·이동 + 손 보정(밀기·복원·잡티·주름·되돌리기·붓 크기), 앱 이름 느좋심플포토앱",
-  "size": 24794194
+  "notes": "61128.1.12: 크게 보기 붓 추가(다크서클·치아 미백·피부 밝게·잔머리 정리·비교), 앨범 이름 느좋심플포토앱",
+  "size": 24810578
 }
