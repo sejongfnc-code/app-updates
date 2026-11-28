@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "61128.1.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.6/yeojoaphoto-61128.1.6.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.6/yeojoaphoto-61128.1.6.apk",
-  "sha256": "aee33bea870b90fd5fca6e88ca312c9e6e42695f5ad080757659f3bdef7631ea",
+  "versionCode": 9,
+  "versionName": "61128.1.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.8/yeojoaphoto-61128.1.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.8/yeojoaphoto-61128.1.8.apk",
+  "sha256": "74fa5a996bf6379ebabb498fe0bfa8d02676c4e6a07718448fcecb00dab32cc8",
   "package": "com.smh.yeojoaphoto",
-  "notes": "초심플 한 화면 숫자 버튼, 화사함 1~5, 남자 얼굴 뭉개짐 고침(깊은 주름만 정리)",
-  "size": 21403766
+  "notes": "61128.1.8: 사진 더 크게·사진 위 글자 없앰·새 디자인(Pretendard), 턱 길이·턱넓이·얼굴크기, 속눈썹 10가지, 앱 안 카메라",
+  "size": 24760474
 }
