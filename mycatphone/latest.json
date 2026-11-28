@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "61111.10.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.10.0/mycatphone-61111.10.0.apk",
-  "sha256": "0492249bcab13afb75e2278077342ab772537a206293fe0b917ede4c032b7093",
-  "notes": "새 기능 '스크린펫': 우리 아이 정보·설정에서 켜고 아이별로 사진을 넣으면, 폰 안에서 아이만 오려 홈 화면과 다른 앱 위를 작게 걸어 다녀요(걷기·멈춤·앉기·좌우 돌기·깡충, 두 마리면 다가가 톡 치고 쫓고 나란히 쉬기). 꾹 눌러 옮길 수 있고, 잠금화면·화면 꺼짐에는 안 나와요. 자동 통화 '잠시 끄기' 중 보고창 기록이 20초마다 쌓이던 것을 줄였어요. 폰 음량·무음은 바꾸지 않아요.",
-  "size": 46056267
+  "versionCode": 73,
+  "versionName": "61111.10.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.10.1/mycatphone-61111.10.1.apk",
+  "sha256": "6dfd31f390880552cebaca39fddb69cdcad694107e8201cdf9af2ad00aa305ff",
+  "notes": "자동 영상통화 규칙을 바꿨어요. 주인이 집에 있으면(기존 집 와이파이 신호 그대로) 자동 통화를 걸지 않아요. 예약 시각이 와도 건너뛰고, 이미 걸린 통화는 끊지 않아요. 주인이 나가 있을 때만, 펫이 카메라에 보일 때 하루 2~4번 걸어요. 간격은 21시 기준이 아니라 부재 중에 나누고, 외출이 확인되면 1~2시간 뒤에 첫 칸을 잡아요(그날 처음 놀이를 켠 뒤 1시간 안은 기존처럼 걸지 않음). 펫이 안 보이면 강제 통화는 없어요. 폰 음량·무음은 바꾸지 않아요.",
+  "size": 46056281
 }
