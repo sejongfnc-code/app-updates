@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "61128.1.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.10/yeojoaphoto-61128.1.10.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.10/yeojoaphoto-61128.1.10.apk",
-  "sha256": "9fdcd304e237c97ed35f266009a103e6b935e0187b3f340b4ad40d43360b5ece",
+  "versionCode": 12,
+  "versionName": "61128.1.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.11/yeojoaphoto-61128.1.11.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.11/yeojoaphoto-61128.1.11.apk",
+  "sha256": "6678eea0378a608f92bf4647e553abf2bbe441d029e8d7f225d5debb9c426790",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.10: 젤리 타일 + 누른 타일 아래 게이지(끄는 동안 바로 보임), 화사함 0~5(0=원본), 눈매·속눈썹 0~5, 나머지 -5~+5, 크게 보기",
-  "size": 24760478
+  "notes": "61128.1.11: 크게 보기 확대·이동 + 손 보정(밀기·복원·잡티·주름·되돌리기·붓 크기), 앱 이름 느좋심플포토앱",
+  "size": 24794194
 }
