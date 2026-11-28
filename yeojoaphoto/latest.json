@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "61128.1.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.9/yeojoaphoto-61128.1.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.9/yeojoaphoto-61128.1.9.apk",
-  "sha256": "bef7aeea7a0c2a5251bcff21537b719f7711b474cbd8d4d6125d604baefbcd1a",
+  "versionCode": 11,
+  "versionName": "61128.1.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.10/yeojoaphoto-61128.1.10.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.10/yeojoaphoto-61128.1.10.apk",
+  "sha256": "9fdcd304e237c97ed35f266009a103e6b935e0187b3f340b4ad40d43360b5ece",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.9: 사진 더 크게, 사진 아래 숫자 한 줄(-5~+5) + 부위 타일, 모든 부위 -5~+5, 눈매 10가지, 크게 보기",
-  "size": 24760474
+  "notes": "61128.1.10: 젤리 타일 + 누른 타일 아래 게이지(끄는 동안 바로 보임), 화사함 0~5(0=원본), 눈매·속눈썹 0~5, 나머지 -5~+5, 크게 보기",
+  "size": 24760478
 }
