@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "61128.1.15",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.15/yeojoaphoto-61128.1.15.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.15/yeojoaphoto-61128.1.15.apk",
-  "sha256": "9e5b6a843f7b3e9a7123e362a3b43721e037d12e79759d10fd1e921f8b1022cb",
+  "versionCode": 17,
+  "versionName": "61128.1.16",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.16/yeojoaphoto-61128.1.16.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.16/yeojoaphoto-61128.1.16.apk",
+  "sha256": "ccdaa5a1ce84204e26e265b2bfbd32a10cea0788099ef8d6f6e16b8a12c8b064",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.15: 화사함에 자동 치아 미백 (입 벌려 이가 보일 때만)",
+  "notes": "61128.1.16: 턱 이음매·흐림 수정(모양 조절 한 번에 선명하게), 이마 게이지 강화",
   "size": 24843346
 }
