@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "61128.1.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.8/yeojoaphoto-61128.1.8.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.8/yeojoaphoto-61128.1.8.apk",
-  "sha256": "74fa5a996bf6379ebabb498fe0bfa8d02676c4e6a07718448fcecb00dab32cc8",
+  "versionCode": 10,
+  "versionName": "61128.1.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.9/yeojoaphoto-61128.1.9.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.9/yeojoaphoto-61128.1.9.apk",
+  "sha256": "bef7aeea7a0c2a5251bcff21537b719f7711b474cbd8d4d6125d604baefbcd1a",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.8: 사진 더 크게·사진 위 글자 없앰·새 디자인(Pretendard), 턱 길이·턱넓이·얼굴크기, 속눈썹 10가지, 앱 안 카메라",
+  "notes": "61128.1.9: 사진 더 크게, 사진 아래 숫자 한 줄(-5~+5) + 부위 타일, 모든 부위 -5~+5, 눈매 10가지, 크게 보기",
   "size": 24760474
 }
