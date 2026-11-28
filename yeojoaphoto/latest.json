@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "61128.1.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.14/yeojoaphoto-61128.1.14.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.14/yeojoaphoto-61128.1.14.apk",
-  "sha256": "9ff970551cd85ffadf513b3cd96e1fdb690ad0534a2298e0455a767a41612a7f",
+  "versionCode": 16,
+  "versionName": "61128.1.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.15/yeojoaphoto-61128.1.15.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.15/yeojoaphoto-61128.1.15.apk",
+  "sha256": "9e5b6a843f7b3e9a7123e362a3b43721e037d12e79759d10fd1e921f8b1022cb",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.14: 얼굴크기·머리크기 나눔, 속눈썹 단계 뚜렷, 붓 크기 버튼·지우개·적용 아래 줄, 애교살 붓, 업데이트 고침(확인 버튼·설치 허용 안내·오류 표시)",
-  "size": 24826962
+  "notes": "61128.1.15: 화사함에 자동 치아 미백 (입 벌려 이가 보일 때만)",
+  "size": 24843346
 }
