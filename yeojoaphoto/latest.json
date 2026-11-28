@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "61128.1.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.12/yeojoaphoto-61128.1.12.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.12/yeojoaphoto-61128.1.12.apk",
-  "sha256": "38c338e0ad886104eb15a7fc5fcdb09d917a358a207274f7f224d1aa61c1ed69",
+  "versionCode": 14,
+  "versionName": "61128.1.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.13/yeojoaphoto-61128.1.13.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.13/yeojoaphoto-61128.1.13.apk",
+  "sha256": "e1db1432d7d9b260b07b01ed94142dc07efd01dc0144bd970e6696ae5e83e8cf",
   "package": "com.smh.yeojoaphoto",
-  "notes": "61128.1.12: 크게 보기 붓 추가(다크서클·치아 미백·피부 밝게·잔머리 정리·비교), 앨범 이름 느좋심플포토앱",
+  "notes": "61128.1.13: 크게 보기 도구줄 항상 표시, 밀기 약하고 넓게, 붓별 세기 1~5, 잡티 한 번에 지우기, 붓 크기 게이지+미리보기, 적용 버튼·나갈 때 확인, 자동 백업 불러오기",
   "size": 24810578
 }
