@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "61010.49.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.49.1/newstyle-61010.49.1.apk",
-  "sha256": "def1b2ccc1b247f1544203a090000683b6f7969b35712a8783ddcfa038f95909",
-  "notes": "막는 글자 목록 오타 수정 · 원본 앱 업데이트 재개",
-  "size": 3231135
+  "versionCode": 128,
+  "versionName": "61010.50.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.0/newstyle-61010.50.0.apk",
+  "sha256": "53f20c04bb86c6e95e69c55d850da6d2ddbfa3cc84f46eb82a643643198c8548",
+  "notes": "아래 줄 DEL·줄바꿈 키 확대, 모음 칸 폭 조절 게이지, 막는 글자 낒·됮 추가",
+  "size": 3231483
 }
