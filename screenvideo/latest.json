@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "61129.0.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.1/screenvideo-61129.0.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.1/screenvideo-61129.0.1.apk",
+  "sha256": "ea14cae23a19a8bfd188aab6fe9569ff2405ef494f4e78dfd5a05ec61d49b6af",
+  "package": "com.smh.screenvideo",
+  "notes": "화면녹화 첫 버전 61129.0.1 (원본 프로토타입): 화면 녹화(1080P/4K), 폰 소리·마이크, 3초 카운트다운, 일시정지, 떠다니는 풍선, 동영상 목록, 결과 화면, 자르기·이어붙이기, 설정",
+  "size": 10488277
+}
