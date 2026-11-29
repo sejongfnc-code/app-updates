@@ -1,10 +1,10 @@
 {
-  "versionCode": 1,
-  "versionName": "61129.0.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.1/screenvideo-61129.0.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.1/screenvideo-61129.0.1.apk",
-  "sha256": "ea14cae23a19a8bfd188aab6fe9569ff2405ef494f4e78dfd5a05ec61d49b6af",
+  "versionCode": 2,
+  "versionName": "61129.0.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.2/screenvideo-61129.0.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.0.2/screenvideo-61129.0.2.apk",
+  "sha256": "8a53a2996732e0fa55f84483360878a3ee619d96a49b5c15757c1aa994695ab0",
   "package": "com.smh.screenvideo",
-  "notes": "화면녹화 첫 버전 61129.0.1 (원본 프로토타입): 화면 녹화(1080P/4K), 폰 소리·마이크, 3초 카운트다운, 일시정지, 떠다니는 풍선, 동영상 목록, 결과 화면, 자르기·이어붙이기, 설정",
-  "size": 10488277
+  "notes": "공유 창에서 '앱 하나 공유' 건너뛰기(안드로이드 14 이상) · 설정 화면 새 디자인 · 알림을 펼치면 큰 버튼(녹화·홈·닫기 / 일시정지·정지·홈) · 풍선 더 작게, 0.3초 길게 눌러 옮기기 · 평생판 화질 1080P/2K/4K",
+  "size": 10499093
 }
