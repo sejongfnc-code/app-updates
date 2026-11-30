@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "26.0.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/translator-mark2-v26.0.1/translator-26.0.1.apk",
-  "sha256": "e8c34b10d9e7ab60ec06b311e99375ab93752b9f5d4cac8f45824583fd2d8d3a",
-  "notes": "26.0.1",
-  "size": 25173291
+  "versionCode": 19,
+  "versionName": "26.1.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/translator-mark2-v26.1.0/translator-26.1.0.apk",
+  "sha256": "f1b202f27df1059961bdf80b0b52124b3e530002babc55793c014cc461d818da",
+  "notes": "26.1.0",
+  "size": 25189843
 }
