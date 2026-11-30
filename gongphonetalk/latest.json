@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "61128.5.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.5.0/gongphonetalk-61128.5.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.5.0/gongphonetalk-61128.5.0.apk",
-  "sha256": "4c2f5031ecf793ba38d21d67836d0094058b8f5379d820a0ee71579a05160e9d",
+  "versionCode": 7,
+  "versionName": "61128.6.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.6.0/gongphonetalk-61128.6.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.6.0/gongphonetalk-61128.6.0.apk",
+  "sha256": "d7bf38fb8c766baa965f3d33df38c6adf942ed84f4b9e2e937d74cd4a5e3e7d0",
   "package": "com.smh.gongphonetalk",
-  "notes": "QR 닫기를 누르면 위쪽에 작은 QR만 남고, 원래 자리에 닷지스튜디오 앱 소개가 뜹니다. 작은 QR을 누르면 다시 커집니다.",
-  "size": 3591573
+  "notes": "61128.6.0: 15개 언어, 채팅에서 사진·영상·음성 주고받기, 홍보 자리 비우기",
+  "size": 3622525
 }
