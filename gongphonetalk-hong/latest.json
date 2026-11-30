@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "61128.7.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.7.0/gongphonetalk-hong-61128.7.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.7.0/gongphonetalk-hong-61128.7.0.apk",
-  "sha256": "bb2c56821b79570aec39032ef64efb79236d4b9ecb1d230f21a755a78bdbce75",
+  "versionCode": 9,
+  "versionName": "61128.8.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.0/gongphonetalk-hong-61128.8.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.0/gongphonetalk-hong-61128.8.0.apk",
+  "sha256": "76470348bef9eaf0cd678f48b95da3731c134f8ddd50e08450faae77bd786c2d",
   "package": "com.smh.gongphonetalk.hong",
-  "notes": "사진·영상·음성 한 번에 300MB까지. 파일을 1MB 청크로 암호화해 올리고 받으며, 끊기면 이어 받고 진행률을 보여 줍니다. 무료 앱이며 광고가 피곤하게 노출되지 않아요. 영상 광고는 소리 없이 시작하고 소리 듣기를 눌러야 소리가 납니다.",
-  "size": 3634057
+  "notes": "자료 전송 앱으로 화면 문구 정리(내 기기·연결 코드·주고받기). 기기 이름 동기화, 별명 바꾸기, 일반 파일 보내기·저장. 스토어는 라이트(기기 1대·30MB)+평생 업그레이드(여러 대·300MB). 시험판은 기능이 열려 있음.",
+  "size": 3839248
 }
