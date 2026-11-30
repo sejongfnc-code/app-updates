@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "61128.6.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.6.0/gongphonetalk-61128.6.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.6.0/gongphonetalk-61128.6.0.apk",
-  "sha256": "d7bf38fb8c766baa965f3d33df38c6adf942ed84f4b9e2e937d74cd4a5e3e7d0",
+  "versionCode": 8,
+  "versionName": "61128.7.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.7.0/gongphonetalk-61128.7.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.7.0/gongphonetalk-61128.7.0.apk",
+  "sha256": "a331136b107364d4bcf1dd475e8c30cbce1d127f81915c63edca004babe96607",
   "package": "com.smh.gongphonetalk",
-  "notes": "61128.6.0: 15개 언어, 채팅에서 사진·영상·음성 주고받기, 홍보 자리 비우기",
-  "size": 3622525
+  "notes": "사진·영상·음성 한 번에 300MB까지. 파일을 1MB 청크로 암호화해 올리고 받으며, 끊기면 이어 받고 진행률을 보여 줍니다. 무료 앱이며 광고가 피곤하게 노출되지 않아요. 영상 광고는 소리 없이 시작하고 소리 듣기를 눌러야 소리가 납니다.",
+  "size": 3634101
 }
