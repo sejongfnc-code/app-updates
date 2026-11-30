@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "61129.2.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-hong-v61129.2.0/screenvideo-hong-61129.2.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-hong-v61129.2.0/screenvideo-hong-61129.2.0.apk",
-  "sha256": "4e8b351dbee9c767646f6000b98773757a2df51ec9a0b35ffbe69383bd9be481",
+  "versionCode": 6,
+  "versionName": "61129.2.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-hong-v61129.2.1/screenvideo-hong-61129.2.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-hong-v61129.2.1/screenvideo-hong-61129.2.1.apk",
+  "sha256": "f489dbd0bb38f3ba03a2f7b9364b6c779c309a0d1ee1736955b2d584101abf0d",
   "package": "com.smh.screenvideo.hong",
-  "notes": "61129.2.0: 녹화 중 화면에 그리기, 얼굴 카메라, 흔들어서 멈추기, 멈춤 타이머, 터치 표시 안내 · 편집 탭 새 격자(움짤 GIF·속도·자막·배경음악·용량 줄이기·90° 돌리기) · 카운트다운 중 누르면 바로 녹화",
-  "size": 10913413
+  "notes": "61129.2.1: 앱 전체 글씨체를 닷지라운드로 바꿨어요 · 설정 맨 아래에 오픈소스 라이선스 추가",
+  "size": 11661682
 }
