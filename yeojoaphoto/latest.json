@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "61128.1.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.17/yeojoaphoto-61128.1.17.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.17/yeojoaphoto-61128.1.17.apk",
-  "sha256": "c7e464136dc2a601105d93e160518783f258415b0eb6f7fd46f11d52d7a750ff",
+  "versionCode": 19,
+  "versionName": "61128.1.18",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.18/yeojoaphoto-61128.1.18.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.18/yeojoaphoto-61128.1.18.apk",
+  "sha256": "6743cd3977fdf494f054306f384b00921e056307963cecba28600b5ff6ebae4e",
   "package": "com.smh.yeojoaphoto",
-  "notes": "1.17: 얼굴 점 478개(정밀 인식, 옆얼굴 대응), 화사함 경계선 없앰·피부결 살림, 속눈썹 실제 눈선에 맞춤+5가지 스타일(자연·또렷·고양이·인형·풍성), 이마·광대·턱·얼굴/머리크기 윤곽 보정 정확도 개선",
-  "size": 43370888
+  "notes": "1.18: 크게 보기에 ✂ 자르기 추가 (자유·1:1·3:4·9:16·4:5, 모서리 끌어 크기·안쪽 끌어 이동, 되돌리기·다시하기 됨, 자른 뒤에도 얼굴 보정 그대로)",
+  "size": 43403652
 }
