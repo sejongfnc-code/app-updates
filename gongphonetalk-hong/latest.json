@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "61128.8.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.0/gongphonetalk-hong-61128.8.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.0/gongphonetalk-hong-61128.8.0.apk",
-  "sha256": "76470348bef9eaf0cd678f48b95da3731c134f8ddd50e08450faae77bd786c2d",
+  "versionCode": 10,
+  "versionName": "61128.8.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.1/gongphonetalk-hong-61128.8.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.8.1/gongphonetalk-hong-61128.8.1.apk",
+  "sha256": "305d2b535146bbeae818c03d47229151cf1c8c55bafa98193ff8a51b4028a91c",
   "package": "com.smh.gongphonetalk.hong",
-  "notes": "자료 전송 앱으로 화면 문구 정리(내 기기·연결 코드·주고받기). 기기 이름 동기화, 별명 바꾸기, 일반 파일 보내기·저장. 스토어는 라이트(기기 1대·30MB)+평생 업그레이드(여러 대·300MB). 시험판은 기능이 열려 있음.",
-  "size": 3839248
+  "notes": "자사 홍보 칸: 라이트는 중 칸(image_lite, 폭/3.6), 평생 구매 후는 소 칸(image_paid, 폭/7.2, 숨기지 않음). 원본·홍판은 중 칸. 목록 json은 promo/gongphonetalk.json.",
+  "size": 3839100
 }
