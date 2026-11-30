@@ -1,0 +1,10 @@
+{
+  "versionCode": 6,
+  "versionName": "61128.5.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.5.0/gongphonetalk-hong-61128.5.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.5.0/gongphonetalk-hong-61128.5.0.apk",
+  "sha256": "1053242e66eedf3ccb46b2fd167a13ed5164f9be1dc74bb09565961bb56eb30e",
+  "package": "com.smh.gongphonetalk.hong",
+  "notes": "스토어버전 홍판. QR 닫기를 누르면 위쪽에 작은 QR만 남고, 원래 자리에 닷지스튜디오 앱 소개가 뜹니다. 패키지가 달라 이번만 직접 설치가 필요합니다.",
+  "size": 3591725
+}
