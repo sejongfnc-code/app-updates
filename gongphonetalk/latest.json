@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "61128.4.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.4.0/gongphonetalk-61128.4.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.4.0/gongphonetalk-61128.4.0.apk",
-  "sha256": "6a5e93ade09aca3cf7f25e039d320fb37f19e455c3a64df1c501dc0c58124cf1",
+  "versionCode": 6,
+  "versionName": "61128.5.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.5.0/gongphonetalk-61128.5.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.5.0/gongphonetalk-61128.5.0.apk",
+  "sha256": "4c2f5031ecf793ba38d21d67836d0094058b8f5379d820a0ee71579a05160e9d",
   "package": "com.smh.gongphonetalk",
-  "notes": "보고를 ntfy와 서버에 함께 보내고, 실패 이유를 남김. 앱 시작 때 버린 설치 세션 때문에 업데이트 창이 다시 안 뜨던 문제를 고침.",
-  "size": 3448413
+  "notes": "QR 닫기를 누르면 위쪽에 작은 QR만 남고, 원래 자리에 닷지스튜디오 앱 소개가 뜹니다. 작은 QR을 누르면 다시 커집니다.",
+  "size": 3591573
 }
