@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "61129.1.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.1.0/screenvideo-61129.1.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.1.0/screenvideo-61129.1.0.apk",
-  "sha256": "9edc811319ba5890726425974f44c3ed427d5a8bc1822f14c437ed15c047c061",
+  "versionCode": 4,
+  "versionName": "61129.1.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.1.1/screenvideo-61129.1.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/screenvideo-v61129.1.1/screenvideo-61129.1.1.apk",
+  "sha256": "be5bd1f710d10bf90afc31002c572a3701a7b52f0cb2d833726ab5cebd102444",
   "package": "com.smh.screenvideo",
-  "notes": "61129.1.0: 결과 화면 미리보기 전체화면, 화면 자르기, 모든 영상 두 번 누르기 ±10초·자동 재생, 이어붙이기 고를 때 미리보기, 풍선 바로 끌기·대기 중 작은 점·옮긴 자리 기억·녹화 중 숨김, 15개 언어",
-  "size": 10758657
+  "notes": "61129.1.1: 앱 이름 '화면영상저장 진화버전', 풍선 원래 크기로, 안 쓸 땐 오른쪽 위 작은 동그라미(누르면 다시 커짐, 5초 뒤 작아짐)",
+  "size": 10759953
 }
