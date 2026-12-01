@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "61111.10.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.10.4/mycatphonehong-61111.10.4.apk",
-  "sha256": "638b4882f30d5cea0f7e3ef40b962598f4dd8b46a41b7b2277cdb865d41816a8",
-  "notes": "놀이 화면이 Note9에서 바로 꺼지던 것을 고쳤어요. 외출 중 놀아주기·자동 통화 칸에서는 놀이 화면을 켜 둔 채 유지하고, 잠금화면 위에도 보이게 하며, 실제로 켜져 있을 때만 \"열림 성공\"을 남깁니다. 꺼지면 원인(화면 꺼짐·잠금·다른 앱 가림 등)을 진단에 남깁니다. 놀이 영상은 기본 목록 44개(슬로우 수족관 3개 제외 시 41개)를 캐시와 합쳐, 목록을 다 돌 때까지 최근 튼 것은 반복하지 않고 무작위로 고릅니다. 이 기억은 앱을 다시 켜도 유지됩니다. 자동 통화 규칙(하루 2~4회 랜덤, 집 신호 20분, 외출 후 첫 칸)과 폰 음량·무음은 그대로입니다.",
-  "size": 45973870
+  "versionCode": 77,
+  "versionName": "61111.10.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.10.5/mycatphonehong-61111.10.5.apk",
+  "sha256": "71ea9b4e8d06549aaff1a872d2f461c640a1a68aef2af65c467a2697bd4126d1",
+  "notes": "펫폰은 업데이트 파일을 받고 확인이 끝나면 지금 설치 안내 없이 바로 설치 창을 띄우고, 접근성 도우미가 업데이트/설치 버튼을 대신 누릅니다. 60초 무응답을 나중에 30분으로 치지 않습니다. 보안 잠금이 없고 화면이 켜져 있거나 놀이 화면이 떠 있으면 잠금으로만 막지 않습니다. 화면이 꺼져 있으면 켜서 설치합니다. 진단에 locked·secure·화면·놀이화면·설치 단계를 남깁니다. 주인폰 동작과 자동 통화 규칙, 놀이 화면 유지, 영상 무작위는 그대로입니다. 폰 음량·무음은 바꾸지 않습니다.",
+  "size": 45973861
 }
