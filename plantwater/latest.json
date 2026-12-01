@@ -1,8 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "15.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plantwater-v15.0.2/plantwater-15.0.2.apk",
-  "sha256": "94796c6a72580bd8d80f397464da2da63e3e1f03278e6cecd945d70f82a1fa54",
-  "notes": "새 업데이트 주소(sejongfnc-code/app-updates)",
-  "size": 18489117
-}
+{"versionCode": 3, "versionName": "61115.0.2", "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plantwater-v61115.0.2/plantwater-61115.0.2.apk", "sha256": "9199e03f96d8ec28b29d40722e9695a66791df22e4a1967c52f783f2b38b3cb4", "notes": "앱 이름이 식물 물주기 알리미로 바뀜. 무료 앱. 새 글꼴.", "size": 18885978}
