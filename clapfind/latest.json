@@ -1,8 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "15.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/clapfind-v15.0.2/clapfind-15.0.2.apk",
-  "sha256": "247c2ff25c355b9579110aae75a73c8e6358b8c1ad2bcda1908ea35c9aa5194f",
-  "notes": "새 업데이트 주소(sejongfnc-code/app-updates) · 설정 버튼 아래 고정",
-  "size": 692517
-}
+{"versionCode": 3, "versionName": "61115.1.0", "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/clapfind-v61115.1.0/clapfind-61115.1.0.apk", "sha256": "a827dbb4e8474ee4a3557363dc5760d870a5a4c004c6c36813ec874119e5f3d8", "notes": "무료 앱으로 바뀜. 박수 감도를 낮춰 짧고 큰 박수 두 번에만 반응. 새 글꼴.", "size": 1084294}
