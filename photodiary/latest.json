@@ -1,8 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "15.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/photodiary-v15.0.2/photodiary-15.0.2.apk",
-  "sha256": "8e7d6c4e781deba78c51e0d20b8cefff1ff10ce18f85634ad37b67362e333dde",
-  "notes": "새 업데이트 주소(sejongfnc-code/app-updates) · 주요 버튼 아래 고정(작은 폰·큰 글씨)",
-  "size": 3619612
-}
+{"versionCode": 3, "versionName": "61115.1.0", "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/photodiary-v61115.1.0/photodiary-61115.1.0.apk", "sha256": "9d1566f880a9c5f8ddd384e7e067aa4bc10c634b8b0bd88ebe27151ecbb03a2e", "notes": "무료 앱으로 바뀜. 새 글꼴. 다른 앱 소개 칸 추가.", "size": 4016445}
