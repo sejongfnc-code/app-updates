@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "61128.8.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.8.1/gongphonetalk-61128.8.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.8.1/gongphonetalk-61128.8.1.apk",
-  "sha256": "4f2f2160c65057dbba5a8a3eb6dfe6c3ff42d9ba740a69feaa3a1e014c059ee7",
+  "versionCode": 11,
+  "versionName": "61128.8.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.8.2/gongphonetalk-61128.8.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.8.2/gongphonetalk-61128.8.2.apk",
+  "sha256": "ca5b03fcb96e15c33bd28f931a976c4ce7017132ccba6bbb968830102e7b64f3",
   "package": "com.smh.gongphonetalk",
-  "notes": "자사 홍보 칸: 라이트는 중 칸(image_lite, 폭/3.6), 평생 구매 후는 소 칸(image_paid, 폭/7.2, 숨기지 않음). 원본·홍판은 중 칸. 목록 json은 promo/gongphonetalk.json.",
+  "notes": "Android 16(API 36) 대상에 맞춰 다시 빌드했습니다. 기능은 61128.8.1과 같습니다.",
   "size": 3839232
 }
