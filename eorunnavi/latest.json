@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "61202.0.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.18/eorunnavi-61202.0.18.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.18/eorunnavi-61202.0.18.apk",
-  "sha256": "893d086cb228764e39c3c468a178e93f609305e578d803bcef8105a4505dd72a",
+  "versionCode": 19,
+  "versionName": "61202.0.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.19/eorunnavi-61202.0.19.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.19/eorunnavi-61202.0.19.apk",
+  "sha256": "6990eb4681bf6625d6c4beb64fb4363274cbbebc7dc0ab03e6e9008d6c8dae43",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.18\n\n- 사극톤: 유턴이면 ‘차를 돌리거라’, 왼쪽 첫 알림(100m) ‘백 미터 전방에서 좌측으로 핸들을 틀거라’, 왼쪽이 다가올 때도 ‘곧 핸들을 틀라’라고 해요\n- 사극톤: 속도 줄이기·어린이보호구역·안내 시작·곧장·도착·걷기·버스 타고 내리기에도 주신 문구로 말해요\n- 충청도: 첫 알림 ‘앞에서 좌측이유 / 우측이유 / 유턴이유’, 유턴 ‘곧 유턴이유’, 지금 유턴 ‘이제틀어유’\n- 충청도: 카메라 ‘오메 카메라있어유’ / ‘카메라 벌금내것네’ / 후방 ‘오메 이번에는 뒤에서 찍어유’, 과속 ‘급하면 어제가지 그랬슈 무서워유 속도 줄여유’, 어린이보호구역 ‘애들댕기니께 찬찬히 가유’\n- 충청도: 앞에 사고 ‘앞에사고 났슈 조심해유’, 공사 ‘앞에 공사혀유 조심해유’, 길 벗어났을 때 ‘오메 지나쳤구먼 / 기다려유 금방 길차아드릴게유’\n- 충청도: 속도 줄이기·안내 시작·곧장·도착·걷기·버스 타고 내리기에도 주신 문구로 말해요\n- 다른 목소리, 성별·형님/누님, 무료도로 우선 / 고속도로 우선, 작은 모의주행은 그대로예요\n\n앱 가격: 미정",
-  "size": 18395853
+  "notes": "어르신내비 61202.0.19\n\n- 충청도: 사극 말투가 섞였던 여섯 문장을 충청도 말투로 바꿨어요 (같은 목소리 그대로)\n- 곧장 갈 때 ‘쭉 가유’, 가까워서 걸을 때 ‘다 왔으니께 걸어가유’, 버스 탈 때 ‘여기서 타면 되유’\n- 두 정거장 전 ‘두 정거장 뒤에 내리면 되유’, 다음 정거장 ‘다음에서 내리면 되유’, 지금 내릴 때 ‘이제 내려유’\n- 나머지 충청도 문장, 사극톤, 다른 목소리, 지도·모의주행은 그대로예요\n\n앱 가격: 미정",
+  "size": 18422657
 }
