@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "61202.0.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.10/eorunnavi-61202.0.10.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.10/eorunnavi-61202.0.10.apk",
-  "sha256": "0eb4d54a91e882fb0791b6e1b10404efd1c8aeb1a544d350d80e5ddd29a12d53",
+  "versionCode": 11,
+  "versionName": "61202.0.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.11/eorunnavi-61202.0.11.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.11/eorunnavi-61202.0.11.apk",
+  "sha256": "3ffd7b04dc9d5e0ea7b0c2932e7adcebbdcf655a41256627f9bcc0f0b2d07c90",
   "package": "com.smh.eorunnavi",
-  "notes": "형님/누님 내비 61202.0.10\n\n- 앱 이름을 ‘형님/누님 내비’로 바꿈 (패키지는 그대로 com.smh.eorunnavi)\n- 안내 목소리 5개를 뺌: 보통, 귀신, 70년대 성우(남), 70년대 성우(여), 차분한 요원(여). 남은 목소리는 8개(충청도가 기본). 빠진 목소리를 골라 두셨으면 충청도로 바뀜. 일레븐랩스 파일 320개는 그대로\n- 설정에서 안내 목소리가 소리 테마보다 위. 소리 조절 칸 위치는 0.9와 같음\n- 위치를 찾는 동안 어두운 칸에 ‘잠시 기다려주세요’. 길이 나오면 남은 거리로 바뀜\n- 소리 테마 ‘사극톤’ 추가. 주신 문구만(곧 핸들을 틀라 / 네이놈 핸들을 틀라했다 / 핸들을 틀라했다 / 네이놈). 신호등 문구·놀람 효과음(빰/쾅)·그 외 사극 문구는 넣지 않음\n- 목소리를 골랐을 때 화면이 맨 위로 가는 것은 이번에도 고치지 않음\n- 소리 크기·끝내기 창 순서·다방 DJ 남자·지도 30fps는 0.9와 같음\n- 0.9 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
-  "size": 20572722
+  "notes": "어르신내비 61202.0.11\n\n- 앱 이름을 ‘어르신내비’로 바꿈 (런처·앱 정보·안내 글·상태 보고 모두). 0.10의 ‘형님/누님 내비’ 이름은 이 버전으로 대체\n- 앱 안 첫 화면 큰 제목: 내비[기막히는 어르신내비] (런처 이름은 어르신내비)\n- 아이콘: 기존 파란 바탕·노란 화살표 + 큰 한글 ‘어르신내비’ 글자 추가 (사람·캐릭터 없음)\n- 0.10 내용 그대로: 목소리 8개(보통·귀신·70년대 성우 남/여·차분한 요원(여) 뺌), 안내 목소리가 소리 테마 위, 위치 찾는 동안 ‘잠시 기다려주세요’, 사극톤 테마(주신 문구 4개만)\n- 넣지 않음: 라이트/평생판 가격·우리 앱 광고(대기), 목소리 탭 때 맨 위로 가는 것 고치기, 신호등·놀람 소리·지어낸 사극 문구\n- 0.9~0.10 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
+  "size": 20575254
 }
