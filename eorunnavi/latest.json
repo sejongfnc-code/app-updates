@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "61202.0.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.14/eorunnavi-61202.0.14.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.14/eorunnavi-61202.0.14.apk",
-  "sha256": "1bca3a37efe1b277a8dc37e5a325c3e04a0d1484eef28fbca3420af230011268",
+  "versionCode": 15,
+  "versionName": "61202.0.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.15/eorunnavi-61202.0.15.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.15/eorunnavi-61202.0.15.apk",
+  "sha256": "23aa08b4f278013c2dddf826f07aca159aa9b4617b038570d3b04443c6b0c529",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.14\n\n- 길을 벗어난 뒤 새 길을 받으면 화면 위에 ‘경로에서 벗어났네요 / 경로 다시찾았어요’를 띄우고, 고른 목소리로 말해요 (목소리마다 말투에 맞춘 문장, 일레븐랩스 목소리는 쓰던 목소리로 새로 만듦)\n- 사극톤: ‘경로에서 벗어났네요 경로 다시찾았어요’ (예전 ‘핸들을 틀라했다’ 대신)\n- 벗어난 순간에는 테마 소리만 나고, 길을 다시 못 찾으면 ‘다시 찾았어요’는 나오지 않아요\n- 넣지 않음: 국도/고속도로 고르기, 자동차 길 카카오내비 전환, 가격·우리 앱 광고\n\n앱 가격: 미정",
-  "size": 20801648
+  "notes": "어르신내비 61202.0.15\n\n- 자동차 안내: 예전 모의주행 자리에 ‘무료도로 우선’ / ‘고속도로 우선’ 두 칸이 생겼어요 (티맵 길 고르기 이름 그대로). 하나를 누르기 전에는 길찾기도, 안내도, 모의주행도 시작하지 않아요\n- 고르면 그 방식으로 길을 찾아 안내를 시작하고, 길을 벗어나 다시 찾을 때도 같은 방식이에요. 이번 안내 동안은 고른 그대로 두고, 다음 안내 때 다시 골라요\n- 모의주행은 ‘안내 끝내기’ 오른쪽에 작게 ‘모의 / 주행’ 두 줄로 옮겼어요. 길을 받은 뒤에만 눌려요\n- 걷기·버스/지하철 안내는 그대로예요\n- 넣지 않음: 국도 우선(티맵·카카오에 없음), 자동차 길 카카오내비 전환, 가격·우리 앱 광고\n\n앱 가격: 미정",
+  "size": 20803968
 }
