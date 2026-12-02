@@ -1,10 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "61202.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.2/eorunnavi-61202.0.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.2/eorunnavi-61202.0.2.apk",
-  "sha256": "4ed69f05acb4d38d380181d0027a420d019cffc4f510006fa489743f0bad05b0",
+  "versionCode": 3,
+  "versionName": "61202.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.3/eorunnavi-61202.0.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.3/eorunnavi-61202.0.3.apk",
+  "sha256": "f24ae7c581f10d5a85b02e1e93fefc0e2e2253737221a6784245103f02a67051",
   "package": "com.smh.eorunnavi",
-  "notes": "어른내비 61202.0.2\n\n- TMAP 길찾기(자동차·걷기·대중교통) 연결\n- 모의주행: 길을 찾은 뒤 실제 이동 없이 안내·소리를 그대로 시험\n- 안내 목소리 9가지(설정에서 고르고 들어보기). 짧은 구절로 나눠 말하고, 같은 말도 조금씩 바꿔서 반복하지 않음\n- 소리: 꺾기 멍, 속도 줄이기 꼬끼오, 제한속도 돼지(3단계), 과속·사고는 가야금이 끝날 때까지, 이탈 음메, 어린이보호 삐약. 도착은 말만\n- 앞유리 반사(HUD) 모드\n- 사고·돌발(ITS)은 키가 있을 때만 동작. 이번 빌드에는 ITS 키 없음(조용히 건너뜀)\n\n앱 가격: 미정",
-  "size": 2890975
+  "notes": "어른내비 61202.0.3\n\n- 소리 테마: 동물소리(기본) / 가야금. 설정에서 고르고 들어보기\n- 동물소리 과속은 깐액깐액~~을 해결될 때까지 반복(가야금 아님). 사고는 호루라기\n- 가야금 테마는 상황마다 다른 뜯는 소리. 과속·사고는 빠르게 마구 뜯기 반복\n- 쉬운 화면을 누르면 지도(OpenStreetMap 타일 + TMAP 경로). 뒤로가면 쉬운 화면\n- 아래 버튼 글자가 한 줄에 들어가게 맞춤\n- ITS 사고 안내는 키가 있을 때만. 이번 빌드에는 ITS 키 없음\n\n앱 가격: 미정",
+  "size": 3097347
 }
