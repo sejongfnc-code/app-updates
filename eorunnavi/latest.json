@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "61202.0.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.3/eorunnavi-61202.0.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.3/eorunnavi-61202.0.3.apk",
-  "sha256": "f24ae7c581f10d5a85b02e1e93fefc0e2e2253737221a6784245103f02a67051",
+  "versionCode": 4,
+  "versionName": "61202.0.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.4/eorunnavi-61202.0.4.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.4/eorunnavi-61202.0.4.apk",
+  "sha256": "7f53b5ef0338cd9909c73d5e1ada9410ee97e545ab46662fdf83edb9821a67a0",
   "package": "com.smh.eorunnavi",
-  "notes": "어른내비 61202.0.3\n\n- 소리 테마: 동물소리(기본) / 가야금. 설정에서 고르고 들어보기\n- 동물소리 과속은 깐액깐액~~을 해결될 때까지 반복(가야금 아님). 사고는 호루라기\n- 가야금 테마는 상황마다 다른 뜯는 소리. 과속·사고는 빠르게 마구 뜯기 반복\n- 쉬운 화면을 누르면 지도(OpenStreetMap 타일 + TMAP 경로). 뒤로가면 쉬운 화면\n- 아래 버튼 글자가 한 줄에 들어가게 맞춤\n- ITS 사고 안내는 키가 있을 때만. 이번 빌드에는 ITS 키 없음\n\n앱 가격: 미정",
-  "size": 3097347
+  "notes": "어른내비 61202.0.4\n\n- 새 목소리 ‘충청도’(짧은 안내, 새로 설치하면 기본). 이미 목소리를 고른 분은 그대로\n- 새 목소리 ‘서울 애교 (여)’. 예전 목소리 9가지도 그대로\n- 충청도 과속: \"아이고, 돼지 목 따것네!\" / \"누렁이가 속도 줄이라잖유.\" 속도 줄일 때도 누렁이 말\n- 지도는 그대로 OpenStreetMap 타일 + TMAP 경로. 말풍선에서 글자가 중간에 잘리지 않게 맞춤\n- ITS 사고 안내는 키가 있을 때만. 이번 빌드에는 ITS 키 없음. 실경로에 제한속도 안내점(191)이 없으면 돼지 소리가 안 날 수 있음\n- 0.3 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
+  "size": 3099523
 }
