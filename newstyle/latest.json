@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "61010.50.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.1/newstyle-61010.50.1.apk",
-  "sha256": "00c61a81b52d000070438c4c5b4dbe16d344c0a902d84995ae78646a97590c49",
-  "notes": "스페이스를 오른쪽으로 늘리고, 좌·우 이동 버튼을 한 칸에 위아래로 작게 배치",
-  "size": 3231771
+  "versionCode": 130,
+  "versionName": "61010.50.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.2/newstyle-61010.50.2.apk",
+  "sha256": "8bca71e5a44b2b30249a035a77b8f05eb292379b3b8eea65b543a56527f90114",
+  "notes": "끄는 동안 글자가 사라지지 않고, 손을 뗄 때 끌기 글자로 바뀝니다.",
+  "size": 3231755
 }
