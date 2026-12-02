@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "61128.1.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.18/yeojoaphoto-61128.1.18.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.1.18/yeojoaphoto-61128.1.18.apk",
-  "sha256": "6743cd3977fdf494f054306f384b00921e056307963cecba28600b5ff6ebae4e",
+  "versionCode": 20,
+  "versionName": "61128.2.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.2.0/yeojoaphoto-61128.2.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.2.0/yeojoaphoto-61128.2.0.apk",
+  "sha256": "f670082c5e581f3903a8c9eaaf3015008cb1cabb84faeec81d5a0ae24b94bc3d",
   "package": "com.smh.yeojoaphoto",
-  "notes": "1.18: 크게 보기에 ✂ 자르기 추가 (자유·1:1·3:4·9:16·4:5, 모서리 끌어 크기·안쪽 끌어 이동, 되돌리기·다시하기 됨, 자른 뒤에도 얼굴 보정 그대로)",
-  "size": 43403652
+  "notes": "필터 15개 추가 (사진 아래 옆으로 밀어서 고르기: 맑게·뽀얗게·핑크빛·코랄·웜톤·쿨톤·청량·필름·빈티지·크림·무드·노을·선명하게·흑백·몽환). 다시 누르거나 '원본'을 누르면 꺼져요. 저장 사진에도 들어가요.",
+  "size": 43420036
 }
