@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "61202.0.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.11/eorunnavi-61202.0.11.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.11/eorunnavi-61202.0.11.apk",
-  "sha256": "3ffd7b04dc9d5e0ea7b0c2932e7adcebbdcf655a41256627f9bcc0f0b2d07c90",
+  "versionCode": 12,
+  "versionName": "61202.0.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.12/eorunnavi-61202.0.12.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.12/eorunnavi-61202.0.12.apk",
+  "sha256": "a05142178102750c5be66176cc6307d00a2e1c888716934a8c9e4af8f2675f33",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.11\n\n- 앱 이름을 ‘어르신내비’로 바꿈 (런처·앱 정보·안내 글·상태 보고 모두). 0.10의 ‘형님/누님 내비’ 이름은 이 버전으로 대체\n- 앱 안 첫 화면 큰 제목: 내비[기막히는 어르신내비] (런처 이름은 어르신내비)\n- 아이콘: 기존 파란 바탕·노란 화살표 + 큰 한글 ‘어르신내비’ 글자 추가 (사람·캐릭터 없음)\n- 0.10 내용 그대로: 목소리 8개(보통·귀신·70년대 성우 남/여·차분한 요원(여) 뺌), 안내 목소리가 소리 테마 위, 위치 찾는 동안 ‘잠시 기다려주세요’, 사극톤 테마(주신 문구 4개만)\n- 넣지 않음: 라이트/평생판 가격·우리 앱 광고(대기), 목소리 탭 때 맨 위로 가는 것 고치기, 신호등·놀람 소리·지어낸 사극 문구\n- 0.9~0.10 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
-  "size": 20575254
+  "notes": "어르신내비 61202.0.12\n\n- 안내 목소리에 ‘사극톤’ 추가 (일레븐랩스 한국어 남자 Lee Sin). 주신 문구만: 오른쪽 다가올 때 ‘곧 핸들을 틀라’, 당도 ‘네이놈 핸들을 틀라했다’(다급하게 크게), 길 이탈 ‘핸들을 틀라했다’, 과속·사고 ‘네이놈’(다급하게 크게, 풀릴 때까지 반복)\n- 사극톤 목소리는 그 밖의 안내에서는 조용 (폰 TTS로 대신 안 함). 설정에서 고르면 네 줄을 눌러 들어보기\n- 소리 테마에서 사극톤 뺌 (예전에 고른 폰은 동물소리로)\n- 가야금 소리 30% 줄임\n- 넣지 않음: 카메라 사극 문구 네 줄(시점 미지정·후방카메라 구분 없음), 신호등·놀람 소리·지어낸 문구, 목소리 탭 때 맨 위로 가는 것, 라이트/평생판 가격·우리 앱 광고(대기)\n\n앱 가격: 미정",
+  "size": 20554293
 }
