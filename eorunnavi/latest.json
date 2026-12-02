@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "61202.0.19",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.19/eorunnavi-61202.0.19.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.19/eorunnavi-61202.0.19.apk",
-  "sha256": "6990eb4681bf6625d6c4beb64fb4363274cbbebc7dc0ab03e6e9008d6c8dae43",
+  "versionCode": 20,
+  "versionName": "61202.0.20",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.20/eorunnavi-61202.0.20.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.20/eorunnavi-61202.0.20.apk",
+  "sha256": "dfdc123134f26f96511d57ab826113ada4077657f63864958d1d266ec41373fe",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.19\n\n- 충청도: 사극 말투가 섞였던 여섯 문장을 충청도 말투로 바꿨어요 (같은 목소리 그대로)\n- 곧장 갈 때 ‘쭉 가유’, 가까워서 걸을 때 ‘다 왔으니께 걸어가유’, 버스 탈 때 ‘여기서 타면 되유’\n- 두 정거장 전 ‘두 정거장 뒤에 내리면 되유’, 다음 정거장 ‘다음에서 내리면 되유’, 지금 내릴 때 ‘이제 내려유’\n- 나머지 충청도 문장, 사극톤, 다른 목소리, 지도·모의주행은 그대로예요\n\n앱 가격: 미정",
-  "size": 18422657
+  "notes": "어르신내비 61202.0.20\n\n- 지도에서 경로 가까이를 누르면 그 지점부터 모의주행으로 안내해요. 이미 모의주행 중이면 그곳으로 옮겨서 이어가요\n- 지도를 눌러도 쉬운 화면으로 나가지 않고, 오른쪽 아래 ‘뒤로가기’ 버튼으로 나가요\n- 지도를 두 손가락으로 확대할 수 있고, 손을 떼고 2초 지나면 원래 크기로 돌아와요\n- 소리 테마 ‘기본’을 새로 넣었어요 (딩동·삑 같은 보통 내비 소리). 동물소리·가야금은 그대로예요\n- 충청도 목소리를 뺐어요 (나중에 다시 만들어요). 충청도를 골라 둔 폰은 사극톤으로 바뀌어요\n\n앱 가격: 미정",
+  "size": 17874578
 }
