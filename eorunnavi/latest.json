@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "61202.0.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.20/eorunnavi-61202.0.20.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.20/eorunnavi-61202.0.20.apk",
-  "sha256": "dfdc123134f26f96511d57ab826113ada4077657f63864958d1d266ec41373fe",
+  "versionCode": 21,
+  "versionName": "61202.0.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.21/eorunnavi-61202.0.21.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.21/eorunnavi-61202.0.21.apk",
+  "sha256": "480cbb9561067fa1b22e8dff60079344787400c621e79dc46e3368ce190807f1",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.20\n\n- 지도에서 경로 가까이를 누르면 그 지점부터 모의주행으로 안내해요. 이미 모의주행 중이면 그곳으로 옮겨서 이어가요\n- 지도를 눌러도 쉬운 화면으로 나가지 않고, 오른쪽 아래 ‘뒤로가기’ 버튼으로 나가요\n- 지도를 두 손가락으로 확대할 수 있고, 손을 떼고 2초 지나면 원래 크기로 돌아와요\n- 소리 테마 ‘기본’을 새로 넣었어요 (딩동·삑 같은 보통 내비 소리). 동물소리·가야금은 그대로예요\n- 충청도 목소리를 뺐어요 (나중에 다시 만들어요). 충청도를 골라 둔 폰은 사극톤으로 바뀌어요\n\n앱 가격: 미정",
-  "size": 17874578
+  "notes": "어르신내비 61202.0.21\n\n- 다방 DJ를 새로 만들었어요. 예전 다방 DJ는 지우고, 느끼하고 깊은 남자 목소리로 정해 둔 문구만 말해요. 문구가 없는 상황은 조용해요\n- 길을 벗어났다 새 길을 찾을 때 다방 DJ는 먼저 ‘틱틱틱’ 판 튀는 소리가 나요\n- 다른 목소리·지도·소리 테마·모의주행은 그대로예요\n\n앱 가격: 미정",
+  "size": 19160399
 }
