@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "61010.50.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.2/newstyle-61010.50.2.apk",
-  "sha256": "8bca71e5a44b2b30249a035a77b8f05eb292379b3b8eea65b543a56527f90114",
-  "notes": "끄는 동안 글자가 사라지지 않고, 손을 뗄 때 끌기 글자로 바뀝니다.",
-  "size": 3231755
+  "versionCode": 131,
+  "versionName": "61010.50.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.3/newstyle-61010.50.3.apk",
+  "sha256": "77f13482fe1deab7e70cc5f15b2747b1eeb889c6ee6a41fe776a306063b84c30",
+  "notes": "두 번 눌러 바뀐 글자(ㅌ·ㅕ 등)가 같은 키를 바로 다시 눌러도 원래 글자로 돌아가지 않고 다음 글자를 시작합니다.",
+  "size": 3231723
 }
