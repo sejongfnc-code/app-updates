@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "61202.0.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.12/eorunnavi-61202.0.12.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.12/eorunnavi-61202.0.12.apk",
-  "sha256": "a05142178102750c5be66176cc6307d00a2e1c888716934a8c9e4af8f2675f33",
+  "versionCode": 13,
+  "versionName": "61202.0.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.13/eorunnavi-61202.0.13.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.13/eorunnavi-61202.0.13.apk",
+  "sha256": "18255128b3ba58e0139ca91088763efbcfac552f5d24655a1e2917a2b82512dd",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.12\n\n- 안내 목소리에 ‘사극톤’ 추가 (일레븐랩스 한국어 남자 Lee Sin). 주신 문구만: 오른쪽 다가올 때 ‘곧 핸들을 틀라’, 당도 ‘네이놈 핸들을 틀라했다’(다급하게 크게), 길 이탈 ‘핸들을 틀라했다’, 과속·사고 ‘네이놈’(다급하게 크게, 풀릴 때까지 반복)\n- 사극톤 목소리는 그 밖의 안내에서는 조용 (폰 TTS로 대신 안 함). 설정에서 고르면 네 줄을 눌러 들어보기\n- 소리 테마에서 사극톤 뺌 (예전에 고른 폰은 동물소리로)\n- 가야금 소리 30% 줄임\n- 넣지 않음: 카메라 사극 문구 네 줄(시점 미지정·후방카메라 구분 없음), 신호등·놀람 소리·지어낸 문구, 목소리 탭 때 맨 위로 가는 것, 라이트/평생판 가격·우리 앱 광고(대기)\n\n앱 가격: 미정",
-  "size": 20554293
+  "notes": "어르신내비 61202.0.13\n\n- 사극톤 목소리: 첫 알림 ‘100미터 전방에서 우측으로 핸들을 틀거라’(일반도로 100m·오른쪽만)\n- 카메라 사극 문구 연결(말 뜻으로 기존 단계에): 줄이고 있을 때 ‘네 이놈아 카메라가 있지않느냐’, 안 줄였을 때 ‘네 이놈 카메라를 정녕 무시하고 달릴참이냐’. TMAP 글에 ‘후방’이 있는 카메라만 ‘이놈아 후방카메라 있으니 자제하거라’ / ‘네이놈 후방카메라가 있다는데도 이놈이’\n- 넣지 않음: 신호등·빰·다른 사극 문장, 목소리 탭 때 맨 위로 가는 것, 가격·우리 앱 광고(대기)\n\n앱 가격: 미정",
+  "size": 20782194
 }
