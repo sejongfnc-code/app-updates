@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "61202.0.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.5/eorunnavi-61202.0.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.5/eorunnavi-61202.0.5.apk",
-  "sha256": "084673a75dba6f742087f4e9887d5603207eeecfe871a223128aac9e7686267c",
+  "versionCode": 6,
+  "versionName": "61202.0.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.6/eorunnavi-61202.0.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.6/eorunnavi-61202.0.6.apk",
+  "sha256": "e3172a06531dcce6e9e5253eec1e50bb55a0f3d03c1fe56f989f405a8d8de9c8",
   "package": "com.smh.eorunnavi",
-  "notes": "어른내비 61202.0.5\n\n- 쉬운 화면의 화살표·거리를 누르면 지도, 지도를 누르면 다시 쉬운 화면. 화면 속 ← 쉬운 화면 버튼은 없음. 아래 버튼은 그대로\n- 최근 검색: 안내를 시작한 장소를 저장. ‘어디로 갈까요?’에서 검색칸이 비어 있으면 큰 카드로 보임. 자주 가는 곳과는 별개\n- 목소리: 충청도 기본 유지. 서울 애교 (여), 80년대 뉴스 아나운서 (여), 80년대 남자 성우 더빙, 차분한 요원 더빙 (남). 기기 TTS\n- 돼지·병아리 효과음은 실제 녹음(CC0). 합성 아님\n- 지도는 그대로 OpenStreetMap 타일 + TMAP 경로\n- ITS 키 없음. 실경로에 191이 없으면 돼지 소리가 안 날 수 있음\n- 0.4 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
-  "size": 3147207
+  "notes": "어른내비 61202.0.6\n\n- 80년대 남자 성우 더빙, 차분한 요원 더빙 (남): 왼쪽·오른쪽 꺾기는 짧은 한 줄(형님 100미터 우측 / 누님 100미터 좌측). 길 이탈은 형님 아따 거기아니유, 누님 아따 거기아니유. 그 두 목소리의 다른 안내는 존댓말. 기본 충청도와 다른 목소리는 그대로. 기기 TTS\n- 쉬운 화면을 눌러 나온 지도가 지금보다 20% 크게 보입니다. 줌 단계(일반 16, 고속도로 15, 걷기 17)는 그대로입니다\n- 0.5 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
+  "size": 3147679
 }
