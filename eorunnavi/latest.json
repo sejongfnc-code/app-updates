@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "61202.0.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.9/eorunnavi-61202.0.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.9/eorunnavi-61202.0.9.apk",
-  "sha256": "b0694cbe755014f1a49eb239cfa007a806e91df51835b283a7db7b71b9b55e6c",
+  "versionCode": 10,
+  "versionName": "61202.0.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.10/eorunnavi-61202.0.10.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.10/eorunnavi-61202.0.10.apk",
+  "sha256": "0eb4d54a91e882fb0791b6e1b10404efd1c8aeb1a544d350d80e5ddd29a12d53",
   "package": "com.smh.eorunnavi",
-  "notes": "어른내비 61202.0.9\n\n- 설정에 소리 조절: 안내목소리·테마 소리를 왼쪽·오른쪽 버튼으로 10%씩(0%～100%, 기본 100%)\n- 버튼을 누르면 바로 저장되고 그 크기로 들어봄. 다방 DJ 포함 13개 목소리 모두 안내목소리 크기\n- 안내 중 목소리는 안내목소리 크기, 효과음(뉴스 아나운서의 땡 포함)은 테마 소리 크기. 폰 음량은 바꾸지 않음\n- ‘안내를 끝낼까요?’에서 계속 가기가 위, 끝내기가 아래\n- 앱 이름 어른내비 그대로, 목소리 13개 그대로, 지도 초당 30번·파일 320개 그대로\n- 0.8 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
-  "size": 20449058
+  "notes": "형님/누님 내비 61202.0.10\n\n- 앱 이름을 ‘형님/누님 내비’로 바꿈 (패키지는 그대로 com.smh.eorunnavi)\n- 안내 목소리 5개를 뺌: 보통, 귀신, 70년대 성우(남), 70년대 성우(여), 차분한 요원(여). 남은 목소리는 8개(충청도가 기본). 빠진 목소리를 골라 두셨으면 충청도로 바뀜. 일레븐랩스 파일 320개는 그대로\n- 설정에서 안내 목소리가 소리 테마보다 위. 소리 조절 칸 위치는 0.9와 같음\n- 위치를 찾는 동안 어두운 칸에 ‘잠시 기다려주세요’. 길이 나오면 남은 거리로 바뀜\n- 소리 테마 ‘사극톤’ 추가. 주신 문구만(곧 핸들을 틀라 / 네이놈 핸들을 틀라했다 / 핸들을 틀라했다 / 네이놈). 신호등 문구·놀람 효과음(빰/쾅)·그 외 사극 문구는 넣지 않음\n- 목소리를 골랐을 때 화면이 맨 위로 가는 것은 이번에도 고치지 않음\n- 소리 크기·끝내기 창 순서·다방 DJ 남자·지도 30fps는 0.9와 같음\n- 0.9 사용자는 자동 업데이트 가능\n\n앱 가격: 미정",
+  "size": 20572722
 }
