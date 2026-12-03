@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "61202.0.30",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.30/eorunnavi-61202.0.30.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.30/eorunnavi-61202.0.30.apk",
-  "sha256": "ae31f41c33ae77b4f904b0b7f3a50e3d472cbeea058677d13071b15be416b676",
+  "versionCode": 31,
+  "versionName": "61202.0.31",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.31/eorunnavi-61202.0.31.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.31/eorunnavi-61202.0.31.apk",
+  "sha256": "aa1bf645db1bdc2702905d6e0ad380bb343b7e2746816c5cd78a1ec57d99daf9",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.30\n\n- 지도의 ‘쉬운 / 안내’ 버튼 칸을 키워서 두 줄 글자가 잘리지 않게 했습니다. 글자 크기는 그대로입니다\n- 안내 목소리가 나올 때 띵 소리를 설정한 알림음의 약 60%로 같이 나게 했습니다. 목소리가 없을 때는 설정한 크기 그대로입니다\n\n앱 가격: 미정",
-  "size": 15963271
+  "notes": "어르신내비 61202.0.31\n\n- 띵 소리를 안내 목소리와 다른 소리 경로(알람)로 나눠, 같이 나와도 목소리가 끊기지 않게 했습니다. 안내 목소리가 나올 때 띵은 설정한 알림음의 약 60%로 납니다\n\n앱 가격: 미정",
+  "size": 15963431
 }
