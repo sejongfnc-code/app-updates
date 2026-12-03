@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "61202.0.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.24/eorunnavi-61202.0.24.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.24/eorunnavi-61202.0.24.apk",
-  "sha256": "4e2156c21eae94f31cf7b8c476da0721a7a41263e43365370805cbeaa2725fc3",
+  "versionCode": 25,
+  "versionName": "61202.0.25",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.25/eorunnavi-61202.0.25.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.25/eorunnavi-61202.0.25.apk",
+  "sha256": "c5635121552650d439e9cbb43ae7ed02cf88a8ba0bd901873d8418cb8f5fa8ea",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.24\n\n- 차선, 쉼터·휴게소, 막힌 길, 위치 안내에 맞춰 여섯 목소리를 녹음해 넣었습니다\n- 녹음 목소리 크기를 사극톤과 비슷하게 맞췄습니다\n- 설정에서 알림음(띵 소리, 꺾을 때 나는 소리) 크기를 따로 조절할 수 있습니다\n- 지나온 길은 흰색으로 보이고, 밝은 지도에서도 잘 보이도록 얇은 어두운 테두리가 있습니다\n- 안내 화면의 글자·버튼·배너·지도를 조금 크게 했습니다\n- 지도를 두 손가락으로 돌릴 수 있습니다. 큰 버튼으로 북쪽 고정과 진행방향이 위를 바꿀 수 있고, 기본은 지금처럼 진행방향이 위입니다\n- 지도 화면의 ‘뒤로가기’ 글씨만 ‘쉬운안내’로 바꿨습니다. 누르는 동작은 같습니다\n- 띵 소리가 너무 자주 나던 것을 줄였습니다. 고속도로는 300미터부터, 골목에서는 횟수를 줄이고, 안내 말이 나오는 동안에는 띵이 말을 자르지 않습니다\n\n앱 가격: 미정",
-  "size": 15963887
+  "notes": "어르신내비 61202.0.25\n\n- 지도 화면 왼쪽 아래의 ‘진행방향이 위 / 북쪽 고정’ 버튼을 없앴습니다. 지도는 지금처럼 진행 방향이 위로 동작합니다. ‘쉬운안내’ 버튼은 그대로입니다\n- ‘쉬운안내’ 버튼을 조금 더 작은 정사각형으로 바꾸고, 글자를 두 줄(쉬운 / 안내)로 보이게 했습니다. 누르는 동작은 같습니다\n- 지도를 두 손가락으로 돌리는 방향을 반대로 맞췄습니다\n\n앱 가격: 미정",
+  "size": 15963419
 }
