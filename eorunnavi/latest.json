@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "61202.0.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.26/eorunnavi-61202.0.26.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.26/eorunnavi-61202.0.26.apk",
-  "sha256": "583cc4c977183224a0cf642d6f90b1dd9b1efaf4d486bebd4f5e44f2c98cca20",
+  "versionCode": 27,
+  "versionName": "61202.0.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.27/eorunnavi-61202.0.27.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.27/eorunnavi-61202.0.27.apk",
+  "sha256": "df57b9681a4e0e809991f61ac8751da71721a7bd67c71cb8cf45908ff7845879",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.26\n\n- 안내 목소리가 나오는 동안에도 띵 소리가 같이 나게 했습니다. 띵이 안내 말을 끊지는 않습니다\n- 띵이 울리는 횟수와 간격, 알림음 크기 설정은 그대로입니다\n\n앱 가격: 미정",
-  "size": 15963403
+  "notes": "어르신내비 61202.0.27\n\n- 띵 소리가 안내 목소리를 끊지 않도록, 띵의 소리 속성을 안내 음성과 같게 맞췄습니다. 띵이 안내 말을 끊도록 포커스를 잡지는 않습니다\n\n앱 가격: 미정",
+  "size": 15963375
 }
