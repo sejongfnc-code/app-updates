@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "61202.0.25",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.25/eorunnavi-61202.0.25.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.25/eorunnavi-61202.0.25.apk",
-  "sha256": "c5635121552650d439e9cbb43ae7ed02cf88a8ba0bd901873d8418cb8f5fa8ea",
+  "versionCode": 26,
+  "versionName": "61202.0.26",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.26/eorunnavi-61202.0.26.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.26/eorunnavi-61202.0.26.apk",
+  "sha256": "583cc4c977183224a0cf642d6f90b1dd9b1efaf4d486bebd4f5e44f2c98cca20",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.25\n\n- 지도 화면 왼쪽 아래의 ‘진행방향이 위 / 북쪽 고정’ 버튼을 없앴습니다. 지도는 지금처럼 진행 방향이 위로 동작합니다. ‘쉬운안내’ 버튼은 그대로입니다\n- ‘쉬운안내’ 버튼을 조금 더 작은 정사각형으로 바꾸고, 글자를 두 줄(쉬운 / 안내)로 보이게 했습니다. 누르는 동작은 같습니다\n- 지도를 두 손가락으로 돌리는 방향을 반대로 맞췄습니다\n\n앱 가격: 미정",
-  "size": 15963419
+  "notes": "어르신내비 61202.0.26\n\n- 안내 목소리가 나오는 동안에도 띵 소리가 같이 나게 했습니다. 띵이 안내 말을 끊지는 않습니다\n- 띵이 울리는 횟수와 간격, 알림음 크기 설정은 그대로입니다\n\n앱 가격: 미정",
+  "size": 15963403
 }
