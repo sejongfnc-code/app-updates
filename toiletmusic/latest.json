@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "61204.0.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/toiletmusic-v61204.0.4/toiletmusic-61204.0.4.apk",
+  "sha256": "d2537560ff19962e78b55b52e8843935033f244979681b0af936963cf0b5d3d6",
+  "notes": "폰 안 파일(음악 mp3 등 / 영상 mp4 등)을 담아 불이 켜지면 랜덤으로 틀고, 꺼지면 멈춰요. 음악 모드와 영상 모드 목록은 따로예요. 소리·물소리·문소리 감지로 끝말잇기를 권해요.",
+  "size": 1915999
+}
