@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "61128.9.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.0/gongphonetalk-hong-61128.9.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.0/gongphonetalk-hong-61128.9.0.apk",
-  "sha256": "c05367585b84a2779cff6677c56c003692ceb66a3994697080304ba9f781da96",
+  "versionCode": 13,
+  "versionName": "61128.9.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.1/gongphonetalk-hong-61128.9.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.1/gongphonetalk-hong-61128.9.1.apk",
+  "sha256": "feed931b6598f89b6ecdf9b2e78e375f554d63547664d63ef2418f2e70ed0a96",
   "package": "com.smh.gongphonetalk.hong",
-  "notes": "영상·파일 전송 빨라짐(조각 4개 동시, 4MB 조각), 여러 개 골라 보내기(최대 10개), 전송 실패 눌러 다시 보내기",
-  "size": 3848792
+  "notes": "안드로이드 7.0(갤럭시 S6 엣지 등)에서도 설치·실행되게 호환 수정",
+  "size": 3852404
 }
