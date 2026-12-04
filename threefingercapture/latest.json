@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "21.0.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v21.0.8/threefingercapture-21.0.8.apk",
-  "sha256": "8a648aff48f2b1d3e6d9342971bb748a93551865cda17ad491d5b3205bd62d3b",
-  "notes": "보안폴더 저장 위치 기본을 외부(밖 사진첩)로 바꿈. 내부(보안폴더 안) / 외부(밖 사진첩) / 둘다. 보안폴더 감지 오류를 고쳤고, 캡쳐 알림에 '보안폴더로 보내기' 버튼을 넣음.",
-  "size": 1871764
+  "versionCode": 21,
+  "versionName": "61120.6.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.0/threefingercapture-61120.6.0.apk",
+  "sha256": "5eff69b932c87787d811f89b878b835ab858191f5a34356b27698ef11e76d320",
+  "notes": "버전 이름 규칙을 바꿨습니다(21.0.8 → 61120.6.0). 앱 아래에 dotgee studio 앱 소개 칸과 무료 앱 안내를 넣고, 앱 글자를 15개 언어로 옮겼습니다.",
+  "size": 2068388
 }
