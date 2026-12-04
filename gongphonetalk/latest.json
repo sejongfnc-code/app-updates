@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "61128.9.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.9.0/gongphonetalk-61128.9.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.9.0/gongphonetalk-61128.9.0.apk",
-  "sha256": "ac9497830118dcc909ed6888bc1076b9816e077697eb1682b6e4605dca8d7a64",
+  "versionCode": 13,
+  "versionName": "61128.9.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.9.1/gongphonetalk-61128.9.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-v61128.9.1/gongphonetalk-61128.9.1.apk",
+  "sha256": "5a393e0e377d2d78263878ae3ec110cae375fa08bd3b25c4ff5871d9e3c3776e",
   "package": "com.smh.gongphonetalk",
-  "notes": "영상·파일 전송 빨라짐(조각 4개 동시, 4MB 조각), 여러 개 골라 보내기(최대 10개), 전송 실패 눌러 다시 보내기",
-  "size": 3848900
+  "notes": "안드로이드 7.0(갤럭시 S6 엣지 등)에서도 설치·실행되게 호환 수정",
+  "size": 3852464
 }
