@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "61010.51.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.51.0/newstyle-61010.51.0.apk",
-  "sha256": "bb3247a206260e9ae8587432bf4f15872066e72ae04162e7a4f0fa3f2311ad09",
-  "notes": "마이크와 크기 조절 버튼을 키보드 바로 위로 옮기고, 안 쓸 때는 작은 노란 점으로 보여 줍니다.",
-  "size": 3231747
+  "versionCode": 133,
+  "versionName": "61010.52.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.52.0/newstyle-61010.52.0.apk",
+  "sha256": "984f59b6a2a089c969c116d7e4bf4ec39218f525ed89a79240b034191a89c508",
+  "notes": "작은 노란점은 한 번 누르면 커지고, 커진 점을 다시 눌러야 마이크나 크기 조절이 됩니다. 커진 점은 10초 동안 안 쓰면 다시 작아집니다. 설정 화면의 보고창은 숨겼습니다.",
+  "size": 3232363
 }
