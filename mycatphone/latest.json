@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "61111.12.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.12.0/mycatphone-61111.12.0.apk",
-  "sha256": "680272d3db09328c4b4f4b35e829c81df504b6ca03d627b7c420347aabb256e6",
-  "notes": "집냥폰 홈에 앱 소리 게이지가 보이고, 잠시 끄기 때도 숨기지 않습니다. 주인폰에서는 게이지로 앱 소리를 조절하고, 펫폰이 받은 뒤에 확인 표시가 납니다. 좌우 소리가 설정보다 커지지 않게 했고, 장난감 소리와 보호자 영상에도 앱 소리가 적용되며, 통화 중에 바꿔도 바로 반영됩니다. 폰 음량·무음은 그대로입니다.",
-  "size": 46006622
+  "versionCode": 84,
+  "versionName": "61111.13.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.13.0/mycatphone-61111.13.0.apk",
+  "sha256": "87a14b1c90eb0139547f301d64d6c0f2c42f5292437d7f7b16eed42dbb9ae701",
+  "notes": "아이용 놀이 화면은 이제 게임 위주(새 놀이 10종 + 앱 안 사냥)와 빠르게 움직이는 고양이 영상만 틉니다. 한 번 놀고 나면 1~2시간 쉬고(영상·소리 없음, 카메라는 켜 둠), 쉬는 중에 아이가 보이면 바로 영상통화를 겁니다. 집에 있어도 영상통화를 걸고(하루 최대 4번), 같은 알림이 20초·5분마다 반복되던 것을 고쳤습니다. 잠시 끄기 중에는 주인폰 '지금 놀아주기'·'아이용 놀이 화면으로'가 잠시 끄기를 풀지 않습니다. 주인 목소리·영상은 '지금 놀아주기'에서만 나옵니다. 폰 음량·무음은 그대로입니다.",
+  "size": 46055759
 }
