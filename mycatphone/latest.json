@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "61111.14.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.14.2/mycatphone-61111.14.2.apk",
-  "sha256": "2ce2de48475b0a8f2192be74c80d671613782f18b6af036cd7a9ddb75566b05e",
-  "notes": "주인폰 모드 버튼·설명·헤더를 지금 모드 기준으로 맞춥니다. 누른 직후 뒤집지 않고 '바꾸는 중…'을 보여 주고, 펫폰 답이 오면 새 지금 모드로 바뀝니다. 놀이 시작마다 첫 내용·등장·시작 소리를 다르게 고르고, 유인·시작 소리는 바스락·새·쥐·벌레를 중심으로 매번 다르게 섞습니다. 같은 소리·같은 무리는 연속되지 않습니다.",
-  "size": 46072156
+  "versionCode": 88,
+  "versionName": "61111.15.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.15.0/mycatphone-61111.15.0.apk",
+  "sha256": "f39efe75c2c2c984fb91f10698d6681c3113e7aee1ffec323b3306b6cd9f6d7c",
+  "notes": "우리 앱 소개를 얇은 한 줄 배너로 바꾸고, 목록이 없을 때도 닷지스튜디오 배너를 보여 줍니다(설치된 앱은 바로 열기). '놀이용모드'를 '놀이모드'로 바꾸고, 놀이모드로 바꾸면 10초 뒤 놀이가 한 번 시작됩니다. 지금 놀아주기는 바로 유튜브 놀이 영상을 틀고, 실패하면 이유를 주인폰에 알려 줍니다. 영상통화·몰래 보기 글자가 잘리지 않게 하고, 모드 설명은 두 문구만, '펫폰 잠시 끄기 중'은 다시 켜기 옆에 보여 줍니다.",
+  "size": 46088612
 }
