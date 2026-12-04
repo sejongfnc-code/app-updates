@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "61111.11.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.11.0/mycatphone-61111.11.0.apk",
-  "sha256": "a34611d6accb4dc6cf7ea60286d15a7d1e93b06ddfdd4338cf470bf9cad03891",
-  "notes": "받는 순간 벨소리와 진동이 바로 꺼집니다. 수신 화면의 받기, 알림의 받기, 통화 화면이 열리는 모든 경우에 벨·진동을 끄고 전화 알림도 지우며, 받은 뒤 늦게 도착한 같은 전화 신호로 벨이 다시 울리지 않게 막았습니다. 맨 위 카드 오른쪽 위에 ⚙ 설정 버튼이 생겼고 누르면 우리 아이 정보·설정 화면이 열립니다. 폰 음량·무음은 그대로입니다.",
-  "size": 45990235
+  "versionCode": 83,
+  "versionName": "61111.12.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.12.0/mycatphone-61111.12.0.apk",
+  "sha256": "680272d3db09328c4b4f4b35e829c81df504b6ca03d627b7c420347aabb256e6",
+  "notes": "집냥폰 홈에 앱 소리 게이지가 보이고, 잠시 끄기 때도 숨기지 않습니다. 주인폰에서는 게이지로 앱 소리를 조절하고, 펫폰이 받은 뒤에 확인 표시가 납니다. 좌우 소리가 설정보다 커지지 않게 했고, 장난감 소리와 보호자 영상에도 앱 소리가 적용되며, 통화 중에 바꿔도 바로 반영됩니다. 폰 음량·무음은 그대로입니다.",
+  "size": 46006622
 }
