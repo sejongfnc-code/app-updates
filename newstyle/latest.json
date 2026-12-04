@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "61010.50.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.50.3/newstyle-61010.50.3.apk",
-  "sha256": "77f13482fe1deab7e70cc5f15b2747b1eeb889c6ee6a41fe776a306063b84c30",
-  "notes": "두 번 눌러 바뀐 글자(ㅌ·ㅕ 등)가 같은 키를 바로 다시 눌러도 원래 글자로 돌아가지 않고 다음 글자를 시작합니다.",
-  "size": 3231723
+  "versionCode": 132,
+  "versionName": "61010.51.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.51.0/newstyle-61010.51.0.apk",
+  "sha256": "bb3247a206260e9ae8587432bf4f15872066e72ae04162e7a4f0fa3f2311ad09",
+  "notes": "마이크와 크기 조절 버튼을 키보드 바로 위로 옮기고, 안 쓸 때는 작은 노란 점으로 보여 줍니다.",
+  "size": 3231747
 }
