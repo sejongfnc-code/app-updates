@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "61111.14.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.14.1/mycatphone-61111.14.1.apk",
-  "sha256": "63e925073be2cbbdf8e6f988b2418e3659845ad1e5d5b1cfb36e8b0a1e28bd40",
-  "notes": "주인폰에 펫폰이 일반폰모드인지 바로 보이게 하고, '놀이용모드'와 '일반폰모드'를 한 버튼으로 바꿉니다. 힐링 소리는 펫폰이 실제로 틀 수 있을 때만 안내하고, 잠시 끄기나 일반폰모드면 이유를 알려 줍니다. 일반폰모드에서는 유인·야옹·관심 끌기 같은 놀이 소리를 자동으로 내지 않습니다. 영상통화 벨은 그대로입니다. 잠시 끄기는 그대로 두고, '지금 놀아주기'는 따로 있습니다.",
-  "size": 46055774
+  "versionCode": 87,
+  "versionName": "61111.14.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.14.2/mycatphone-61111.14.2.apk",
+  "sha256": "2ce2de48475b0a8f2192be74c80d671613782f18b6af036cd7a9ddb75566b05e",
+  "notes": "주인폰 모드 버튼·설명·헤더를 지금 모드 기준으로 맞춥니다. 누른 직후 뒤집지 않고 '바꾸는 중…'을 보여 주고, 펫폰 답이 오면 새 지금 모드로 바뀝니다. 놀이 시작마다 첫 내용·등장·시작 소리를 다르게 고르고, 유인·시작 소리는 바스락·새·쥐·벌레를 중심으로 매번 다르게 섞습니다. 같은 소리·같은 무리는 연속되지 않습니다.",
+  "size": 46072156
 }
