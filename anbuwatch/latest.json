@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "61202.9.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.9.0/anbuwatch-61202.9.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.9.0/anbuwatch-61202.9.0.apk",
-  "sha256": "7afe466bc8ab967dd7d7f1b6da3acc2fac2838cb22194b730ac2312828f13fdb",
+  "versionCode": 16,
+  "versionName": "61202.10.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.10.0/anbuwatch-61202.10.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.10.0/anbuwatch-61202.10.0.apk",
+  "sha256": "a47642536733eb5249ea81d561c032a647e9aa4aed2f3879bf1958aa7bbc01cc",
   "package": "com.dotgee.anbuwatch",
-  "notes": "폰 충격 감지 오류를 고쳤어요(서비스 시작·앱을 만질 때 쿵으로 착각하지 않음). 확인 버튼에 뜬 이유가 작게 나오고 기록이 남아요. 지켜보기 화면이 홈 맨 위로 올라가고 닫기·돌리기(90도씩) 단추가 생겼어요. 영상은 저장되지 않아요.",
-  "size": 2395548
+  "notes": "3초 카메라 화면이 옆으로 누워 보이던 문제를 고쳤어요. 지켜보기 화면에 '전체화면' 단추가 생겼고, 모자이크가 더 촘촘해졌어요(60×45). 영상은 저장되지 않아요.",
+  "size": 2397992
 }
