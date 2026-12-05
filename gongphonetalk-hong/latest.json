@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "61128.9.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.1/gongphonetalk-hong-61128.9.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.9.1/gongphonetalk-hong-61128.9.1.apk",
-  "sha256": "feed931b6598f89b6ecdf9b2e78e375f554d63547664d63ef2418f2e70ed0a96",
+  "versionCode": 14,
+  "versionName": "61128.10.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.10.0/gongphonetalk-hong-61128.10.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/gongphonetalk-hong-v61128.10.0/gongphonetalk-hong-61128.10.0.apk",
+  "sha256": "728df2990998fd18c4fe4b719aac7fcb707496c0bcf5b43c745380773557891b",
   "package": "com.smh.gongphonetalk.hong",
-  "notes": "안드로이드 7.0(갤럭시 S6 엣지 등)에서도 설치·실행되게 호환 수정",
-  "size": 3852404
+  "notes": "내 기기 목록·친구 탭의 홍보 칸이 비어 있어도 닷지스튜디오 기본 배너를 보여줌(홍보 목록 항목이 있으면 항목 우선)",
+  "size": 3852584
 }
