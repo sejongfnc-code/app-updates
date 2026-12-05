@@ -1,0 +1,10 @@
+{
+  "versionCode": 14,
+  "versionName": "61202.8.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.8.0/anbuwatch-61202.8.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.8.0/anbuwatch-61202.8.0.apk",
+  "sha256": "23dc263c43c98b44a5772df4de3289324cde1d206c56d567b93784f5c70dd69a",
+  "package": "com.dotgee.anbuwatch",
+  "notes": "모자이크는 화면이 켜지면 항상 보이고, 3초 길게 누르면 카메라 화면(격자·노란 칸)이 10초 동안 나와요. 영상은 저장되지 않아요.",
+  "size": 2393200
+}
