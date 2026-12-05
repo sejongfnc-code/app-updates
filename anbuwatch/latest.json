@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "61202.8.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.8.0/anbuwatch-61202.8.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.8.0/anbuwatch-61202.8.0.apk",
-  "sha256": "23dc263c43c98b44a5772df4de3289324cde1d206c56d567b93784f5c70dd69a",
+  "versionCode": 15,
+  "versionName": "61202.9.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.9.0/anbuwatch-61202.9.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.9.0/anbuwatch-61202.9.0.apk",
+  "sha256": "7afe466bc8ab967dd7d7f1b6da3acc2fac2838cb22194b730ac2312828f13fdb",
   "package": "com.dotgee.anbuwatch",
-  "notes": "모자이크는 화면이 켜지면 항상 보이고, 3초 길게 누르면 카메라 화면(격자·노란 칸)이 10초 동안 나와요. 영상은 저장되지 않아요.",
-  "size": 2393200
+  "notes": "폰 충격 감지 오류를 고쳤어요(서비스 시작·앱을 만질 때 쿵으로 착각하지 않음). 확인 버튼에 뜬 이유가 작게 나오고 기록이 남아요. 지켜보기 화면이 홈 맨 위로 올라가고 닫기·돌리기(90도씩) 단추가 생겼어요. 영상은 저장되지 않아요.",
+  "size": 2395548
 }
