@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "61205.1.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plasmalog-v61205.1.1/plasmalog-61205.1.1.apk",
-  "sha256": "85cde45a59098c957150986126da004a879b781aac2a8171fe86afe840b66106",
-  "notes": "훨씬 쉬워졌어요! 처음 1분은 통나무가 하나씩 천천히. 근처만 그어도 베어져요. 밝은 달밤 숲, 낙엽과 흙먼지, 한가운데 정확히 반으로 갈라지는 플라즈마 베기",
-  "size": 27261805
+  "versionCode": 5,
+  "versionName": "61205.2.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plasmalog-v61205.2.0/plasmalog-61205.2.0.apk",
+  "sha256": "826bce8898357589b61e3cf6f5d391fd03c8b25eecf820e9e8931143df4589c4",
+  "notes": "게임 중 튕기던 문제 수정, 끊김 줄임. 처음엔 천천히, 갈수록 빨라져요. 통나무가 칼이 닿는 거리까지 와야 베어져요(볼륨 버튼 대검은 더 길어요)",
+  "size": 27269481
 }
