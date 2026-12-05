@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "61202.0.32",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.32/eorunnavi-61202.0.32.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.32/eorunnavi-61202.0.32.apk",
-  "sha256": "40ebf127a744d0c4ccda76ac3627237bbd4fee1a2be4842dec79efe8ba9236d1",
+  "versionCode": 33,
+  "versionName": "61202.0.33",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.33/eorunnavi-61202.0.33.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.33/eorunnavi-61202.0.33.apk",
+  "sha256": "9331bea5e715f492c28fde2eee3b4412c13cf718a76500293d1cd2d1193a781f",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.32\n\n- 조선시대 돌쇠 머슴 목소리를 넣고, 예전 디제이 목소리는 뺐습니다. 주신 문구는 그대로이며, 없던 안내는 같은 말투로 보충했습니다\n\n앱 가격: 미정",
-  "size": 15351708
+  "notes": "어르신내비 61202.0.33\n\n- 현재 속도가 안 나오던 문제를 고쳤습니다. 안내 화면에 큰 속도 숫자를 실시간으로 보여 줍니다\n\n- 단속카메라 안내가 켜져 있는 동안 화면 전체 가장자리에 흰 테두리가 깜빡이고, 카메라를 지나면 꺼집니다\n\n앱 가격: 미정",
+  "size": 15353268
 }
