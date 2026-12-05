@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "61111.15.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.15.0/mycatphone-61111.15.0.apk",
-  "sha256": "f39efe75c2c2c984fb91f10698d6681c3113e7aee1ffec323b3306b6cd9f6d7c",
-  "notes": "우리 앱 소개를 얇은 한 줄 배너로 바꾸고, 목록이 없을 때도 닷지스튜디오 배너를 보여 줍니다(설치된 앱은 바로 열기). '놀이용모드'를 '놀이모드'로 바꾸고, 놀이모드로 바꾸면 10초 뒤 놀이가 한 번 시작됩니다. 지금 놀아주기는 바로 유튜브 놀이 영상을 틀고, 실패하면 이유를 주인폰에 알려 줍니다. 영상통화·몰래 보기 글자가 잘리지 않게 하고, 모드 설명은 두 문구만, '펫폰 잠시 끄기 중'은 다시 켜기 옆에 보여 줍니다.",
-  "size": 46088612
+  "versionCode": 90,
+  "versionName": "61111.17.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphone-v61111.17.0/mycatphone-61111.17.0.apk",
+  "sha256": "11331205cf1587b456ef2d4ea70818b2e3ceeca34b69e1594c4d7002d1f38e5e",
+  "notes": "까만 화면에 진짜 벌레 소리(밀웜 바스락·바퀴 사각사각)만 나는 놀이 2가지를 새로 넣었습니다. 카메라로 냥이가 오면 자동 영상통화는 다른 놀이와 똑같이 걸립니다. 유튜브 놀이 영상은 앱이 따로 고르지 않고, 조회수 많은 고양이 TV 영상 31개(새·쥐·벌레·물고기·다람쥐)에서만 자동으로 돌려 틀어요.",
+  "size": 46479861
 }
