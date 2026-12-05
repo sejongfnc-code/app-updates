@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "61205.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plasmalog-v61205.0.2/plasmalog-61205.0.2.apk",
-  "sha256": "351ad8b2ea8b866acab7cdcd37a3d9fdd231f46e9e2994ed18adb73e82fadca3",
-  "notes": "소리가 안 나던 문제 수정, 타이밍 맞추기 개선, 튕김 자동 보고 추가",
-  "size": 27960410
+  "versionCode": 3,
+  "versionName": "61205.1.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/plasmalog-v61205.1.0/plasmalog-61205.1.0.apk",
+  "sha256": "6317303d30b69ef9dacaf8028faa793de3222c2cb897fff6695ec2f56a2a1c35",
+  "notes": "이제 폰 한 대로! 손가락으로 그어서 통나무를 베요. 볼륨 버튼 누르고 있으면 두손 대검. 통나무가 더 많고 빨라졌어요",
+  "size": 27247877
 }
