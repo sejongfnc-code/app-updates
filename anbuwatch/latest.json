@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "61202.10.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.10.0/anbuwatch-61202.10.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.10.0/anbuwatch-61202.10.0.apk",
-  "sha256": "a47642536733eb5249ea81d561c032a647e9aa4aed2f3879bf1958aa7bbc01cc",
+  "versionCode": 17,
+  "versionName": "61202.11.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.11.0/anbuwatch-61202.11.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.11.0/anbuwatch-61202.11.0.apk",
+  "sha256": "565e14739c938b6d9aa667f88153567c6209063a3caef8ebdececd6ce1545f70",
   "package": "com.dotgee.anbuwatch",
-  "notes": "3초 카메라 화면이 옆으로 누워 보이던 문제를 고쳤어요. 지켜보기 화면에 '전체화면' 단추가 생겼고, 모자이크가 더 촘촘해졌어요(60×45). 영상은 저장되지 않아요.",
-  "size": 2397992
+  "notes": "쿵 소리를 충격과 따로 보여 주고, 확인 버튼이 뜬 이유에 그때 난 소리와 지금 소리를 나눠 보여 줘요. 기준에 겨우 닿은 짧은 소리는 걸러내요. 영상은 저장되지 않아요.",
+  "size": 2400008
 }
