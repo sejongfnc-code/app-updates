@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "61010.62.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.2/newstyle-61010.62.2.apk",
-  "sha256": "49ae3cadee9171a13678b6b06f0ad2c8d96cf626483d6776edb082d62c7c1875",
-  "notes": "영어 자판의 '.?'와 ',!' 글자를 다른 글자 키만큼 키웠어요.",
-  "size": 3292823
+  "versionCode": 150,
+  "versionName": "61010.62.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.3/newstyle-61010.62.3.apk",
+  "sha256": "59421c08cd61ad6dbcda33392433228da5044e6338c66ece8337e702eec7fa32",
+  "notes": "가운데 한손 모드에서 높이 게이지를 높게 올렸을 때 맨 윗줄 글자가 잘리지 않게 했어요.",
+  "size": 3292643
 }
