@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "61010.52.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.52.0/newstyle-61010.52.0.apk",
-  "sha256": "984f59b6a2a089c969c116d7e4bf4ec39218f525ed89a79240b034191a89c508",
-  "notes": "작은 노란점은 한 번 누르면 커지고, 커진 점을 다시 눌러야 마이크나 크기 조절이 됩니다. 커진 점은 10초 동안 안 쓰면 다시 작아집니다. 설정 화면의 보고창은 숨겼습니다.",
-  "size": 3232363
+  "versionCode": 134,
+  "versionName": "61010.53.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.53.0/newstyle-61010.53.0.apk",
+  "sha256": "bbf2c50003920a7e6afc5824d420759142296ff5a491375206a31aa8213968b3",
+  "notes": "키보드 글자 모양을 다듬었어요. 숫자는 더 굵고 크기가 모두 똑같아졌고, 숫자판의 * − + = 같은 기호도 특수문자 창과 같은 크게 보여요. 한 손 가운데 모드에서 한글·영어·숫자·기호 창의 높이가 같아졌어요.",
+  "size": 3232943
 }
