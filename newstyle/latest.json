@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "61010.62.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.1/newstyle-61010.62.1.apk",
-  "sha256": "8b5e60f2fbdb94789eaa5a5ae9302276ae3ab9868d229e647a1e6c9c39bc988d",
-  "notes": "길게 눌러 상용구가 뜨면, 손가락을 떼지 않고 문구 위로 끌어 떼면 바로 들어가고 창이 닫혀요. 다른 곳에서 떼면 넣지 않고 닫혀요.",
-  "size": 3292739
+  "versionCode": 149,
+  "versionName": "61010.62.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.2/newstyle-61010.62.2.apk",
+  "sha256": "49ae3cadee9171a13678b6b06f0ad2c8d96cf626483d6776edb082d62c7c1875",
+  "notes": "영어 자판의 '.?'와 ',!' 글자를 다른 글자 키만큼 키웠어요.",
+  "size": 3292823
 }
