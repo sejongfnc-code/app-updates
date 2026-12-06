@@ -1,10 +1,10 @@
 {
-  "versionCode": 1,
-  "versionName": "61207.0.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.1/simplecut-61207.0.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.1/simplecut-61207.0.1.apk",
-  "sha256": "2025526cc46514fe827831e4b89cb3b06827f3e55ca8e15c291f4e163645ada5",
+  "versionCode": 2,
+  "versionName": "61207.0.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.2/simplecut-61207.0.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.2/simplecut-61207.0.2.apk",
+  "sha256": "f7d222f2f9e0732912042724377627fadfbaf62033d1cf1ef51588081c288cdf",
   "package": "com.smh.simplecut",
-  "notes": "심플컷 첫 버전",
-  "size": 19031368
+  "notes": "실행하자마자 멈추던 문제 수정",
+  "size": 19047392
 }
