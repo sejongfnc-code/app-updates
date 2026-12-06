@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "61202.0.35",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.35/eorunnavi-61202.0.35.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.35/eorunnavi-61202.0.35.apk",
-  "sha256": "72ad48c3470879854b84b2343484e6f88c60f345a426291b4e53484c0da875a5",
+  "versionCode": 36,
+  "versionName": "61202.0.36",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.36/eorunnavi-61202.0.36.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.36/eorunnavi-61202.0.36.apk",
+  "sha256": "6089b98c38655572b55e28200bcb4ec818f8421f5f2eef1a61c0fdece49f8f50",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.35\n\n- 화살표와 거리·왼쪽으로는 그대로 두고, 그 아래 왼쪽에 무료도로 우선 버튼만 한 크기의 칸을 넣었습니다. 그다음 회전이 이 칸에 크게 나오고, 500m부터 노란 깜빡, 300m부터 빨간 똑똑똑으로 바뀝니다\n\n- 기존 파란 줄은 그 밑으로 내려가 더 먼 뒤의 길(그다음다음 회전)을 알려 주고, 없으면 숨깁니다\n\n- 그 아래 빈 자리에 지금 위치를 중심으로 한 작은 지도와 도로명을 크게 보여 줍니다\n\n앱 가격: 미정",
-  "size": 15360036
+  "notes": "어르신내비 61202.0.36\n\n- 작은 지도를 정사각형으로 바꾸고 한두 단계 확대해 주변만 보이게 했으며, 지금 속도 칸도 같은 정사각형으로 지도 옆에 두었습니다\n\n- 그다음 칸은 전체 폭에 큰 글자로, 그 뒤 칸은 무료도로 우선 버튼만 한 크기로 맞바꿨고, 도로명은 조금 작게 그 옆에 둡니다\n\n- 화살표 아래 칸만 지금 회전까지 남은 거리로 색이 바뀝니다(500m 초과 녹색 고정, 500m 이하 노랑 고정, 300m 이하 빨강↔검정 약 1초). 그다음·그 뒤는 깜빡이지 않습니다\n\n앱 가격: 미정",
+  "size": 15360924
 }
