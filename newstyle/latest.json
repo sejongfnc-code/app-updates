@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "61010.55.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.55.1/newstyle-61010.55.1.apk",
-  "sha256": "3f77ecdf461af53037ebc85523954a1028da1fb1266380211b4275b9c264269d",
-  "notes": "위아래 게이지는 이제 실제로 내려갈 수 있는 구간만 나와서, 값을 움직이면 키보드가 바로 따라 움직여요. ⟳를 길게 눌러 크기 조절을 여는 시간은 모든 화면에서 0.6초로 같아졌어요.",
-  "size": 3233351
+  "versionCode": 138,
+  "versionName": "61010.56.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.56.0/newstyle-61010.56.0.apk",
+  "sha256": "0151a60e8dbc5f85ab7e60f59dd19d3871933985fa7a947df91d748883764c61",
+  "notes": "설정에 ‘설명서 보기’ 버튼을 넣었습니다. 누르면 사용 방법이 나오고, 다시 누르면 접힙니다. 두 번 누른 뒤 세 번째 입력은 다음 글자가 시작됩니다. 보고창은 화면에 보이지 않습니다.",
+  "size": 3234439
 }
