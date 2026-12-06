@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "61202.13.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.1/anbuwatch-61202.13.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.1/anbuwatch-61202.13.1.apk",
-  "sha256": "1408e6c24294abbb85a8ae808ba1ee1e81202c27340a7d9172a0cdfd61ade2f8",
+  "versionCode": 21,
+  "versionName": "61202.13.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.2/anbuwatch-61202.13.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.2/anbuwatch-61202.13.2.apk",
+  "sha256": "2ad13cac1913b1ad3525d14f10eb8179f9dc1a76fcae46f7e9b8df957c959e2f",
   "package": "com.dotgee.anbuwatch",
-  "notes": "아침 인사·식사 인사(아침·점심·저녁)가 생겼어요. 와이파이로 오늘 날씨를 받으면 아침 인사 뒤에 날씨 한마디를 해 드려요. '잘자요 인사'는 '안녕히 주무세요 인사'로 바뀌었고, 담당자가 인사 시간을 정할 수 있어요.",
-  "size": 5017626
+  "notes": "충전기가 꽂혀 있는데도 '충전이 끊겼어요'로 보이던 문제를 고쳤어요. 다시 꽂히면 그 알림은 바로 지워집니다.",
+  "size": 5017966
 }
