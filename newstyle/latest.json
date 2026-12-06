@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "61010.53.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.53.0/newstyle-61010.53.0.apk",
-  "sha256": "bbf2c50003920a7e6afc5824d420759142296ff5a491375206a31aa8213968b3",
-  "notes": "키보드 글자 모양을 다듬었어요. 숫자는 더 굵고 크기가 모두 똑같아졌고, 숫자판의 * − + = 같은 기호도 특수문자 창과 같은 크게 보여요. 한 손 가운데 모드에서 한글·영어·숫자·기호 창의 높이가 같아졌어요.",
-  "size": 3232943
+  "versionCode": 135,
+  "versionName": "61010.54.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.54.0/newstyle-61010.54.0.apk",
+  "sha256": "355dface26e5bd557a053f2b8d06b9b39e14c45d7b435ebe6e171287bd5bf9bb",
+  "notes": "한 손 모드에서 크기 조절을 열면 이제 맨 아랫줄이 가려지지 않아요. 왼쪽·오른쪽 한 손 모드에서는 높이 조절이 실제로 적용되고, 안 먹던 위아래·좌우 조절은 보이지 않아요. 가운데 한 손 모드의 좌우 조절은 키보드 위쪽 막대로 옮겼고 한글 화면에서만 나와요.",
+  "size": 3233243
 }
