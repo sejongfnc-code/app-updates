@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "61202.12.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.12.0/anbuwatch-61202.12.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.12.0/anbuwatch-61202.12.0.apk",
-  "sha256": "59c144c638d81b0bfd7b4e0f67f8dd4c1782dedf465a8d0e3ae7fc1f15f7b643",
+  "versionCode": 19,
+  "versionName": "61202.13.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.0/anbuwatch-61202.13.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.0/anbuwatch-61202.13.0.apk",
+  "sha256": "eb952396f379083cbb050652d2104f9cd3c271f46842a1f2206150e11cb32b38",
   "package": "com.dotgee.anbuwatch",
-  "notes": "공폰 감시가 멈춰도 다시 켜 주고, 신호 끊김 알림에 마지막 충전 상태를 반영해요. 가족 화면의 최근 알림을 위로 옮겼어요. 영상은 저장되지 않아요.",
-  "size": 2402672
+  "notes": "담당자 모드가 생겼어요: 여러 어르신을 한 화면에서 색깔로 살피고, 날짜별 관리일지를 쓰고 PDF·엑셀·CSV로 보낼 수 있어요. 자녀(가족) 화면은 그대로예요.",
+  "size": 2438620
 }
