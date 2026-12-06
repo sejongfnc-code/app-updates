@@ -1,8 +1,8 @@
 {
-  "versionCode": 136,
-  "versionName": "61010.55.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.55.0/newstyle-61010.55.0.apk",
-  "sha256": "f9dfa66af1e036513177b93b6b6be5e9b376cccee96e11933af46101707c0ab2",
-  "notes": "숫자 0-9는 예전(52.0 전체 화면) 크기와 굵기로 되돌렸고, 한 손 모드에서도 같은 모양이에요. * − 같은 기호는 크게 둔 채로 숫자 높이에 맞춰 두었어요. 왼쪽·오른쪽 한 손 키보드는 20% 더 넓어졌어요.",
-  "size": 3233055
+  "versionCode": 137,
+  "versionName": "61010.55.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.55.1/newstyle-61010.55.1.apk",
+  "sha256": "3f77ecdf461af53037ebc85523954a1028da1fb1266380211b4275b9c264269d",
+  "notes": "위아래 게이지는 이제 실제로 내려갈 수 있는 구간만 나와서, 값을 움직이면 키보드가 바로 따라 움직여요. ⟳를 길게 눌러 크기 조절을 여는 시간은 모든 화면에서 0.6초로 같아졌어요.",
+  "size": 3233351
 }
