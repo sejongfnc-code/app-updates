@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "61010.61.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.61.1/newstyle-61010.61.1.apk",
-  "sha256": "1e9d50a1d20fe71addafe123101f87126b8411b2a0abd001a58acf1c57607562",
-  "notes": "커진 노란 점 모양을 예전처럼 키 윗모서리에 걸치게 되돌렸어요. 번역·한손·안내는 그대로예요.",
-  "size": 12631942
+  "versionCode": 146,
+  "versionName": "61010.61.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.61.2/newstyle-61010.61.2.apk",
+  "sha256": "056a24280c457a6114f60626d0f4422120b0cab0745b6598eeea0f201711a24f",
+  "notes": "번역 기능을 빼 두었어요. 커진 노란 점은 예전처럼 키 윗모서리에 걸칩니다.",
+  "size": 3289103
 }
