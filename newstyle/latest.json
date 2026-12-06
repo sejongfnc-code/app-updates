@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "61010.61.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.61.0/newstyle-61010.61.0.apk",
-  "sha256": "05ad0f0fe3f23ad118a44c2a13242726649e6794d38eaadf3838cf8aaf6a70a5",
-  "notes": "펜팔 짝꿍찾기: 편지로 신청하고 수락하면 짝꿍이 되어 1:1 톡하기가 열려요. 둘만 볼 수 있고, 신고·차단·짝꿍 끊기가 있어요.",
-  "size": 12631850
+  "versionCode": 145,
+  "versionName": "61010.61.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.61.1/newstyle-61010.61.1.apk",
+  "sha256": "1e9d50a1d20fe71addafe123101f87126b8411b2a0abd001a58acf1c57607562",
+  "notes": "커진 노란 점 모양을 예전처럼 키 윗모서리에 걸치게 되돌렸어요. 번역·한손·안내는 그대로예요.",
+  "size": 12631942
 }
