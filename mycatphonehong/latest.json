@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "61111.17.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.17.0/mycatphonehong-61111.17.0.apk",
-  "sha256": "2a111e91b9cb82a58c1a59226a184f0bb2a4232866994acb6d163bad514624ab",
-  "notes": "까만 화면에 진짜 벌레 소리(밀웜 바스락·바퀴 사각사각)만 나는 놀이 2가지를 새로 넣었습니다. 카메라로 냥이가 오면 자동 영상통화는 다른 놀이와 똑같이 걸립니다. 유튜브 놀이 영상은 앱이 따로 고르지 않고, 조회수 많은 고양이 TV 영상 31개(새·쥐·벌레·물고기·다람쥐)에서만 자동으로 돌려 틀어요.",
+  "versionCode": 91,
+  "versionName": "61111.18.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.0/mycatphonehong-61111.18.0.apk",
+  "sha256": "b1a21a373f076ab88e67fbe12c1c80c4adf17d3baab6551a6d4d9c12ee172e86",
+  "notes": "펫폰 전원 버튼(끄기·켜기·멈춤 후 재실행 1/2/3/6/12시간)으로 바꿨어요. 켜기를 누르면 1시간 대기 뒤 만든 게임 놀이가 저절로 켜져요. 유튜브는 '유튜브 게임'을 직접 누를 때만 틀어요. 놀이모드는 만든 게임을 바로 틀고, 끄면 대기모드예요. 놀이 중 반응이 없으면 쉬었다가 30분 뒤 다시 놀고, 울면 바로 놀아 줘요. 울음이 들리면 바로 빠른 소리·빠른 게임으로 폰을 보게 하고, 카메라에 냥이가 잡힐 때만 영상통화를 걸어요(3분 안에 안 보면 통화 없이 대기). 게임 움직임·소리를 더 빠르고 자주 나게 했어요(새 소리 없음, 기존 녹음 속도·간격만). 펫 힐링 음악은 대기모드에서도 틀 수 있어요. 자동 영상통화 하루 4번 제한은 그대로예요.",
   "size": 46479876
 }
