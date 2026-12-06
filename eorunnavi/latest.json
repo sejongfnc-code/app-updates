@@ -1,10 +1,10 @@
 {
-  "versionCode": 36,
-  "versionName": "61202.0.36",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.36/eorunnavi-61202.0.36.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.36/eorunnavi-61202.0.36.apk",
-  "sha256": "6089b98c38655572b55e28200bcb4ec818f8421f5f2eef1a61c0fdece49f8f50",
+  "versionCode": 37,
+  "versionName": "61202.0.37",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.37/eorunnavi-61202.0.37.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.37/eorunnavi-61202.0.37.apk",
+  "sha256": "5b30b2a4590312aca8e467865dd9a8d245d521155fc064ea1665ab59d1dbaaba",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.36\n\n- 작은 지도를 정사각형으로 바꾸고 한두 단계 확대해 주변만 보이게 했으며, 지금 속도 칸도 같은 정사각형으로 지도 옆에 두었습니다\n\n- 그다음 칸은 전체 폭에 큰 글자로, 그 뒤 칸은 무료도로 우선 버튼만 한 크기로 맞바꿨고, 도로명은 조금 작게 그 옆에 둡니다\n\n- 화살표 아래 칸만 지금 회전까지 남은 거리로 색이 바뀝니다(500m 초과 녹색 고정, 500m 이하 노랑 고정, 300m 이하 빨강↔검정 약 1초). 그다음·그 뒤는 깜빡이지 않습니다\n\n앱 가격: 미정",
-  "size": 15360924
+  "notes": "어르신내비 61202.0.37\n\n- 자동차 안내 버튼을 2×2 격자로 바꿨습니다. 왼쪽 위 모의주행(주행 중에는 모의주행 멈추기), 왼쪽 아래 안내 끝내기, 오른쪽 위 무료도로 우선, 오른쪽 아래 고속도로 우선\n\n- 모의주행 버튼은 길을 고르기 전에도 항상 보입니다. 아직 준비가 안 됐으면 흐리게 보이고, 누르면 ‘먼저 무료도로 우선이나 고속도로 우선을 눌러주세요’라고 알려 줍니다. 실제 모의주행은 길을 고르고 경로가 나온 뒤에만 시작됩니다\n\n- 경로가 나오기 전에는 화살표 칸이 가로를 다 채웁니다\n\n앱 가격: 미정",
+  "size": 15361416
 }
