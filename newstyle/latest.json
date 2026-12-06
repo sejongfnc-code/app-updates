@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "61010.59.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.59.0/newstyle-61010.59.0.apk",
-  "sha256": "2c1568ed2a27be4b92411fb4654aca93c8b58705593a57c9af98f65d31dd5b58",
-  "notes": "설정 화면에 ‘커뮤니티 · 펜팔’ 버튼이 생겼어요. 일상·건강·자랑·동네 이야기 게시판에서 글·댓글·공감을 나누고, 글에서 ‘편지 보내기’를 누르면 하루쯤 뒤 도착하는 느린 편지로 펜팔을 할 수 있어요. 처음 한 번 닉네임·나이대·사는 곳만 정하면 돼요. 전화번호·계좌번호·인터넷 주소는 자동으로 가려지고, 신고가 3번 쌓인 글은 숨겨져요. 손버릇 맞춤 자판(58.0)도 그대로 들어 있어요.",
-  "size": 12609882
+  "versionCode": 142,
+  "versionName": "61010.59.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.59.1/newstyle-61010.59.1.apk",
+  "sha256": "a05c4fb50675074e28e84ac68349d85cf00c8bce589dd3b58436f73a1409c939",
+  "notes": "번역 파일을 받을 때 안내가 끝나지 않고 남아 있던 문제를 고쳤어요. 받는 중 안내를 누르거나 번역 점을 다시 누르면 닫히고, 오래 걸려도 자동으로 사라집니다. 잠시 후 다시 누르면 이어서 번역할 수 있어요.",
+  "size": 12622322
 }
