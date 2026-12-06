@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "61010.58.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.58.0/newstyle-61010.58.0.apk",
-  "sha256": "0604a4f2edab7c600da126aacff390c3357ed9651490a127c1e3cc9442c6f390",
-  "notes": "‘손버릇 맞춤 자판’ 옵션을 넣었어요. 설정에서 켜면(기본 꺼짐) 내가 키를 누르는 습관을 폰 안에서만 배워서, 눈에 안 보이는 터치 범위만 살짝 옮겨요. 키 모양과 위치는 그대로예요. 설정의 ‘학습 초기화’로 지울 수 있어요.",
-  "size": 12582990
+  "versionCode": 141,
+  "versionName": "61010.59.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.59.0/newstyle-61010.59.0.apk",
+  "sha256": "2c1568ed2a27be4b92411fb4654aca93c8b58705593a57c9af98f65d31dd5b58",
+  "notes": "설정 화면에 ‘커뮤니티 · 펜팔’ 버튼이 생겼어요. 일상·건강·자랑·동네 이야기 게시판에서 글·댓글·공감을 나누고, 글에서 ‘편지 보내기’를 누르면 하루쯤 뒤 도착하는 느린 편지로 펜팔을 할 수 있어요. 처음 한 번 닉네임·나이대·사는 곳만 정하면 돼요. 전화번호·계좌번호·인터넷 주소는 자동으로 가려지고, 신고가 3번 쌓인 글은 숨겨져요. 손버릇 맞춤 자판(58.0)도 그대로 들어 있어요.",
+  "size": 12609882
 }
