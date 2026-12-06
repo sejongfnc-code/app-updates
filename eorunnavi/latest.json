@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "61202.0.33",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.33/eorunnavi-61202.0.33.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.33/eorunnavi-61202.0.33.apk",
-  "sha256": "9331bea5e715f492c28fde2eee3b4412c13cf718a76500293d1cd2d1193a781f",
+  "versionCode": 34,
+  "versionName": "61202.0.34",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.34/eorunnavi-61202.0.34.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.34/eorunnavi-61202.0.34.apk",
+  "sha256": "b42b510dea9d00a392e965fd2169b7f093d74f506ba5added50361bfe214ca60",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.33\n\n- 현재 속도가 안 나오던 문제를 고쳤습니다. 안내 화면에 큰 속도 숫자를 실시간으로 보여 줍니다\n\n- 단속카메라 안내가 켜져 있는 동안 화면 전체 가장자리에 흰 테두리가 깜빡이고, 카메라를 지나면 꺼집니다\n\n앱 가격: 미정",
-  "size": 15353268
+  "notes": "어르신내비 61202.0.34\n\n- 주행 화면을 다시 배치했습니다. 회전 안내(방향·거리)를 가장 크게 두고, 속도와 제한속도는 아래 칸에 나눠 보이게 했습니다\n\n- 남은 거리·시간·도착 시각은 화면 맨 아래(버튼 아래)로 옮겼고, 버튼 글자가 잘리지 않게 두 줄로 나누고 크기를 자동으로 줄입니다\n\n- 그다음 회전, 도로명, 단속카메라 거리, GPS 상태를 한눈에 보이게 넣었습니다. 단속카메라 안내 중 흰 테두리 깜빡임은 그대로입니다\n\n앱 가격: 미정",
+  "size": 15357128
 }
