@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "61010.60.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.60.0/newstyle-61010.60.0.apk",
-  "sha256": "40775ad784735edc0e79541d02fefdb668c11b30feefef25bb79f962161aab1b",
-  "notes": "커뮤니티가 더 좋아졌어요. ① ‘정보교류’ 게시판과 ‘펜팔해요’ 창(자기소개를 올리면 누구나 편지 보내기)이 생겼어요. ② 게시판 위에서 지역을 고르면 그 지역 분들의 글만 모아 볼 수 있어요. 가입할 때 사는 곳을 꼭 정해요. ③ 내가 쓴 글·댓글을 지울 수 있고, ‘내 정보’에서 탈퇴하면 내 글·편지·닉네임이 모두 지워져요. ④ 신고가 들어오면 관리자에게 알림이 가고, 관리자 화면에서 삭제하거나 그대로 둘 수 있어요.",
-  "size": 12622434
+  "versionCode": 144,
+  "versionName": "61010.61.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.61.0/newstyle-61010.61.0.apk",
+  "sha256": "05ad0f0fe3f23ad118a44c2a13242726649e6794d38eaadf3838cf8aaf6a70a5",
+  "notes": "펜팔 짝꿍찾기: 편지로 신청하고 수락하면 짝꿍이 되어 1:1 톡하기가 열려요. 둘만 볼 수 있고, 신고·차단·짝꿍 끊기가 있어요.",
+  "size": 12631850
 }
