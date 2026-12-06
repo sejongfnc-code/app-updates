@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "61202.11.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.11.0/anbuwatch-61202.11.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.11.0/anbuwatch-61202.11.0.apk",
-  "sha256": "565e14739c938b6d9aa667f88153567c6209063a3caef8ebdececd6ce1545f70",
+  "versionCode": 18,
+  "versionName": "61202.12.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.12.0/anbuwatch-61202.12.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.12.0/anbuwatch-61202.12.0.apk",
+  "sha256": "59c144c638d81b0bfd7b4e0f67f8dd4c1782dedf465a8d0e3ae7fc1f15f7b643",
   "package": "com.dotgee.anbuwatch",
-  "notes": "쿵 소리를 충격과 따로 보여 주고, 확인 버튼이 뜬 이유에 그때 난 소리와 지금 소리를 나눠 보여 줘요. 기준에 겨우 닿은 짧은 소리는 걸러내요. 영상은 저장되지 않아요.",
-  "size": 2400008
+  "notes": "공폰 감시가 멈춰도 다시 켜 주고, 신호 끊김 알림에 마지막 충전 상태를 반영해요. 가족 화면의 최근 알림을 위로 옮겼어요. 영상은 저장되지 않아요.",
+  "size": 2402672
 }
