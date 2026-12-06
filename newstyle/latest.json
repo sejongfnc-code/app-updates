@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "61010.56.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.56.0/newstyle-61010.56.0.apk",
-  "sha256": "0151a60e8dbc5f85ab7e60f59dd19d3871933985fa7a947df91d748883764c61",
-  "notes": "설정에 ‘설명서 보기’ 버튼을 넣었습니다. 누르면 사용 방법이 나오고, 다시 누르면 접힙니다. 두 번 누른 뒤 세 번째 입력은 다음 글자가 시작됩니다. 보고창은 화면에 보이지 않습니다.",
-  "size": 3234439
+  "versionCode": 139,
+  "versionName": "61010.57.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.57.0/newstyle-61010.57.0.apk",
+  "sha256": "7f1a312fbed9e2cfa8145560cc2138fbc3308a6c57969d51e02fc1c814378979",
+  "notes": "오른쪽 위에 번역용 작은 노란 점이 생겼어요. 한 번 누르면 커지고, 다시 누르면 방금 쓴 글(선택한 글이 있으면 그 글)이 영어 등으로 바뀌어요. 번역 언어는 설정에서 고를 수 있어요. 작은 노란 점은 커진 점의 가운데 아래에 놓이도록 위치를 고쳤어요.",
+  "size": 12576970
 }
