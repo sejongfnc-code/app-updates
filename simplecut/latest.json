@@ -1,10 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "61207.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.2/simplecut-61207.0.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.0.2/simplecut-61207.0.2.apk",
-  "sha256": "f7d222f2f9e0732912042724377627fadfbaf62033d1cf1ef51588081c288cdf",
+  "versionCode": 3,
+  "versionName": "61207.1.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.1.0/simplecut-61207.1.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.1.0/simplecut-61207.1.0.apk",
+  "sha256": "6fcbe6769bca622a1c91d1da422a60f8923bc921570cd89a27f0c29752c16386",
   "package": "com.smh.simplecut",
-  "notes": "실행하자마자 멈추던 문제 수정",
-  "size": 19047392
+  "notes": "음악·효과음 라이브러리, 닷지체, 내보낸 영상을 카메라 폴더에 저장",
+  "size": 24268268
 }
