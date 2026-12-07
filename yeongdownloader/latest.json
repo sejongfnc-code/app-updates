@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "61208.0.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.4/yeongdownloader-61208.0.4.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.4/yeongdownloader-61208.0.4.apk",
-  "sha256": "62f73c14fd5927bc72f0e5efb6a72f3bf600f8c74953e74fd99c584212c6aa1c",
+  "versionCode": 5,
+  "versionName": "61208.0.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.5/yeongdownloader-61208.0.5.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.5/yeongdownloader-61208.0.5.apk",
+  "sha256": "03af09c964896919f01ef13b2c99a406d3c44d6ba31d12cd154b6be10137a75f",
   "package": "com.yeongdownloader",
-  "notes": "X 영상을 공개 주소로 받게 고쳤고, 공유하면 앱 화면이 앞으로 나옵니다.",
-  "size": 76364277
+  "notes": "앱 이름을 홍영상다운로더로 바꿨어요.",
+  "size": 76364281
 }
