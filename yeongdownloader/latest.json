@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "61208.0.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.5/yeongdownloader-61208.0.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.5/yeongdownloader-61208.0.5.apk",
-  "sha256": "03af09c964896919f01ef13b2c99a406d3c44d6ba31d12cd154b6be10137a75f",
+  "versionCode": 6,
+  "versionName": "61208.0.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.6/yeongdownloader-61208.0.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.6/yeongdownloader-61208.0.6.apk",
+  "sha256": "c3f80b36485ba58eeca044aadd5ba90718fadce455bc352ac661835abb232ba5",
   "package": "com.yeongdownloader",
-  "notes": "앱 이름을 홍영상다운로더로 바꿨어요.",
-  "size": 76364281
+  "notes": "자동 업데이트가 제대로 뜨게 고쳤어요.",
+  "size": 76389961
 }
