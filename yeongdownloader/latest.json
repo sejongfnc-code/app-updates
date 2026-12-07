@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "61208.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.3/yeongdownloader-61208.0.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.3/yeongdownloader-61208.0.3.apk",
+  "sha256": "133a03afd335eedcd7337d21c5af22b2e0d87541ba0841979f6c6cddf1899f2e",
+  "package": "com.yeongdownloader",
+  "notes": "자동 업데이트를 설치 세션으로 받도록 고쳤습니다.",
+  "size": 76352621
+}
