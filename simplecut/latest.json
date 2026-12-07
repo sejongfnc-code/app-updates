@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "61207.3.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.3.0/simplecut-61207.3.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.3.0/simplecut-61207.3.0.apk",
-  "sha256": "20e8aa4d50a857729962991c0b00c3bb7d6e79a9b1adf01d4a9be298bb14701b",
+  "versionCode": 6,
+  "versionName": "61207.4.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.4.0/simplecut-61207.4.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.4.0/simplecut-61207.4.0.apk",
+  "sha256": "33d4741398e09f033bdb6249054747467eb1018daabf8b91816348b8fa493eea",
   "package": "com.smh.simplecut",
-  "notes": "'심플컷' 앨범 저장, 타임라인 붙기(스냅), 원본 소리 끄기, 오디오 파형, 텍스트 애니메이션·스타일, 노래방 자막, 더킹(목소리 나올 때 음악 줄임), 오디오 속도, 역재생, 사진 스티커, 디졸브 전환",
-  "size": 24333808
+  "notes": "캡컷과 같은 화면으로 새 단장 · 어떤 비율에서도 영상 눌러서 옮기기·키우기·돌리기 · 타임라인 훑으면 바로바로 보임 · 길게 눌러 순서 바꾸기 · 배경 흐림 세기 · 해상도·프레임 고르기",
+  "size": 24399345
 }
