@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "61207.1.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.1.0/simplecut-61207.1.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.1.0/simplecut-61207.1.0.apk",
-  "sha256": "6fcbe6769bca622a1c91d1da422a60f8923bc921570cd89a27f0c29752c16386",
+  "versionCode": 5,
+  "versionName": "61207.3.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.3.0/simplecut-61207.3.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.3.0/simplecut-61207.3.0.apk",
+  "sha256": "20e8aa4d50a857729962991c0b00c3bb7d6e79a9b1adf01d4a9be298bb14701b",
   "package": "com.smh.simplecut",
-  "notes": "음악·효과음 라이브러리, 닷지체, 내보낸 영상을 카메라 폴더에 저장",
-  "size": 24268268
+  "notes": "'심플컷' 앨범 저장, 타임라인 붙기(스냅), 원본 소리 끄기, 오디오 파형, 텍스트 애니메이션·스타일, 노래방 자막, 더킹(목소리 나올 때 음악 줄임), 오디오 속도, 역재생, 사진 스티커, 디졸브 전환",
+  "size": 24333808
 }
