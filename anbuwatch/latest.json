@@ -1,10 +1,10 @@
 {
-  "versionCode": 36,
-  "versionName": "61202.22.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.22.3/anbuwatch-61202.22.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.22.3/anbuwatch-61202.22.3.apk",
-  "sha256": "e586445888542fc8d303a286b80a012a636f7563c4e36b688ce9162a436a1558",
+  "versionCode": 37,
+  "versionName": "61202.23.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.23.0/anbuwatch-61202.23.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.23.0/anbuwatch-61202.23.0.apk",
+  "sha256": "0ae011aa5212531649b39e2146ea83194070ef8fdbdb0c8a78f5f3f7da2430ea",
   "package": "com.dotgee.anbuwatch",
-  "notes": "육각형 그림을 없애고 '오늘 한눈에' 카드(신호등·움직임·마지막 움직임·배터리·온도·알림)를 넣었어요. 어르신폰도 폰 온도를 보내요.",
-  "size": 5115958
+  "notes": "가족·담당자 화면에서 공폰 지켜보기를 멀리서 켜고 끌 수 있어요. 상태 배지가 '주의'로 다 보여요. 가족 화면도 당기면 새로고침돼요.",
+  "size": 5123894
 }
