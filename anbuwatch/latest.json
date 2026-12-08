@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "61202.25.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.25.0/anbuwatch-61202.25.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.25.0/anbuwatch-61202.25.0.apk",
-  "sha256": "a584e46b80dc64dc2f3e51be49a834caae78b7c4000dc61d757cf5ca69206b1d",
+  "versionCode": 42,
+  "versionName": "61202.26.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.0/anbuwatch-61202.26.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.0/anbuwatch-61202.26.0.apk",
+  "sha256": "88a6c9ad835125de2582d762b80d581d9c6154504eff2dc56a6d1e1ea1cda24f",
   "package": "com.dotgee.anbuwatch",
-  "notes": "상세 화면 칸마다 감추기/열기, 내보내기는 숨긴 항목 기본 제외, 알림 기록은 맨 아래 버튼으로 따로 보기, 정책 알리미 칸(틀) 추가",
-  "size": 5131358
+  "notes": "관리일지에 비상연락망·혜택 점검·건강검진·사고 보고·학대 점검표·건강 세부기록 등 칸 추가 (안 쓰는 칸은 감추기)",
+  "size": 5179942
 }
