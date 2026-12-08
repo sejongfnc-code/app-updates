@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "61202.19.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.0/anbuwatch-61202.19.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.0/anbuwatch-61202.19.0.apk",
-  "sha256": "754723cf93ea23a58b21bee28af838f58608b1f5245c2576b33ccdcbbbc8d6b6",
+  "versionCode": 29,
+  "versionName": "61202.19.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.1/anbuwatch-61202.19.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.1/anbuwatch-61202.19.1.apk",
+  "sha256": "1446ba62bc5bde2f2031accba0a7ee50e6246b8fdd148c151d3377e00188306e",
   "package": "com.dotgee.anbuwatch",
-  "notes": "개발자 메뉴의 '볼 화면 고르기'를 없앴어요. 관찰모드가 켜져 있으면 화면은 늘 관찰모드이고, 개발자 메뉴에서 어르신폰 화면을 잠깐 볼 수 있어요. 내 폰이 어르신폰 역할도 하면 어르신 상세의 어르신폰 쪽에 내 폰 기록이 바로 보여요.",
-  "size": 5107182
+  "notes": "움직임이 다시 있으면 '외출 중일 수도 있어요'가 풀려요. 어르신 상세의 공폰·어르신폰 쪽은 좌우로 계속 밀어 돌릴 수 있어요. 담당자 판단 레이더 그래프를 눌러 등급을 고를 수 있어요. 담당자(관찰모드) 화면은 어두운 배경이에요.",
+  "size": 5111226
 }
