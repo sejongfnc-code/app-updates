@@ -1,8 +1,8 @@
 {
-  "versionCode": 96,
-  "versionName": "61111.18.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.5/mycatphonehong-61111.18.5.apk",
-  "sha256": "2e1197eacbbf31c15c3fa8a32b0786b6adcf1e3faf73b4e25baf785ef0403d27",
-  "notes": "유튜브 게임을 누르면 앞에 떠 있던 게임 화면을 닫고 유튜브를 바로 보여줘요. 유튜브가 나오는 동안 자동 게임이 그 위에 뜨지 않아요(예전엔 가려진 유튜브가 뒤에서 영상을 계속 불러 늦게 뜨고 버벅였어요). 펫폰이 대기모드면 '놀이모드로 바꾸고 유튜브 게임을 틀까요?'라고 묻고 바로 틀어요. 펫폰 답이 15초 안에 없으면 '확인 중'에 멈추지 않고 '펫폰 앱이 꺼져 있어요. 펫폰에서 앱을 켜 주세요'라고 알려요. 펫폰 답이 소리 크기 조절 뒤에 밀려 늦게 오던 것도 고쳤어요. '같이 놀자' 녹음을 누를 때 화면이 맨 위로 튀지 않아요.",
-  "size": 46496306
+  "versionCode": 97,
+  "versionName": "61111.18.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.6/mycatphonehong-61111.18.6.apk",
+  "sha256": "233e701d1638bb64d7af8508af6d9eafb33f2a19b23f09ec55313db2c27f52a4",
+  "notes": "고양이가 폰을 쳐다보면 화면에서 아무리 작아도(옆모습·가장자리여도) 고양이 점수 70% 이상 한 장이면 '쳐다봄'으로 보고 낮에 영상통화를 걸어요(밤 시간·집에 있는 시간 11~19시 규칙은 그대로). 놀이 중에는 움직임이 없어도 20초마다 사진 한 장을 찍고(고양이 점수 28% 이상일 때), 사진을 못 보낸 이유는 항상 기록해요. 고양이가 잘 보이는데도 '펫이 안 보여 기다림'이라고 뜨던 글을 바로잡았어요. 놀이 중 카메라 확인이 잠금화면에서도 계속 도는지 1분마다 기록해요.",
+  "size": 46496307
 }
