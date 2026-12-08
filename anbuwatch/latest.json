@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "61202.21.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.21.0/anbuwatch-61202.21.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.21.0/anbuwatch-61202.21.0.apk",
-  "sha256": "4ed1345021b91ffb1cada2d3b53c272320a219a1219f8dd0b686a02977ab7250",
+  "versionCode": 33,
+  "versionName": "61202.22.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.22.0/anbuwatch-61202.22.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.22.0/anbuwatch-61202.22.0.apk",
+  "sha256": "2a9a3568ce55ac9f2c9cae528467b1ff139458745c95dbdfe42c4be48e6e65ff",
   "package": "com.dotgee.anbuwatch",
-  "notes": "연결이 덜 헷갈리게 고쳤어요. '코드 직접 입력'이 큰 버튼이 됐고 '붙여넣기'도 생겼어요. 한 폰으로 시험할 때는 '이 폰의 어르신폰 바로 등록' 한 번으로 연결돼요. '역할 바꾸기'에 지금 역할이 보이고, 공폰·어르신폰 코드 화면에서 코드를 복사할 수 있어요.",
-  "size": 5123626
+  "notes": "앱 안에 '도움말' 화면을 넣었어요. 설정에서 열 수 있고, 세 가지 역할, 연결하는 법, 신호 뜻, 개인정보를 큰 글씨로 설명해요. 처음 켰을 때 한 번 안내가 뜨고 '다시 안 보기'를 누르면 그 뒤에는 뜨지 않아요.",
+  "size": 5126638
 }
