@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "61202.18.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.18.0/anbuwatch-61202.18.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.18.0/anbuwatch-61202.18.0.apk",
-  "sha256": "0e611c7c30e9ca29225e958c715c5a93c8a6ceccc0030854174b23bdefcd9594",
+  "versionCode": 28,
+  "versionName": "61202.19.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.0/anbuwatch-61202.19.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.19.0/anbuwatch-61202.19.0.apk",
+  "sha256": "754723cf93ea23a58b21bee28af838f58608b1f5245c2576b33ccdcbbbc8d6b6",
   "package": "com.dotgee.anbuwatch",
-  "notes": "개발자 메뉴를 간단하게 정리했어요. 관찰모드, 어르신폰, 공폰을 각각 켜고 끌 수 있고, 여러 개를 같이 켤 수 있어요. 켜 둔 역할은 앱을 다시 켜도 그대로예요.",
-  "size": 5106650
+  "notes": "개발자 메뉴의 '볼 화면 고르기'를 없앴어요. 관찰모드가 켜져 있으면 화면은 늘 관찰모드이고, 개발자 메뉴에서 어르신폰 화면을 잠깐 볼 수 있어요. 내 폰이 어르신폰 역할도 하면 어르신 상세의 어르신폰 쪽에 내 폰 기록이 바로 보여요.",
+  "size": 5107182
 }
