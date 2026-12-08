@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "61207.8.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.8.0/simplecut-61207.8.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.8.0/simplecut-61207.8.0.apk",
-  "sha256": "be65177323461940a78ba23f23bcf10792cdb673e4585a760a61ab619dfdb7c1",
+  "versionCode": 11,
+  "versionName": "61207.9.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.9.0/simplecut-61207.9.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.9.0/simplecut-61207.9.0.apk",
+  "sha256": "6a2cecbdb48d0390dd20b3590e63f4cd8bc54f53a81bc0cd753115ac002079a8",
   "package": "com.smh.simplecut",
-  "notes": "대형 업데이트\n• 오버레이(PIP): 영상·사진을 위에 겹치기, 메인↔오버레이 전환\n• 효과 36종(흔들림·글리치·VHS·필름·빛샘·분할화면 등) 타임라인 효과 트랙\n• 인스타 스타일 글자: 줄별 배경 박스, 외곽선·네온·타자기, 정렬, 인스타 프리셋 16종 + 움직이는 프리셋 8종\n• 글자 마스크: 글자 안에만 영상 보이기(바깥 검정·흰색·색·블러·어둡게), 키프레임으로 움직이기\n• 키프레임(◇ 버튼): 위치·크기·회전·투명도\n• 마스크(원·사각·하트·별·선·미러), 크로마키(그린스크린), 불투명도\n• 클립 인/아웃 애니메이션, 새 전환 7종, 디졸브 소리 자연스럽게 겹침\n• 재생 중 화면 버벅임 개선",
-  "size": 24514861
+  "notes": "• 읽어주기(TTS): 글자나 직접 쓴 글을 목소리로 넣기 (목소리·빠르기·높낮이)\n• 속도 곡선: 몽타주·히어로·총알·점프컷·플래시 인/아웃 등\n• 그리기: 손가락으로 그려서 화면에 넣기 (네온 펜)\n• 배경에 사진 넣기\n• 글꼴 가져오기 (ttf·otf)\n• 자동 보정 (조정 › ✨ 자동 보정)\n• 내보내기 화질 고르기 (낮게·추천·높게), HEVC로 작게 저장",
+  "size": 24564045
 }
