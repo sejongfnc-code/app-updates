@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "61202.17.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.17.0/anbuwatch-61202.17.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.17.0/anbuwatch-61202.17.0.apk",
-  "sha256": "0bc2d1c0b8255c8ea986ae7981a5b2c7befa184b74c530085533f70939354564",
+  "versionCode": 27,
+  "versionName": "61202.18.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.18.0/anbuwatch-61202.18.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.18.0/anbuwatch-61202.18.0.apk",
+  "sha256": "0e611c7c30e9ca29225e958c715c5a93c8a6ceccc0030854174b23bdefcd9594",
   "package": "com.dotgee.anbuwatch",
-  "notes": "어르신 본인 폰(어르신폰) 역할을 넣었어요. 카메라·마이크 없이 움직임·화면·충전 신호만 30분마다 보내요. 담당자는 공폰+어르신폰, 공폰만, 어르신폰만 중에서 고를 수 있고, 상세 화면에서 옆으로 밀어 두 폰 기록을 봐요. 관리일지에 제공 방법·시간·서비스 내용·위기 징후·보호자 연락·작성자 칸과 '보이는 항목' 설정을 넣었어요.",
-  "size": 5104354
+  "notes": "개발자 메뉴를 간단하게 정리했어요. 관찰모드, 어르신폰, 공폰을 각각 켜고 끌 수 있고, 여러 개를 같이 켤 수 있어요. 켜 둔 역할은 앱을 다시 켜도 그대로예요.",
+  "size": 5106650
 }
