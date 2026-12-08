@@ -1,10 +1,10 @@
 {
-  "versionCode": 40,
-  "versionName": "61202.24.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.1/anbuwatch-61202.24.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.1/anbuwatch-61202.24.1.apk",
-  "sha256": "b428e2717aa2c33558b8282307f4f0ef85a3e3daa9266d9db8c942bd5d770e64",
+  "versionCode": 41,
+  "versionName": "61202.25.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.25.0/anbuwatch-61202.25.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.25.0/anbuwatch-61202.25.0.apk",
+  "sha256": "a584e46b80dc64dc2f3e51be49a834caae78b7c4000dc61d757cf5ca69206b1d",
   "package": "com.dotgee.anbuwatch",
-  "notes": "상태 배지가 '주의'처럼 두 글자 모두 보이게 고쳤어요.",
-  "size": 5126018
+  "notes": "상세 화면 칸마다 감추기/열기, 내보내기는 숨긴 항목 기본 제외, 알림 기록은 맨 아래 버튼으로 따로 보기, 정책 알리미 칸(틀) 추가",
+  "size": 5131358
 }
