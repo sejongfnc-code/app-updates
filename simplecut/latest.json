@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "61207.5.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.5.0/simplecut-61207.5.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.5.0/simplecut-61207.5.0.apk",
-  "sha256": "56969ea00023e52c4ab255d253f2ca1ca3c3662ceb9f5c0e2b501d00363aa931",
+  "versionCode": 8,
+  "versionName": "61207.6.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.6.0/simplecut-61207.6.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.6.0/simplecut-61207.6.0.apk",
+  "sha256": "cd81535a69388f4df2fefd9bb136571d99ae00dff8041d9972c236b7a57b5b92",
   "package": "com.smh.simplecut",
-  "notes": "자르기·비율을 고르면 영상을 가운데로 꽉 채워 놓음 · 타임라인을 훑는 동안 미리보기가 바로바로 바뀜 · 앱 이름 홍캡컷",
-  "size": 24399345
+  "notes": "영상·사진을 가져올 때 '갤러리'(삼성 갤러리)와 '사진 선택기' 중에서 고를 수 있어요",
+  "size": 24415873
 }
