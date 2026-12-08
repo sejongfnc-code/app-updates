@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "61202.13.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.3/anbuwatch-61202.13.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.3/anbuwatch-61202.13.3.apk",
-  "sha256": "da545b3e34481b61d789bce7ce51f8f1fec94cbf8cce02be277ed6a15e9807ac",
+  "versionCode": 23,
+  "versionName": "61202.14.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.14.0/anbuwatch-61202.14.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.14.0/anbuwatch-61202.14.0.apk",
+  "sha256": "ca235a4229baf901846276f12e3cc79df4aa089489b1eca30ab2884b11268148",
   "package": "com.dotgee.anbuwatch",
-  "notes": "새벽에 인사한 뒤 카메라가 끊겨 감시가 멈추던 문제를 고쳤어요. 카메라 그림이 30초 넘게 안 오면 카메라를 다시 열고, 3분 넘게 안 오면 가족과 담당자에게 알려요. 앱이 꺼졌을 때 다시 켜는 길을 보강하고, 앱이 멈춘 이유와 인사 재생 시각을 기록해요.",
-  "size": 5024590
+  "notes": "담당자 화면을 새로 꾸몄어요. 어르신 상세 맨 위에 지금 상태가 정상·주의·위험 색으로 나오고, 예전 '신호 끊김'이나 '카메라 멈춤' 알림 때문에 계속 주의로 보이던 문제를 고쳤어요(지난 알림은 알림 기록에만 남아요). 상세 화면은 4초마다 저절로 새로 고쳐지고 소식이 몇 분 전인지 보여요. 첫 화면 버튼은 한 줄로 모으고 '보기' 버튼 하나로 카드·바둑판·리스트를 바꿔요. 카드는 한 줄에 한 분씩 크게 보여요. 공폰 소식은 10분마다 올리고 25분 넘게 없으면 신호 끊김으로 봐요. 낙상·긴급 같은 알림은 그대로 바로 가요.",
+  "size": 5029274
 }
