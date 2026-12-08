@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "61207.10.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.10.0/simplecut-61207.10.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.10.0/simplecut-61207.10.0.apk",
-  "sha256": "3e1b85d6526796d6bd0593f067953dcfd3dd06d827a3a9840d2dc3a721a90bd8",
+  "versionCode": 13,
+  "versionName": "61207.11.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.11.0/simplecut-61207.11.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.11.0/simplecut-61207.11.0.apk",
+  "sha256": "ea72fe2deee606f70ff616e3baba036267e46cb0392249feeed38486d036ad8c",
   "package": "com.smh.simplecut",
-  "notes": "속도 개선\n• 타임라인 썸네일: 여러 영상을 동시에, 재생선 근처부터 뽑고, 저장해 둬서 다시 열면 바로 보여요\n• 아직 안 뽑힌 칸은 가까운 장면으로 먼저 채워요\n• 효과 세기·길이·종류를 바꿀 때 미리보기를 다시 만들지 않아요\n• 재생 중 화면·파형 그리기 가볍게",
-  "size": 24564053
+  "notes": "• 마스크를 화면에서 직접 옮기고 키우고 돌리기 (노란 안내선)\n• 자동 자막 스타일 한 번에 바꾸기 (인스타 스타일 16종, 위치·크기)",
+  "size": 24580441
 }
