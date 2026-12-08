@@ -1,10 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "61202.23.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.23.1/anbuwatch-61202.23.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.23.1/anbuwatch-61202.23.1.apk",
-  "sha256": "f64c272f7df3e357fb0619219f9342137f30982d958c7ba20c30302f7fb464ec",
+  "versionCode": 39,
+  "versionName": "61202.24.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.0/anbuwatch-61202.24.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.0/anbuwatch-61202.24.0.apk",
+  "sha256": "f9a56e0faf9dadb595437062229ee69633fbee0f38dd82f5e0f8ef41aaa08496",
   "package": "com.dotgee.anbuwatch",
-  "notes": "관찰자 화면에서 배터리 % 바로 옆에 공폰·어르신폰 온도가 보여요. 상태 배지가 '주의' 두 글자 모두 보이게 했어요.",
-  "size": 5125618
+  "notes": "일지 내보내기에서 파일을 만든 뒤 '공유하기' 버튼으로 카톡·문자·메일 등에 보낼 수 있어요.",
+  "size": 5126038
 }
