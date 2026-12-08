@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "61207.9.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.9.0/simplecut-61207.9.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.9.0/simplecut-61207.9.0.apk",
-  "sha256": "6a2cecbdb48d0390dd20b3590e63f4cd8bc54f53a81bc0cd753115ac002079a8",
+  "versionCode": 12,
+  "versionName": "61207.10.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.10.0/simplecut-61207.10.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.10.0/simplecut-61207.10.0.apk",
+  "sha256": "3e1b85d6526796d6bd0593f067953dcfd3dd06d827a3a9840d2dc3a721a90bd8",
   "package": "com.smh.simplecut",
-  "notes": "• 읽어주기(TTS): 글자나 직접 쓴 글을 목소리로 넣기 (목소리·빠르기·높낮이)\n• 속도 곡선: 몽타주·히어로·총알·점프컷·플래시 인/아웃 등\n• 그리기: 손가락으로 그려서 화면에 넣기 (네온 펜)\n• 배경에 사진 넣기\n• 글꼴 가져오기 (ttf·otf)\n• 자동 보정 (조정 › ✨ 자동 보정)\n• 내보내기 화질 고르기 (낮게·추천·높게), HEVC로 작게 저장",
-  "size": 24564045
+  "notes": "속도 개선\n• 타임라인 썸네일: 여러 영상을 동시에, 재생선 근처부터 뽑고, 저장해 둬서 다시 열면 바로 보여요\n• 아직 안 뽑힌 칸은 가까운 장면으로 먼저 채워요\n• 효과 세기·길이·종류를 바꿀 때 미리보기를 다시 만들지 않아요\n• 재생 중 화면·파형 그리기 가볍게",
+  "size": 24564053
 }
