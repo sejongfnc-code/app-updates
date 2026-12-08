@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "61207.4.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.4.0/simplecut-61207.4.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.4.0/simplecut-61207.4.0.apk",
-  "sha256": "33d4741398e09f033bdb6249054747467eb1018daabf8b91816348b8fa493eea",
+  "versionCode": 7,
+  "versionName": "61207.5.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.5.0/simplecut-61207.5.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.5.0/simplecut-61207.5.0.apk",
+  "sha256": "56969ea00023e52c4ab255d253f2ca1ca3c3662ceb9f5c0e2b501d00363aa931",
   "package": "com.smh.simplecut",
-  "notes": "캡컷과 같은 화면으로 새 단장 · 어떤 비율에서도 영상 눌러서 옮기기·키우기·돌리기 · 타임라인 훑으면 바로바로 보임 · 길게 눌러 순서 바꾸기 · 배경 흐림 세기 · 해상도·프레임 고르기",
+  "notes": "자르기·비율을 고르면 영상을 가운데로 꽉 채워 놓음 · 타임라인을 훑는 동안 미리보기가 바로바로 바뀜 · 앱 이름 홍캡컷",
   "size": 24399345
 }
