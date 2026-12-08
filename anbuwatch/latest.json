@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "61202.13.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.2/anbuwatch-61202.13.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.2/anbuwatch-61202.13.2.apk",
-  "sha256": "2ad13cac1913b1ad3525d14f10eb8179f9dc1a76fcae46f7e9b8df957c959e2f",
+  "versionCode": 22,
+  "versionName": "61202.13.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.3/anbuwatch-61202.13.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.13.3/anbuwatch-61202.13.3.apk",
+  "sha256": "da545b3e34481b61d789bce7ce51f8f1fec94cbf8cce02be277ed6a15e9807ac",
   "package": "com.dotgee.anbuwatch",
-  "notes": "충전기가 꽂혀 있는데도 '충전이 끊겼어요'로 보이던 문제를 고쳤어요. 다시 꽂히면 그 알림은 바로 지워집니다.",
-  "size": 5017966
+  "notes": "새벽에 인사한 뒤 카메라가 끊겨 감시가 멈추던 문제를 고쳤어요. 카메라 그림이 30초 넘게 안 오면 카메라를 다시 열고, 3분 넘게 안 오면 가족과 담당자에게 알려요. 앱이 꺼졌을 때 다시 켜는 길을 보강하고, 앱이 멈춘 이유와 인사 재생 시각을 기록해요.",
+  "size": 5024590
 }
