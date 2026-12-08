@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "61207.11.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.11.0/simplecut-61207.11.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.11.0/simplecut-61207.11.0.apk",
-  "sha256": "ea72fe2deee606f70ff616e3baba036267e46cb0392249feeed38486d036ad8c",
+  "versionCode": 14,
+  "versionName": "61207.12.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.12.0/simplecut-61207.12.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.12.0/simplecut-61207.12.0.apk",
+  "sha256": "61e2a0505ac6948cc6ed9766bdfe60c129bd7a43db9f885bd5d65306ac77b46b",
   "package": "com.smh.simplecut",
-  "notes": "• 마스크를 화면에서 직접 옮기고 키우고 돌리기 (노란 안내선)\n• 자동 자막 스타일 한 번에 바꾸기 (인스타 스타일 16종, 위치·크기)",
-  "size": 24580441
+  "notes": "• 음악 301곡으로 늘림 (CC0, 분위기 15가지: 브이로그·신나는·감성·잔잔한·귀여운·긴장감·레트로·시네마틱·힙합/비트·어쿠스틱·일렉트로닉·피아노·여행·운동·웃긴)\n• 음악·효과음 검색, 캡컷처럼 분위기 타일, 즐겨찾기(☆), 최근 사용",
+  "size": 24580437
 }
