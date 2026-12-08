@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "61202.20.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.20.0/anbuwatch-61202.20.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.20.0/anbuwatch-61202.20.0.apk",
-  "sha256": "9a42a1735fcd4412d8378aa596dfe59eaecbe61324818cae5ff0011ed3eeb96b",
+  "versionCode": 31,
+  "versionName": "61202.20.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.20.1/anbuwatch-61202.20.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.20.1/anbuwatch-61202.20.1.apk",
+  "sha256": "4fec4cbb4ae9f97aaaccc6fcc9174b23bda347931d0088003fa34a709e661f66",
   "package": "com.dotgee.anbuwatch",
-  "notes": "어르신 상세 화면이 바뀌었어요. 맨 위에 '오늘 한 줄'이 크게 나오고, 레이더 둘이 육각형 하나(담당자 판단 4칸 + 공폰 자동 2칸)로 합쳐졌어요. 순서는 상태 → 오늘 한 줄 → 육각형 → 관리일지 → 최근 7일 막대 → 24시간 띠예요. 자동 점수 6가지 근거는 육각형 아래에서 펼쳐 볼 수 있어요.",
-  "size": 5113194
+  "notes": "화면이 가끔 번쩍이거나 깨지듯 보이던 문제를 줄였어요. 4초마다 화면을 통째로 다시 만들던 것을 내용이 달라질 때만 바꾸도록 했고, 다시 그릴 때 맨 위나 엉뚱한 쪽이 잠깐 보이던 것도 고쳤어요.",
+  "size": 5120918
 }
