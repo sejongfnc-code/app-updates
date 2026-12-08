@@ -1,10 +1,10 @@
 {
-  "versionCode": 39,
-  "versionName": "61202.24.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.0/anbuwatch-61202.24.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.0/anbuwatch-61202.24.0.apk",
-  "sha256": "f9a56e0faf9dadb595437062229ee69633fbee0f38dd82f5e0f8ef41aaa08496",
+  "versionCode": 40,
+  "versionName": "61202.24.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.1/anbuwatch-61202.24.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.24.1/anbuwatch-61202.24.1.apk",
+  "sha256": "b428e2717aa2c33558b8282307f4f0ef85a3e3daa9266d9db8c942bd5d770e64",
   "package": "com.dotgee.anbuwatch",
-  "notes": "일지 내보내기에서 파일을 만든 뒤 '공유하기' 버튼으로 카톡·문자·메일 등에 보낼 수 있어요.",
-  "size": 5126038
+  "notes": "상태 배지가 '주의'처럼 두 글자 모두 보이게 고쳤어요.",
+  "size": 5126018
 }
