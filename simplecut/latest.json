@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "61207.12.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.12.0/simplecut-61207.12.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.12.0/simplecut-61207.12.0.apk",
-  "sha256": "61e2a0505ac6948cc6ed9766bdfe60c129bd7a43db9f885bd5d65306ac77b46b",
+  "versionCode": 15,
+  "versionName": "61207.13.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.13.0/simplecut-61207.13.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.13.0/simplecut-61207.13.0.apk",
+  "sha256": "35376c20429185182e63549b66faec8b29bbe05164b9e53d42131edd83b2992b",
   "package": "com.smh.simplecut",
-  "notes": "• 음악 301곡으로 늘림 (CC0, 분위기 15가지: 브이로그·신나는·감성·잔잔한·귀여운·긴장감·레트로·시네마틱·힙합/비트·어쿠스틱·일렉트로닉·피아노·여행·운동·웃긴)\n• 음악·효과음 검색, 캡컷처럼 분위기 타일, 즐겨찾기(☆), 최근 사용",
-  "size": 24580437
+  "notes": "• 메뉴 자리·이름을 캡컷과 같게: 편집·오디오·텍스트·편집효과·오버레이·캡션 …\n• 영상 고르면 크게 미리보기 → 자르기·HD·추가\n• 위: X · 🔍 기능 찾기 · 해상도(AI UHD) · 내보내기\n• 텍스트: AI 텍스트 효과, 텍스트 템플릿, 자동 가사, 텍스트를 오디오로 변환\n• 영상: 비트, 보정, 동영상 품질, 배경 제거, 모션 블러, 자동 리프레임\n• 소리: 노이즈 제거, 음성 아이솔레이션, 음성 보정, 음성 변조, 추출됨\n• 커버: 장면·앨범 사진 + 글자",
+  "size": 25130981
 }
