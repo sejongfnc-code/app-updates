@@ -1,10 +1,10 @@
 {
-  "versionCode": 42,
-  "versionName": "61202.26.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.0/anbuwatch-61202.26.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.0/anbuwatch-61202.26.0.apk",
-  "sha256": "88a6c9ad835125de2582d762b80d581d9c6154504eff2dc56a6d1e1ea1cda24f",
+  "versionCode": 43,
+  "versionName": "61202.26.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.1/anbuwatch-61202.26.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.1/anbuwatch-61202.26.1.apk",
+  "sha256": "98a08b35a38b8bfdb70c8ac52affa38a500cec8aee60c4bd6a3865dcf060375d",
   "package": "com.dotgee.anbuwatch",
-  "notes": "관리일지에 비상연락망·혜택 점검·건강검진·사고 보고·학대 점검표·건강 세부기록 등 칸 추가 (안 쓰는 칸은 감추기)",
-  "size": 5179942
+  "notes": "어르신 상세 맨 위 상태 배지('주의' 등)가 잘리지 않게 고쳤어요.",
+  "size": 5181094
 }
