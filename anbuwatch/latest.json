@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "61202.16.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.16.0/anbuwatch-61202.16.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.16.0/anbuwatch-61202.16.0.apk",
-  "sha256": "2c14e85d33c2ea51eb065ee1dcc1a98f00aadfa4415b468d648b1a4511a81791",
+  "versionCode": 26,
+  "versionName": "61202.17.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.17.0/anbuwatch-61202.17.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.17.0/anbuwatch-61202.17.0.apk",
+  "sha256": "0bc2d1c0b8255c8ea986ae7981a5b2c7befa184b74c530085533f70939354564",
   "package": "com.dotgee.anbuwatch",
-  "notes": "상담·관찰 내용과 조치 사항은 저장 버튼을 눌러 확인해야 저장되고, 저장하면 잠겨요. 나갈 때 저장하지 않은 글이 있으면 물어봐요. 관리일지에 7일 막대, 24시간 띠, 레이더 그래프를 넣었어요.",
-  "size": 5059778
+  "notes": "어르신 본인 폰(어르신폰) 역할을 넣었어요. 카메라·마이크 없이 움직임·화면·충전 신호만 30분마다 보내요. 담당자는 공폰+어르신폰, 공폰만, 어르신폰만 중에서 고를 수 있고, 상세 화면에서 옆으로 밀어 두 폰 기록을 봐요. 관리일지에 제공 방법·시간·서비스 내용·위기 징후·보호자 연락·작성자 칸과 '보이는 항목' 설정을 넣었어요.",
+  "size": 5104354
 }
