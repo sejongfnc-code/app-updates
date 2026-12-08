@@ -1,38 +1,74 @@
 {
  "v": 1,
- "updated": "2026-12-07",
- "note": "CC0 1.0 only. Music: HoliznaCC0 (Free Music Archive, CC0 per track page). SFX: Freesound items whose page license is CC0 1.0.",
+ "updated": "2026-12-09",
+ "note": "CC0 1.0 only. Music: HoliznaCC0, Komiku, Monplaisir, Loyalty Freak Music (Free Music Archive, CC0 checked on each track page). SFX: Freesound items whose page license is CC0 1.0.",
  "music": {
   "cats": [
    {
-    "id": "chill",
-    "name": "잔잔·로파이"
+    "id": "vlog",
+    "name": "브이로그"
    },
    {
-    "id": "bright",
-    "name": "밝은"
+    "id": "upbeat",
+    "name": "신나는"
    },
    {
     "id": "emotional",
-    "name": "감성·뮤직박스"
+    "name": "감성"
    },
    {
     "id": "calm",
-    "name": "평온·자연"
+    "name": "잔잔한"
    },
    {
-    "id": "game",
-    "name": "게임·레트로"
+    "id": "cute",
+    "name": "귀여운"
    },
    {
-    "id": "night",
-    "name": "긴장·밤"
+    "id": "tense",
+    "name": "긴장감"
+   },
+   {
+    "id": "retro",
+    "name": "레트로"
+   },
+   {
+    "id": "cinematic",
+    "name": "시네마틱"
+   },
+   {
+    "id": "hiphop",
+    "name": "힙합/비트"
+   },
+   {
+    "id": "acoustic",
+    "name": "어쿠스틱"
+   },
+   {
+    "id": "electronic",
+    "name": "일렉트로닉"
+   },
+   {
+    "id": "piano",
+    "name": "피아노"
+   },
+   {
+    "id": "travel",
+    "name": "여행"
+   },
+   {
+    "id": "workout",
+    "name": "운동"
+   },
+   {
+    "id": "funny",
+    "name": "웃긴"
    }
   ],
   "items": [
    {
     "id": "m00",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "When Time Called Me Darling ( Lofi, Relaxing, Chill)",
     "artist": "HoliznaCC0",
     "dur": 215304,
@@ -40,11 +76,20 @@
     "ext": "mp3",
     "sha256": "ab4571d755217ea23707be528e75956f738a6413824a2c272f35eb928cfa65fb",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/when-time-called-me-darling-lofi-relaxing-chill/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/when-time-called-me-darling-lofi-relaxing-chill/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m01",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "One Night In France ( Lofi, Nostalgic, Chill )",
     "artist": "HoliznaCC0",
     "dur": 194808,
@@ -52,11 +97,20 @@
     "ext": "mp3",
     "sha256": "9043a6d5468598f9ff9ec1e70970e9690f324dedea160f2bc266eec9e883d7b0",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/one-night-in-france-lofi-nostalgic-chill/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/one-night-in-france-lofi-nostalgic-chill/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m02",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "Bubbles ( Lofi , Bright , Relaxed )",
     "artist": "HoliznaCC0",
     "dur": 147648,
@@ -64,11 +118,20 @@
     "ext": "mp3",
     "sha256": "73efb557d8cfcca0f5cf3b435d3a0157bf9a702115b55266b8a2529f3997b542",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m03",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "Roof Tops",
     "artist": "HoliznaCC0",
     "dur": 214464,
@@ -76,11 +139,20 @@
     "ext": "mp3",
     "sha256": "f6e619fbfdc0898c409494d5c810d34d9cd29be2b75bb2d8c197e1edb37155b5",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m04",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "Summer Felt Longer Then",
     "artist": "HoliznaCC0",
     "dur": 227976,
@@ -88,11 +160,20 @@
     "ext": "mp3",
     "sha256": "fa615bf095ca2cbfa171ad81a84019c74f9baad1b4553607e106fa0bee2480c4",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/summer-felt-longer-then/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/summer-felt-longer-then/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m05",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "The Last Long Day",
     "artist": "HoliznaCC0",
     "dur": 144552,
@@ -100,11 +181,20 @@
     "ext": "mp3",
     "sha256": "dfbbe05c9b010e158a122795676c1724091ebb290bd308ca72a82ac61bd29949",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/the-last-long-day/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/the-last-long-day/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m06",
-    "cat": "chill",
+    "cat": "vlog",
     "name": "August Never Lasts",
     "artist": "HoliznaCC0",
     "dur": 158088,
@@ -112,11 +202,20 @@
     "ext": "mp3",
     "sha256": "4d21118ad4d45347d61cb19d54641f0134a8a286d666dc2483a3bd9ddbce8160",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/august-never-lasts/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/august-never-lasts/",
+    "mood": "브이로그",
+    "tags": [
+     "브이로그",
+     "일상",
+     "로파이",
+     "vlog",
+     "lofi",
+     "daily"
+    ]
    },
    {
     "id": "m07",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Feeling Human Again",
     "artist": "HoliznaCC0",
     "dur": 230856,
@@ -124,11 +223,20 @@
     "ext": "mp3",
     "sha256": "896a6ddf192c6bca7f135d44bd42c7070b263215039cde22f19501f9beb9dbaf",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/feeling-human-again/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/feeling-human-again/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m08",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Toy Box",
     "artist": "HoliznaCC0",
     "dur": 155832,
@@ -136,11 +244,20 @@
     "ext": "mp3",
     "sha256": "98ab5546dfbb10d4c31f6c7d29c1bc70407fdb405d9b49d206ee89a4ccb1dee0",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/toy-box/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/toy-box/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m09",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Foley Of Man",
     "artist": "HoliznaCC0",
     "dur": 135000,
@@ -148,11 +265,20 @@
     "ext": "mp3",
     "sha256": "385a66b81485f91bc85f405623a877adff0708d8e3297a59ff44d266dcc38322",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/foley-of-man/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/foley-of-man/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m10",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Hope On Repeat",
     "artist": "HoliznaCC0",
     "dur": 163728,
@@ -160,11 +286,20 @@
     "ext": "mp3",
     "sha256": "e781cf3926ea5b769f3b5667011234f4524cbcb06e539ba563c7f15fd805477a",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/hope-on-repeat/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up/hope-on-repeat/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m11",
-    "cat": "emotional",
+    "cat": "piano",
     "name": "Music Box 1",
     "artist": "HoliznaCC0",
     "dur": 125088,
@@ -172,11 +307,19 @@
     "ext": "mp3",
     "sha256": "62966ef98d019677303811b89fdf7fe853c3679e7af0ca883498077b7ff4427f",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-1-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-1-1/",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical"
+    ]
    },
    {
     "id": "m12",
-    "cat": "emotional",
+    "cat": "piano",
     "name": "Music Box 2",
     "artist": "HoliznaCC0",
     "dur": 68184,
@@ -184,11 +327,19 @@
     "ext": "mp3",
     "sha256": "141881910e04b5db2f68a1ffecb8cafba29df80159ceb35e37bd669ca2f3a53e",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-2-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-2-1/",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical"
+    ]
    },
    {
     "id": "m13",
-    "cat": "emotional",
+    "cat": "piano",
     "name": "Music Box 3",
     "artist": "HoliznaCC0",
     "dur": 51240,
@@ -196,11 +347,19 @@
     "ext": "mp3",
     "sha256": "f765d9384fbc90c75d405c1874d010a76b90c6f2ed4a0e48f69fc136d4dcf5da",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-3/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-3/",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical"
+    ]
    },
    {
     "id": "m14",
-    "cat": "emotional",
+    "cat": "piano",
     "name": "Music Box 4",
     "artist": "HoliznaCC0",
     "dur": 59448,
@@ -208,11 +367,19 @@
     "ext": "mp3",
     "sha256": "2a31d6d33d6dbe6977c047ae03b8ee73cf67c69550026b4ca98cead513092575",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-4/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-4/",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical"
+    ]
    },
    {
     "id": "m15",
-    "cat": "game",
+    "cat": "retro",
     "name": "Jade 1",
     "artist": "HoliznaCC0",
     "dur": 136584,
@@ -220,11 +387,20 @@
     "ext": "mp3",
     "sha256": "6d0f412463f4aa016190402b5f4845d97122f816bf6fef31c0cc19fd99af19ea",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-1/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m16",
-    "cat": "game",
+    "cat": "retro",
     "name": "Jade 2",
     "artist": "HoliznaCC0",
     "dur": 162960,
@@ -232,11 +408,20 @@
     "ext": "mp3",
     "sha256": "bdf6071989adbfe48fac2b8aee693843c6785c8b21eeac70e26a777c95975440",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-2/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-2/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m17",
-    "cat": "game",
+    "cat": "retro",
     "name": "Jade 3",
     "artist": "HoliznaCC0",
     "dur": 199632,
@@ -244,11 +429,20 @@
     "ext": "mp3",
     "sha256": "77a779fbd78b11a7be8539043fa03275eaeaa2dc4835b6000b8be4fffe55bdaa",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-3/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-3/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m18",
-    "cat": "game",
+    "cat": "retro",
     "name": "Jade 4",
     "artist": "HoliznaCC0",
     "dur": 169008,
@@ -256,7 +450,16 @@
     "ext": "mp3",
     "sha256": "2029326616ed40bd95c877a797bd4f99bdcb849d958718f8f5e9b43cb3ad10b5",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-4/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-4/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m19",
@@ -268,7 +471,16 @@
     "ext": "mp3",
     "sha256": "0be41c6f81287f962e801b11281f32d8063a9cc0a4f14fe4bb7922efdfd13c7b",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/kodama/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/kodama/",
+    "mood": "잔잔한",
+    "tags": [
+     "잔잔한",
+     "편안한",
+     "힐링",
+     "calm",
+     "relax",
+     "chill"
+    ]
    },
    {
     "id": "m20",
@@ -280,7 +492,16 @@
     "ext": "mp3",
     "sha256": "dc5d6777d1d1027380432683a4da0aa9b4db093fe44bae02d5c48559092964bb",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/kitsune/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/kitsune/",
+    "mood": "잔잔한",
+    "tags": [
+     "잔잔한",
+     "편안한",
+     "힐링",
+     "calm",
+     "relax",
+     "chill"
+    ]
    },
    {
     "id": "m21",
@@ -292,7 +513,16 @@
     "ext": "mp3",
     "sha256": "3597872fc7111c6b95e3513b6b6708df84c0572ae0baad6042ce0e9310f7a6ff",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/tengu/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/tengu/",
+    "mood": "잔잔한",
+    "tags": [
+     "잔잔한",
+     "편안한",
+     "힐링",
+     "calm",
+     "relax",
+     "chill"
+    ]
    },
    {
     "id": "m22",
@@ -304,11 +534,20 @@
     "ext": "mp3",
     "sha256": "405bc4373a362c41e663b53015a4afc307737163381d30322c07972af7098d1d",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/tanuki/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/nature-spirit/tanuki/",
+    "mood": "잔잔한",
+    "tags": [
+     "잔잔한",
+     "편안한",
+     "힐링",
+     "calm",
+     "relax",
+     "chill"
+    ]
    },
    {
     "id": "m23",
-    "cat": "night",
+    "cat": "tense",
     "name": "ITS A TRAP",
     "artist": "HoliznaCC0",
     "dur": 71040,
@@ -316,11 +555,20 @@
     "ext": "mp3",
     "sha256": "4432d7f9676a395b0f22682c8467ab2f5dbac602a57f55c54eeefb515dec4f6b",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/its-a-trap-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/its-a-trap-1/",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense"
+    ]
    },
    {
     "id": "m24",
-    "cat": "night",
+    "cat": "tense",
     "name": "Childs Play",
     "artist": "HoliznaCC0",
     "dur": 170976,
@@ -328,11 +576,20 @@
     "ext": "mp3",
     "sha256": "a2d53b532533af26805f996728efa56ca69680455c0ab3b917589d90b3558f9b",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/childs-play-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/childs-play-1/",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense"
+    ]
    },
    {
     "id": "m25",
-    "cat": "night",
+    "cat": "tense",
     "name": "Serial",
     "artist": "HoliznaCC0",
     "dur": 148464,
@@ -340,11 +597,20 @@
     "ext": "mp3",
     "sha256": "1680fc5abd4b381a98ad9eb3d8a6910533def62926f232fb3c0745b7e43d9ea6",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/serial-1/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/serial-1/",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense"
+    ]
    },
    {
     "id": "m26",
-    "cat": "night",
+    "cat": "tense",
     "name": "Skill Test",
     "artist": "HoliznaCC0",
     "dur": 150840,
@@ -352,11 +618,20 @@
     "ext": "mp3",
     "sha256": "f33c559f557cf1158ccbfc9b0dce724f964495039ef4abe3f10b5744f0cbb193",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/skill-test/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/after-dark/skill-test/",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense"
+    ]
    },
    {
     "id": "m27",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Conditional Love",
     "artist": "HoliznaCC0",
     "dur": 177720,
@@ -364,11 +639,20 @@
     "ext": "mp3",
     "sha256": "4605c117649114ab411378a1992f2b2369f82ed5f242fafc0f88fe7520388d86",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/conditional-love/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/conditional-love/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m28",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "I Thought I Understood",
     "artist": "HoliznaCC0",
     "dur": 166368,
@@ -376,11 +660,20 @@
     "ext": "mp3",
     "sha256": "8c5706a912ac6782a979d226824c80c6e30eb89f10c1993a187dbb8090a041dd",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/i-thought-i-understood/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/i-thought-i-understood/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m29",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "I Was Here",
     "artist": "HoliznaCC0",
     "dur": 202632,
@@ -388,11 +681,20 @@
     "ext": "mp3",
     "sha256": "19f792ede70ef5ae6f89b738185ddc677660cb7d3201c0b9cd67e061a0186493",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/i-was-here/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/i-was-here/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m30",
-    "cat": "bright",
+    "cat": "upbeat",
     "name": "Becoming Without Noticing",
     "artist": "HoliznaCC0",
     "dur": 244752,
@@ -400,11 +702,20 @@
     "ext": "mp3",
     "sha256": "f0b7fbe9738bdcefed9724b28fc716d5589686fddfc28f322e53cae522073e15",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/becoming-without-noticing/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/ivy-vol1/becoming-without-noticing/",
+    "mood": "신나는",
+    "tags": [
+     "신나는",
+     "밝은",
+     "경쾌한",
+     "upbeat",
+     "happy",
+     "energetic"
+    ]
    },
    {
     "id": "m31",
-    "cat": "game",
+    "cat": "retro",
     "name": "Hidden Ending (You)",
     "artist": "HoliznaCC0",
     "dur": 198528,
@@ -412,11 +723,20 @@
     "ext": "mp3",
     "sha256": "9e57dbfaadcaa993d09b3bdeb8e971323f95d3446266edf85eced65ef4179763",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/hidden-ending-you/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/hidden-ending-you/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m32",
-    "cat": "game",
+    "cat": "retro",
     "name": "Pixel Hearts, Real Feelings",
     "artist": "HoliznaCC0",
     "dur": 153408,
@@ -424,11 +744,20 @@
     "ext": "mp3",
     "sha256": "2ebd44d6e4661bf2fb83c079c9cc53af3003fbe3d61baef0434b8a6f1a7aeab0",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/pixel-hearts-real-feelings/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/pixel-hearts-real-feelings/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m33",
-    "cat": "game",
+    "cat": "retro",
     "name": "Save File Summer Route",
     "artist": "HoliznaCC0",
     "dur": 177192,
@@ -436,11 +765,20 @@
     "ext": "mp3",
     "sha256": "fce6b601e2b2aa2bb1d4a8694ee9e6d15125d394ef23b1ac26ac3508407e1618",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/save-file-summer-route/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/save-file-summer-route/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
    },
    {
     "id": "m34",
-    "cat": "game",
+    "cat": "retro",
     "name": "We Could’ve Chosen Each Other",
     "artist": "HoliznaCC0",
     "dur": 227640,
@@ -448,7 +786,2568 @@
     "ext": "mp3",
     "sha256": "c9341ca89c508a883e07c8dbb9db9de3d693290083dfff8492b140c2ed00020d",
     "license": "CC0 1.0",
-    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/we-couldve-chosen-each-other/"
+    "source": "https://freemusicarchive.org/music/holiznacc0/love-retro-gaming-soundtrack/we-couldve-chosen-each-other/",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
+   },
+   {
+    "id": "m35",
+    "cat": "piano",
+    "name": "Music Box 8",
+    "artist": "HoliznaCC0",
+    "dur": 69773,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m35.mp3",
+    "ext": "mp3",
+    "sha256": "9fea61c5a37f37a854e20c612017756c3ed7862f0514aac3dbe2d4bf20f6d766",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-8/",
+    "album": "Simple Music Box",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chamber music",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m36",
+    "cat": "piano",
+    "name": "Music Box 11",
+    "artist": "HoliznaCC0",
+    "dur": 55458,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m36.mp3",
+    "ext": "mp3",
+    "sha256": "558f611d68014ec0181485e134c8440e023421f7b86f02c5d9fb63f58a48a726",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/simple-music-box/music-box-11/",
+    "album": "Simple Music Box",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chamber music",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m37",
+    "cat": "piano",
+    "name": "Drifting Piano",
+    "artist": "HoliznaCC0",
+    "dur": 110524,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m37.mp3",
+    "ext": "mp3",
+    "sha256": "0f06f67630b391942e217cb35e116ef498c069375a33894e7752a8a90ebd7fd1",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/drifting-piano/",
+    "album": "Background Music",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m38",
+    "cat": "piano",
+    "name": "OST Music Box 5",
+    "artist": "HoliznaCC0",
+    "dur": 60003,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m38.mp3",
+    "ext": "mp3",
+    "sha256": "c016993c8fee71d5966e2fbb62dadf9e9b064daee2117c0163edd28e58f11ad9",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/ost-music-box-5/",
+    "album": "Background Music",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m39",
+    "cat": "piano",
+    "name": "OST Music Box 3",
+    "artist": "HoliznaCC0",
+    "dur": 56660,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m39.mp3",
+    "ext": "mp3",
+    "sha256": "d8fbbce996afd7a4f4f557a4e4ca60a0bc2dd6c3f3a4ab0c1fa0205e43bac75d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/ost-music-box-3/",
+    "album": "Background Music",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m40",
+    "cat": "piano",
+    "name": "Improvisation n°807713",
+    "artist": "Monplaisir",
+    "dur": 181499,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m40.mp3",
+    "ext": "mp3",
+    "sha256": "da5b7fbebe514d9c6564e89418195c2dacee8700001192c71276d487da64ac34",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_08_Improvisation_n807713/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "experimental",
+     "folk"
+    ]
+   },
+   {
+    "id": "m41",
+    "cat": "piano",
+    "name": "Improvisation n°8818",
+    "artist": "Monplaisir",
+    "dur": 140042,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m41.mp3",
+    "ext": "mp3",
+    "sha256": "7f3ceebb1869384e9e6522c1ad0217c1ff757d720cb99f77ffebbc515dacc196",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_03_Improvisation_n8818/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "experimental",
+     "folk"
+    ]
+   },
+   {
+    "id": "m42",
+    "cat": "piano",
+    "name": "Juillet",
+    "artist": "Monplaisir",
+    "dur": 153051,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m42.mp3",
+    "ext": "mp3",
+    "sha256": "224021b2738ea9ae2d89832379af785fa3b79cd65aee9a50f3ec55cb6d8125c6",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_06_Juillet/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "experimental",
+     "folk"
+    ]
+   },
+   {
+    "id": "m43",
+    "cat": "piano",
+    "name": "Lullabies For The End Of The World #3",
+    "artist": "HoliznaCC0",
+    "dur": 193306,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m43.mp3",
+    "ext": "mp3",
+    "sha256": "0f68ffc0fa55bb2ecd605abe0c0983bbfdc449fd646a71c9f91620a0603c0778",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/lullabies-for-the-end-of-the-world/lullabies-for-the-end-of-the-world-3/",
+    "album": "Lullabies For The End Of The World",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m44",
+    "cat": "piano",
+    "name": "Lullabies For The End Of The World #4",
+    "artist": "HoliznaCC0",
+    "dur": 169404,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m44.mp3",
+    "ext": "mp3",
+    "sha256": "faaf2999f06b7eafd2ea8d15911665239f048bf4a95e88bb95913e06e7157771",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/lullabies-for-the-end-of-the-world/lullabies-for-the-end-of-the-world-4/",
+    "album": "Lullabies For The End Of The World",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m45",
+    "cat": "piano",
+    "name": "Lullabies For The End Of The World #1",
+    "artist": "HoliznaCC0",
+    "dur": 164885,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m45.mp3",
+    "ext": "mp3",
+    "sha256": "309131403133798c9e53d041567c353e27bd3b62b1f828a144165c23b88b31bc",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/lullabies-for-the-end-of-the-world/lullabies-for-the-end-of-the-world-1/",
+    "album": "Lullabies For The End Of The World",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m46",
+    "cat": "piano",
+    "name": "Remember the time we use to play",
+    "artist": "Komiku",
+    "dur": 96026,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m46.mp3",
+    "ext": "mp3",
+    "sha256": "6e254fe2c1ce9ed5c78bcc6ab33afaef59bbb78913ccaad2dc916dd609b711bc",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Tale_on_the_Late/Komiku_-_Tale_on_the_Late_-_02_Remember_the_time_we_use_to_play/",
+    "album": "Tale on the Late",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "OST",
+     "folk",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m47",
+    "cat": "piano",
+    "name": "We have to do something",
+    "artist": "Komiku",
+    "dur": 118204,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m47.mp3",
+    "ext": "mp3",
+    "sha256": "21b1bfc62b19562107adc2a6b863b6f17baaf52ecc6a2c4f4e562fe4495b36c9",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Tale_on_the_Late/Komiku_-_Tale_on_the_Late_-_12_We_have_to_do_something/",
+    "album": "Tale on the Late",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "OST",
+     "folk",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m48",
+    "cat": "piano",
+    "name": "Village, 2068",
+    "artist": "Komiku",
+    "dur": 131944,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m48.mp3",
+    "ext": "mp3",
+    "sha256": "ef2914f17d3653d37a893ae987d3384d13ddaf7ba4896519875609fb196cc9c0",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Tale_on_the_Late/Komiku_-_Tale_on_the_Late_-_09_Village_2068/",
+    "album": "Tale on the Late",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "포크",
+     "OST",
+     "folk",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m49",
+    "cat": "piano",
+    "name": "Merfolk Music Box",
+    "artist": "Komiku",
+    "dur": 63504,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m49.mp3",
+    "ext": "mp3",
+    "sha256": "ffdc347290b6d0a4bca2a70b08ce13ba0074169fd3bd99edcab35bb934c698e7",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Poupis_incredible_adventures_/Komiku_-_Poupis_incredible_adventures__-_46_Merfolk_Music_Box/",
+    "album": "Poupi's incredible adventures !",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "칩튠",
+     "포크",
+     "OST",
+     "chiptune",
+     "folk",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m50",
+    "cat": "piano",
+    "name": "Ukraine",
+    "artist": "HoliznaCC0",
+    "dur": 161437,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m50.mp3",
+    "ext": "mp3",
+    "sha256": "8d5b0e5a833b7440600b63949bce05757124fef5e5288fa019f3421c3ae1dbc1",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/scores/ukraine/",
+    "album": "Scores",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "OST",
+     "chamber music",
+     "composed music"
+    ]
+   },
+   {
+    "id": "m51",
+    "cat": "piano",
+    "name": "Last Train To Earth",
+    "artist": "HoliznaCC0",
+    "dur": 371670,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m51.mp3",
+    "ext": "mp3",
+    "sha256": "a0a92b981746a5f67c93fda57b59daa2116ce6283f5d103b63b198683d1cb7e9",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/a-small-town-on-pluto/last-train-to-earth/",
+    "album": "A Small Town On Pluto",
+    "mood": "피아노",
+    "tags": [
+     "피아노",
+     "오르골",
+     "piano",
+     "music box",
+     "classical",
+     "클래식",
+     "OST",
+     "composed music",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m52",
+    "cat": "acoustic",
+    "name": "Nobody Needs You",
+    "artist": "HoliznaCC0",
+    "dur": 239517,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m52.mp3",
+    "ext": "mp3",
+    "sha256": "8547801d9e51abcb348ebd6117de198eba4445e6b6489db68d773e1fce2f09ed",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/townies/nobody-needs-you/",
+    "album": "Townies",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "블루스",
+     "로파이",
+     "blues",
+     "lo-fi-folk"
+    ]
+   },
+   {
+    "id": "m53",
+    "cat": "acoustic",
+    "name": "Hop",
+    "artist": "Monplaisir",
+    "dur": 158668,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m53.mp3",
+    "ext": "mp3",
+    "sha256": "82969a70be7c3995a98638e77b1a77409525bd1e9d50b1fe4b4999d0d1d511d6",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele/Monplaisir_-_Relaxing_Ukulele_-_08_Hop/",
+    "album": "Relaxing Ukulele",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m54",
+    "cat": "acoustic",
+    "name": "First",
+    "artist": "Monplaisir",
+    "dur": 109740,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m54.mp3",
+    "ext": "mp3",
+    "sha256": "63c3cc9cd4c01d132c1f2a2c69b94a1f4dc792710cce1f114f3e6d71f4347cf6",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele/Monplaisir_-_Relaxing_Ukulele_-_04_First/",
+    "album": "Relaxing Ukulele",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m55",
+    "cat": "acoustic",
+    "name": "Floating Temple",
+    "artist": "Monplaisir",
+    "dur": 165538,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m55.mp3",
+    "ext": "mp3",
+    "sha256": "b2f4d7b7fa97060d13c3cc5292902171f4cd6251b075eb9b14e6636fac67cea8",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele/Monplaisir_-_Relaxing_Ukulele_-_07_Floating_Temple/",
+    "album": "Relaxing Ukulele",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m56",
+    "cat": "acoustic",
+    "name": "VST guitar",
+    "artist": "HoliznaCC0",
+    "dur": 109584,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m56.mp3",
+    "ext": "mp3",
+    "sha256": "39711c11a56474a1608ed0797ab0e8a386e1a89e5075d240c0ac04e48d262f95",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/vst-guitar/",
+    "album": "Background Music",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "chill-out",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m57",
+    "cat": "acoustic",
+    "name": "La même journée qu'hier",
+    "artist": "Monplaisir",
+    "dur": 139598,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m57.mp3",
+    "ext": "mp3",
+    "sha256": "c0d03d2cb13dc53cea012bf34692c4944894330f6bc2ac1e15bde42c25a60786",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_10_La_mme_journe_quhier/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "클래식",
+     "classical",
+     "experimental"
+    ]
+   },
+   {
+    "id": "m58",
+    "cat": "acoustic",
+    "name": "Ce flou entre nous",
+    "artist": "Monplaisir",
+    "dur": 64653,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m58.mp3",
+    "ext": "mp3",
+    "sha256": "c57a0241f4547777c585ba0dcfc610cb959f691ca05b861e125e45f15ae532c1",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_05_Ce_flou_entre_nous/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "클래식",
+     "classical",
+     "experimental"
+    ]
+   },
+   {
+    "id": "m59",
+    "cat": "acoustic",
+    "name": "Hug Convoy",
+    "artist": "Loyalty Freak Music",
+    "dur": 200542,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m59.mp3",
+    "ext": "mp3",
+    "sha256": "518c5d96eb60b96f0a5ca729df5c2037efa0dd502cbf6811eafb81da500b4085",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_02_Hug_Convoy/",
+    "album": "POSITIVE ATTITUDE !",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m60",
+    "cat": "acoustic",
+    "name": "Belano",
+    "artist": "Monplaisir",
+    "dur": 25704,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m60.mp3",
+    "ext": "mp3",
+    "sha256": "3c8b1f26a547aecf15be590aac330d8a798c70b77c5f76a4ad2744e1ad1eaeb3",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Baisers_de_Sonora/Monplaisir__Cie_-_FAWM2017_-_07_Belano/",
+    "album": "Baisers de Sonora",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "experimental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m61",
+    "cat": "acoustic",
+    "name": "Yippee !",
+    "artist": "Loyalty Freak Music",
+    "dur": 130168,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m61.mp3",
+    "ext": "mp3",
+    "sha256": "81ed37dc3f7197227f27bcfe55f2b735c3fcbd6f51ba1f87b778e41de0c3fd95",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_08_Yippee_/",
+    "album": "POSITIVE ATTITUDE !",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m62",
+    "cat": "acoustic",
+    "name": "Poing Dauphin",
+    "artist": "Monplaisir",
+    "dur": 23380,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m62.mp3",
+    "ext": "mp3",
+    "sha256": "2fb1bc0f9c7126c61204cd30d4c935860c3e0b93e9671ad5837eb6d83ec59b2e",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Bonjour_from_Paris_Nantes_and_Montreal/Monplaisir_-_Bonjour_from_Paris_Nantes_and_Montreal_-_12_Poing_Dauphin/",
+    "album": "Bonjour from Paris, Nantes and Montreal",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "클래식",
+     "classical",
+     "experimental"
+    ]
+   },
+   {
+    "id": "m63",
+    "cat": "acoustic",
+    "name": "Sonora",
+    "artist": "Monplaisir",
+    "dur": 30616,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m63.mp3",
+    "ext": "mp3",
+    "sha256": "163112680b32962677f568923499a8886d5595f7a2b392e54d858962956d78ac",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Baisers_de_Sonora/Monplaisir__Cie_-_FAWM2017_-_03_Sonora/",
+    "album": "Baisers de Sonora",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "experimental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m64",
+    "cat": "acoustic",
+    "name": "Free To Use 5",
+    "artist": "Monplaisir",
+    "dur": 10998,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m64.mp3",
+    "ext": "mp3",
+    "sha256": "57be0a2aa748262a6af0b1718e13a7275e8e1d3c7d052370b600bf15ad414a36",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Free_To_Use/Monplaisir_-_Free_To_Use_-_05_Free_To_Use_5/",
+    "album": "Free To Use",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m65",
+    "cat": "acoustic",
+    "name": "Free To Use 10",
+    "artist": "Monplaisir",
+    "dur": 11416,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m65.mp3",
+    "ext": "mp3",
+    "sha256": "b844fe81138e5a7a4ccea533791fbf6f4ca21b10793a6e3e7eecb5f75c31fe9d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Free_To_Use/Monplaisir_-_Free_To_Use_-_10_Free_To_Use_10/",
+    "album": "Free To Use",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m66",
+    "cat": "acoustic",
+    "name": "Free To Use 12",
+    "artist": "Monplaisir",
+    "dur": 5068,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m66.mp3",
+    "ext": "mp3",
+    "sha256": "496480732c41969a2b84c17063630aa2ea03553b1e7f31b0a0b18a99a1108f92",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Free_To_Use/Monplaisir_-_Free_To_Use_-_12_Free_To_Use_12/",
+    "album": "Free To Use",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m67",
+    "cat": "acoustic",
+    "name": "Ice Cream with you",
+    "artist": "Loyalty Freak Music",
+    "dur": 167445,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m67.mp3",
+    "ext": "mp3",
+    "sha256": "0e7adb26bcd714312daf368eb41f3394e4b5973c87f376ca2be93e51fe3a1936",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_05_Ice_Cream_with_you/",
+    "album": "POSITIVE ATTITUDE !",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m68",
+    "cat": "acoustic",
+    "name": "All The Ugly Space Folk",
+    "artist": "HoliznaCC0",
+    "dur": 109035,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m68.mp3",
+    "ext": "mp3",
+    "sha256": "bfdccfdaa7f3bc17b412239087d55bdea7c1a25b4402239f1958992f71835c64",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/washed-up/all-the-ugly-space-folk/",
+    "album": "Washed Up",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "로파이",
+     "팝",
+     "록",
+     "americana",
+     "instrumental",
+     "lo-fi-folk"
+    ]
+   },
+   {
+    "id": "m69",
+    "cat": "acoustic",
+    "name": "Merfolks Song",
+    "artist": "Komiku",
+    "dur": 1933,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m69.mp3",
+    "ext": "mp3",
+    "sha256": "aaeb7ffd75c87a82c2f61394fbb1041b01a49bf217c75b29690d08ec58be16b9",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Poupis_incredible_adventures_/Komiku_-_Poupis_incredible_adventures__-_41_Merfolks_Song/",
+    "album": "Poupi's incredible adventures !",
+    "mood": "어쿠스틱",
+    "tags": [
+     "어쿠스틱",
+     "기타",
+     "포크",
+     "acoustic",
+     "guitar",
+     "folk",
+     "칩튠",
+     "OST",
+     "chiptune",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m75",
+    "cat": "retro",
+    "name": "Moon Stone 4",
+    "artist": "HoliznaCC0",
+    "dur": 161672,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m75.mp3",
+    "ext": "mp3",
+    "sha256": "ef597971f4eac267987d9a5288bf552033e724b129fbdd6f07fea8f4be58a478",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes/moon-stone-4/",
+    "album": "MOON STONE (CHIPTUNES)",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m76",
+    "cat": "retro",
+    "name": "Moon Stone 1",
+    "artist": "HoliznaCC0",
+    "dur": 144562,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m76.mp3",
+    "ext": "mp3",
+    "sha256": "815b8c4b17d4e438a6ef1128d1d46efe0f164a5ef549856e14910cdb92bbcaaf",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes/moon-stone-1/",
+    "album": "MOON STONE (CHIPTUNES)",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m77",
+    "cat": "retro",
+    "name": "Moon Stone 5",
+    "artist": "HoliznaCC0",
+    "dur": 182387,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m77.mp3",
+    "ext": "mp3",
+    "sha256": "a5545512942c7fb5f025203ae59e82004c079c30fd87c374948a11ecf39be8f5",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes/moon-stone-5/",
+    "album": "MOON STONE (CHIPTUNES)",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m78",
+    "cat": "retro",
+    "name": "Amethyst 1",
+    "artist": "HoliznaCC0",
+    "dur": 126929,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m78.mp3",
+    "ext": "mp3",
+    "sha256": "f55bd785adfab285207ac14d547c0b0d4206a036c6996ae8765c99f35526e214",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-1/",
+    "album": "Amethyst - Chiptunes!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m79",
+    "cat": "retro",
+    "name": "Ruby 2",
+    "artist": "HoliznaCC0",
+    "dur": 165564,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m79.mp3",
+    "ext": "mp3",
+    "sha256": "1e32577691f579b90694ecf96c81a958b24cab873ab8ddfe4626f32ad31e4595",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-2/",
+    "album": "Ruby - Chiptunes",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m80",
+    "cat": "retro",
+    "name": "Amethyst 3",
+    "artist": "HoliznaCC0",
+    "dur": 154802,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m80.mp3",
+    "ext": "mp3",
+    "sha256": "2f67b68766a14ede8303ba0a587403078cdf9f0dc389fe99ae2dcf7c79750666",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-3/",
+    "album": "Amethyst - Chiptunes!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m81",
+    "cat": "retro",
+    "name": "Ruby 1",
+    "artist": "HoliznaCC0",
+    "dur": 128366,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m81.mp3",
+    "ext": "mp3",
+    "sha256": "ace5f858625690f38a1686015d1ea3baac563a6ba1d582c888c2599de2de18e2",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-1/",
+    "album": "Ruby - Chiptunes",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m82",
+    "cat": "retro",
+    "name": "Amethyst 4",
+    "artist": "HoliznaCC0",
+    "dur": 149629,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m82.mp3",
+    "ext": "mp3",
+    "sha256": "e8e94b4ee0f367fa93f430b11094ba5f9fc5e844a6b0841a55736b516654208e",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-4/",
+    "album": "Amethyst - Chiptunes!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m83",
+    "cat": "retro",
+    "name": "Ruby 5",
+    "artist": "HoliznaCC0",
+    "dur": 148846,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m83.mp3",
+    "ext": "mp3",
+    "sha256": "b50095b8b638feeabdec92ea1033d1786810a38759c87a73ae30fe5f73932927",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-5/",
+    "album": "Ruby - Chiptunes",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "OST",
+     "chip music",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m84",
+    "cat": "retro",
+    "name": "Gamer 75",
+    "artist": "HoliznaCC0",
+    "dur": 160000,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m84.mp3",
+    "ext": "mp3",
+    "sha256": "1899e360f65e96d24992861876a859ee0e89e321f480eae727147648f0694248",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/chiptunes/gamer-75/",
+    "album": "ChipTunes",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "팝",
+     "instrumental",
+     "pop"
+    ]
+   },
+   {
+    "id": "m85",
+    "cat": "retro",
+    "name": "Gamer 6969",
+    "artist": "HoliznaCC0",
+    "dur": 265822,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m85.mp3",
+    "ext": "mp3",
+    "sha256": "def674e8a0a14bf4a552a48daaa052a73ea988eca622f4c0ca19b03b86f06c7a",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/chiptunes/gamer-6969/",
+    "album": "ChipTunes",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "팝",
+     "instrumental",
+     "pop"
+    ]
+   },
+   {
+    "id": "m86",
+    "cat": "retro",
+    "name": "Jade 5",
+    "artist": "HoliznaCC0",
+    "dur": 127817,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m86.mp3",
+    "ext": "mp3",
+    "sha256": "42b92603d7c43dc1c384ab9adde3c21aa144e48375b77135b5b2467d4f4237c7",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/jade-chiptunes/jade-5/",
+    "album": "JADE (CHIPTUNES)",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "로파이",
+     "OST",
+     "lo-fi-instrumental",
+     "soundtrack"
+    ]
+   },
+   {
+    "id": "m87",
+    "cat": "retro",
+    "name": "Comfort Games 2",
+    "artist": "HoliznaCC0",
+    "dur": 144457,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m87.mp3",
+    "ext": "mp3",
+    "sha256": "b3e1ec83c21aa216b2d3feeca7a5bb4967bb786ea18429950eb6150a5da1d5ea",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/retro-gamer-soundtrack/comfort-games-2/",
+    "album": "Retro Gamer Soundtrack!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
+   },
+   {
+    "id": "m88",
+    "cat": "retro",
+    "name": "Comfort Game 1",
+    "artist": "HoliznaCC0",
+    "dur": 135262,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m88.mp3",
+    "ext": "mp3",
+    "sha256": "b073fd390757d82e408e2b43a8bbee2972b89dd8cd682c0a05c1bcd457c7d996",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/retro-gamer-soundtrack/comfort-game-1/",
+    "album": "Retro Gamer Soundtrack!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
+   },
+   {
+    "id": "m89",
+    "cat": "retro",
+    "name": "Comfort Games 5",
+    "artist": "HoliznaCC0",
+    "dur": 141270,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m89.mp3",
+    "ext": "mp3",
+    "sha256": "55fe768932a354cd4506d51c78696098b7bdac44afc90a99b32d9a0e3ab155b8",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/retro-gamer-soundtrack/comfort-games-5/",
+    "album": "Retro Gamer Soundtrack!",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune"
+    ]
+   },
+   {
+    "id": "m90",
+    "cat": "retro",
+    "name": "Game BOI 2",
+    "artist": "HoliznaCC0",
+    "dur": 130011,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m90.mp3",
+    "ext": "mp3",
+    "sha256": "a134c7de59e58564bd35046ccf8b66a2f045c82570c368a6d312eb5abecd18b8",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-game-boi/game-boi-2/",
+    "album": "Gamer Soundtrack: Game BOI",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "일렉트로닉",
+     "팝",
+     "electronic",
+     "pop"
+    ]
+   },
+   {
+    "id": "m91",
+    "cat": "retro",
+    "name": "Game BOI 1",
+    "artist": "HoliznaCC0",
+    "dur": 165982,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m91.mp3",
+    "ext": "mp3",
+    "sha256": "ce39e94b381b5525e7898332e7180d798bd23d37c5bce6fb55fe2e3dfbd5b12d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-game-boi/game-boi-1/",
+    "album": "Gamer Soundtrack: Game BOI",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "일렉트로닉",
+     "팝",
+     "electronic",
+     "pop"
+    ]
+   },
+   {
+    "id": "m92",
+    "cat": "retro",
+    "name": "Game BOI 4",
+    "artist": "HoliznaCC0",
+    "dur": 158981,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m92.mp3",
+    "ext": "mp3",
+    "sha256": "9686a6d7525111d2ecd454e38e735b0e3bfe7cc847f78a7c2ad3f52046c84330",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-game-boi/game-boi-4/",
+    "album": "Gamer Soundtrack: Game BOI",
+    "mood": "레트로",
+    "tags": [
+     "레트로",
+     "게임",
+     "8비트",
+     "retro",
+     "game",
+     "chiptune",
+     "칩튠",
+     "일렉트로닉",
+     "팝",
+     "electronic",
+     "pop"
+    ]
+   },
+   {
+    "id": "m99",
+    "cat": "hiphop",
+    "name": "The Decision",
+    "artist": "Loyalty Freak Music",
+    "dur": 288026,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m99.mp3",
+    "ext": "mp3",
+    "sha256": "c200ceb86912677293555b33b62c4ae6439c64f40d72ac367b568531dd931c48",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_14_The_Decision/",
+    "album": "INSTRUMENTAL R&B BEATS TO SING OR RAP ON",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "hip-hop"
+    ]
+   },
+   {
+    "id": "m100",
+    "cat": "hiphop",
+    "name": "I care",
+    "artist": "Loyalty Freak Music",
+    "dur": 211801,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m100.mp3",
+    "ext": "mp3",
+    "sha256": "1f99caa01246f919489639ca194e421b176ced9789523fa832485711abd01d09",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_08_I_care/",
+    "album": "INSTRUMENTAL R&B BEATS TO SING OR RAP ON",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "hip-hop"
+    ]
+   },
+   {
+    "id": "m101",
+    "cat": "hiphop",
+    "name": "Don't listen to the words they say",
+    "artist": "Loyalty Freak Music",
+    "dur": 221701,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m101.mp3",
+    "ext": "mp3",
+    "sha256": "4bba4b9a2b6ef7eb03f45c09c0a6c552aab2478bb8d756f346edf211a3366718",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_07_Dont_listen_to_the_words_they_say/",
+    "album": "INSTRUMENTAL R&B BEATS TO SING OR RAP ON",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "hip-hop"
+    ]
+   },
+   {
+    "id": "m102",
+    "cat": "hiphop",
+    "name": "Movement",
+    "artist": "HoliznaCC0",
+    "dur": 172904,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m102.mp3",
+    "ext": "mp3",
+    "sha256": "7f2b3dd9935c748e14a4b0488404cb87364d408f3561903754857c623a578812",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/left-overs/movement-1/",
+    "album": "Left Overs",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "hip-hop",
+     "hip-hop beats",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m103",
+    "cat": "hiphop",
+    "name": "Italian Opera",
+    "artist": "HoliznaCC0",
+    "dur": 231001,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m103.mp3",
+    "ext": "mp3",
+    "sha256": "c47eb5b4e37da1a95ab6e900c6419ad1b6d4506015e2d652fe4e0a83b7045de5",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/orphaned-media-pt-2/italian-opera/",
+    "album": "Orphaned Media PT 2",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "hip-hop beats",
+     "instrumental",
+     "old-time  historic"
+    ]
+   },
+   {
+    "id": "m104",
+    "cat": "hiphop",
+    "name": "Make Money",
+    "artist": "HoliznaCC0",
+    "dur": 223974,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m104.mp3",
+    "ext": "mp3",
+    "sha256": "5b585728404ee61a0639920475567736c3b804877d2626e24ebfe0d0de027c5d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/bassic/make-money/",
+    "album": "BASSIC",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "재즈",
+     "alternative hip-hop",
+     "funk",
+     "hip-hop",
+     "hip-hop beats"
+    ]
+   },
+   {
+    "id": "m105",
+    "cat": "hiphop",
+    "name": "Breath",
+    "artist": "HoliznaCC0",
+    "dur": 151223,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m105.mp3",
+    "ext": "mp3",
+    "sha256": "9e47d70ae03b2ddd3fa984aabe68d25241cb21576aff7f3fcd8a2c46622ed843",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/bassic/breath-1/",
+    "album": "BASSIC",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "재즈",
+     "alternative hip-hop",
+     "funk",
+     "hip-hop",
+     "hip-hop beats"
+    ]
+   },
+   {
+    "id": "m106",
+    "cat": "hiphop",
+    "name": "Phonk ish",
+    "artist": "HoliznaCC0",
+    "dur": 145580,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m106.mp3",
+    "ext": "mp3",
+    "sha256": "9576314e20ae2c409e01f6ee98805aef7119d5822867b3f92478b63af68199f3",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-ish/",
+    "album": "PHONK - AURA FARMING",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "일렉트로닉",
+     "electronic",
+     "hip-hop beats",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m107",
+    "cat": "hiphop",
+    "name": "ONLY HUMAN",
+    "artist": "HoliznaCC0",
+    "dur": 235050,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m107.mp3",
+    "ext": "mp3",
+    "sha256": "5955f8040f95f53e32ab4420bfeeed9f9f09119fed70cccd34e60f8077caab7f",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/",
+    "album": "PHONK - AURA FARMING",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "일렉트로닉",
+     "electronic",
+     "hip-hop beats",
+     "rap"
+    ]
+   },
+   {
+    "id": "m108",
+    "cat": "hiphop",
+    "name": "Re Adusjtment",
+    "artist": "HoliznaCC0",
+    "dur": 242756,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m108.mp3",
+    "ext": "mp3",
+    "sha256": "487b3b74d9027b2f49dc69566621871bc0dbd236144bf4fbb2610348a78c5f48",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/re-adusjtment/",
+    "album": "PHONK - AURA FARMING",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "일렉트로닉",
+     "electronic",
+     "hip-hop beats",
+     "rap"
+    ]
+   },
+   {
+    "id": "m109",
+    "cat": "hiphop",
+    "name": "Work",
+    "artist": "Loyalty Freak Music",
+    "dur": 145032,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m109.mp3",
+    "ext": "mp3",
+    "sha256": "86bb15578cbda1950cec6ebe10f937b628299ac850690fb71c302a8545bfc15a",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_13_Work/",
+    "album": "MELODIES WITH A BEAT",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "로파이",
+     "alternative hip-hop",
+     "chill-out",
+     "hip-hop beats",
+     "lo-fi"
+    ]
+   },
+   {
+    "id": "m110",
+    "cat": "hiphop",
+    "name": "Untitled",
+    "artist": "Loyalty Freak Music",
+    "dur": 137038,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m110.mp3",
+    "ext": "mp3",
+    "sha256": "a9b2bec3fc6e2e4d288479e754656a0ef5df97581b9ee5ff1346a43080c849dc",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_12_Untitled/",
+    "album": "MELODIES WITH A BEAT",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "로파이",
+     "alternative hip-hop",
+     "chill-out",
+     "hip-hop beats",
+     "lo-fi"
+    ]
+   },
+   {
+    "id": "m111",
+    "cat": "hiphop",
+    "name": "Standing",
+    "artist": "Loyalty Freak Music",
+    "dur": 161045,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m111.mp3",
+    "ext": "mp3",
+    "sha256": "6a90ed561c8b4975dcf4bb47681c04d37ce1a80cb610cb4daeb6b4fcc1edfa8e",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_11_Standing/",
+    "album": "MELODIES WITH A BEAT",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "로파이",
+     "alternative hip-hop",
+     "chill-out",
+     "hip-hop beats",
+     "lo-fi"
+    ]
+   },
+   {
+    "id": "m112",
+    "cat": "hiphop",
+    "name": "Make Love",
+    "artist": "HoliznaCC0",
+    "dur": 226403,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m112.mp3",
+    "ext": "mp3",
+    "sha256": "26009596b6c82afdef17789544a96821ee54a9a0ae8914544ef447c59582d20f",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/bassic/make-love/",
+    "album": "BASSIC",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "재즈",
+     "alternative hip-hop",
+     "funk",
+     "hip-hop",
+     "hip-hop beats"
+    ]
+   },
+   {
+    "id": "m113",
+    "cat": "hiphop",
+    "name": "Never Giving Up",
+    "artist": "HoliznaCC0",
+    "dur": 211461,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m113.mp3",
+    "ext": "mp3",
+    "sha256": "5bf6e302045d4c5039aafebdcb02af101e318a40246859e92745d27e653559f8",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/left-overs/never-giving-up/",
+    "album": "Left Overs",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "chill-out",
+     "hip-hop",
+     "hip-hop beats",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m114",
+    "cat": "hiphop",
+    "name": "Things Change",
+    "artist": "HoliznaCC0",
+    "dur": 192000,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m114.mp3",
+    "ext": "mp3",
+    "sha256": "0c42021723d6b98f11675f1615ae24ddbd4a7fd147123530cd8da517f3dc5655",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/forager-pt-2/things-change/",
+    "album": "Forager Pt 2",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "팝",
+     "할로윈",
+     "로파이",
+     "alternative hip-hop",
+     "experimental pop",
+     "halloween",
+     "hip-hop beats"
+    ]
+   },
+   {
+    "id": "m115",
+    "cat": "hiphop",
+    "name": "Ugly Truth",
+    "artist": "HoliznaCC0",
+    "dur": 242808,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m115.mp3",
+    "ext": "mp3",
+    "sha256": "6c3958e52acfa156e16a6b64767a9ecae476eeb38bd0caf9c81cbdc5b1451a96",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/left-overs/ugly-truth/",
+    "album": "Left Overs",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "블루스",
+     "팝",
+     "할로윈",
+     "로파이",
+     "OST",
+     "alternative hip-hop",
+     "be-bop",
+     "bigbeat",
+     "blues"
+    ]
+   },
+   {
+    "id": "m116",
+    "cat": "hiphop",
+    "name": "Transformations 2",
+    "artist": "HoliznaCC0",
+    "dur": 235154,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m116.mp3",
+    "ext": "mp3",
+    "sha256": "251053fc02c25c5428b3082ad90ecb851b3df14f4d60fcbe0faf97cecebd73c8",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/transformations/transformations-2/",
+    "album": "Transformations",
+    "mood": "힙합/비트",
+    "tags": [
+     "힙합",
+     "비트",
+     "hiphop",
+     "beat",
+     "boom bap",
+     "로파이",
+     "hip-hop",
+     "hip-hop beats",
+     "instrumental",
+     "lo-fi-hip-hop"
+    ]
+   },
+   {
+    "id": "m123",
+    "cat": "electronic",
+    "name": "Everyone is so alive",
+    "artist": "Loyalty Freak Music",
+    "dur": 255033,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m123.mp3",
+    "ext": "mp3",
+    "sha256": "5585e7a80637e595e389d7d22aecc7c06b9f2766d5c4de437fddde73e377f6fb",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_01_Everyone_is_so_alive/",
+    "album": "ROBOT DANCE !",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "electro-punk",
+     "instrumental",
+     "techno"
+    ]
+   },
+   {
+    "id": "m124",
+    "cat": "electronic",
+    "name": "High Technologic Beat Explosion",
+    "artist": "Loyalty Freak Music",
+    "dur": 221466,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m124.mp3",
+    "ext": "mp3",
+    "sha256": "c0ce76b67b161d24169990b610f93f94f809fb6bff053668ce387910f02fa115",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_02_High_Technologic_Beat_Explosion/",
+    "album": "ROBOT DANCE !",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "electro-punk",
+     "instrumental",
+     "techno"
+    ]
+   },
+   {
+    "id": "m125",
+    "cat": "electronic",
+    "name": "After Party",
+    "artist": "Loyalty Freak Music",
+    "dur": 177032,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m125.mp3",
+    "ext": "mp3",
+    "sha256": "5af8aeba5ec7b16e620d1c52dc0b413dbfd3003bd3fea2c8c69ac6c112a75dc2",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_03_After_Party/",
+    "album": "ROBOT DANCE !",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "electro-punk",
+     "instrumental",
+     "techno"
+    ]
+   },
+   {
+    "id": "m126",
+    "cat": "electronic",
+    "name": "Dance Robot ACTIVATE",
+    "artist": "Loyalty Freak Music",
+    "dur": 159033,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m126.mp3",
+    "ext": "mp3",
+    "sha256": "3d320c5f4ff58f3dd5fbc2839a1af75a0ab9136419d31e9d359f09a480263ed5",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROLLER_DISCO_DANCE_DANCE/Loyalty_Freak_Music_-_ROLLER_DISCO_DANCE_DANCE_-_02_Dance_Robot_ACTIVATE/",
+    "album": "ROLLER DISCO DANCE DANCE",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "록",
+     "dance",
+     "disco",
+     "rock",
+     "surf"
+    ]
+   },
+   {
+    "id": "m127",
+    "cat": "electronic",
+    "name": "Garage",
+    "artist": "Monplaisir",
+    "dur": 115226,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m127.mp3",
+    "ext": "mp3",
+    "sha256": "55e72e9c28fb5a19b6b319d58ad6258f42ec82cae7f3b04b816835a3e2f67446",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Turbo_Rallye_Clicker_4000_Soundtrack/Monplaisir_-_Turbo_Rallye_Clicker_4000_Soundtrack_-_02_Garage/",
+    "album": "Turbo Rallye Clicker 4000 Soundtrack",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "칩튠",
+     "chiptune",
+     "electro-punk",
+     "house"
+    ]
+   },
+   {
+    "id": "m128",
+    "cat": "electronic",
+    "name": "Level 1",
+    "artist": "Monplaisir",
+    "dur": 67814,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m128.mp3",
+    "ext": "mp3",
+    "sha256": "6ef45485051db574e09a7221707b3f56c0157fa63fcbf197ab614a2ba276ebf4",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Monplaisir/Turbo_Rallye_Clicker_4000_Soundtrack/Monplaisir_-_Turbo_Rallye_Clicker_4000_Soundtrack_-_04_Level_1/",
+    "album": "Turbo Rallye Clicker 4000 Soundtrack",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "칩튠",
+     "chiptune",
+     "electro-punk",
+     "house"
+    ]
+   },
+   {
+    "id": "m129",
+    "cat": "electronic",
+    "name": "Disco Challenge",
+    "artist": "Komiku",
+    "dur": 68598,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m129.mp3",
+    "ext": "mp3",
+    "sha256": "cf9745d512a8055fecffe3907d2d5a33e7fdf34a71eb3ce01ec3dacaeee2dc37",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Helice_Awesome_Dance_Adventure_/disco-challenge/",
+    "album": "Helice Awesome Dance Adventure !!",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth"
+    ]
+   },
+   {
+    "id": "m130",
+    "cat": "electronic",
+    "name": "A group of people resisting",
+    "artist": "Komiku",
+    "dur": 177032,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m130.mp3",
+    "ext": "mp3",
+    "sha256": "ffc65207d95a1aa905d8b5f856ca353cacc9d1a11788da2f6a14ab88dbe71f87",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL1/Komiku_-_ULTRA_PERSON_VOL1_-_06_A_group_of_people_resisting/",
+    "album": "ULTRA PERSON VOL1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "OST",
+     "신스팝",
+     "팝",
+     "electro-punk",
+     "experimental",
+     "soundtrack",
+     "synth pop"
+    ]
+   },
+   {
+    "id": "m131",
+    "cat": "electronic",
+    "name": "Old artefact to destroy the patriarchy hidden somewhere",
+    "artist": "Komiku",
+    "dur": 232829,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m131.mp3",
+    "ext": "mp3",
+    "sha256": "b781eb583b5d3ac6caea34fc8560d6d93d9aa298a18e239c2548fa2837822152",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL1/Komiku_-_ULTRA_PERSON_VOL1_-_09_Old_artefact_to_destroy_the_patriarchy_hidden_somewhere/",
+    "album": "ULTRA PERSON VOL1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "OST",
+     "신스팝",
+     "팝",
+     "electro-punk",
+     "experimental",
+     "soundtrack",
+     "synth pop"
+    ]
+   },
+   {
+    "id": "m132",
+    "cat": "electronic",
+    "name": "Boss 1 : The first challenge",
+    "artist": "Komiku",
+    "dur": 152033,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m132.mp3",
+    "ext": "mp3",
+    "sha256": "b522ea0293c5adce9de151b55bcd3bc047ef1b9d5af0271a5324b5af25b3f8c3",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL1/Komiku_-_ULTRA_PERSON_VOL1_-_07_Boss_1_-_The_first_challenge/",
+    "album": "ULTRA PERSON VOL1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "OST",
+     "신스팝",
+     "팝",
+     "electro-punk",
+     "experimental",
+     "soundtrack",
+     "synth pop"
+    ]
+   },
+   {
+    "id": "m133",
+    "cat": "electronic",
+    "name": "Can't Stop My Feet !",
+    "artist": "Loyalty Freak Music",
+    "dur": 185652,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m133.mp3",
+    "ext": "mp3",
+    "sha256": "83d9db971d867199b8364deb59b705191155e4e09baa251e87b5187e2c18a4a3",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROLLER_DISCO_DANCE_DANCE/Loyalty_Freak_Music_-_ROLLER_DISCO_DANCE_DANCE_-_04_Cant_Stop_My_Feet_/",
+    "album": "ROLLER DISCO DANCE DANCE",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "록",
+     "dance",
+     "disco",
+     "rock",
+     "surf"
+    ]
+   },
+   {
+    "id": "m134",
+    "cat": "electronic",
+    "name": "Take A Break",
+    "artist": "Loyalty Freak Music",
+    "dur": 125832,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m134.mp3",
+    "ext": "mp3",
+    "sha256": "b72410da9e425f4cfcb0f124d5b96574acc70f7d0f2365dae80feff7fcacffe3",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROLLER_DISCO_DANCE_DANCE/Loyalty_Freak_Music_-_ROLLER_DISCO_DANCE_DANCE_-_06_Take_A_Break/",
+    "album": "ROLLER DISCO DANCE DANCE",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "록",
+     "dance",
+     "disco",
+     "rock",
+     "surf"
+    ]
+   },
+   {
+    "id": "m135",
+    "cat": "electronic",
+    "name": "Action Techno",
+    "artist": "Komiku",
+    "dur": 159504,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m135.mp3",
+    "ext": "mp3",
+    "sha256": "f7be566a80a204e95f07a7d9a33afdb77a311f02cfe9ab9a79f829ee882da7ed",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_20_Action_Techno/",
+    "album": "The Binge Watchers : Score 1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "앰비언트",
+     "ambient",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m136",
+    "cat": "electronic",
+    "name": "Action Discovery",
+    "artist": "Komiku",
+    "dur": 100153,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m136.mp3",
+    "ext": "mp3",
+    "sha256": "a9be1753823073c84063708f414cd31d6b6089183707f39cf1c9ea39d8a0608e",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_12_Action_Discovery/",
+    "album": "The Binge Watchers : Score 1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "앰비언트",
+     "ambient",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m137",
+    "cat": "electronic",
+    "name": "Ambiant Obscur Technology",
+    "artist": "Komiku",
+    "dur": 154749,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m137.mp3",
+    "ext": "mp3",
+    "sha256": "9ad268b4d08465f6520466799a315b62be82d0f1191034a2702855c33d4781e0",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_18_Ambiant_Obscur_Technology/",
+    "album": "The Binge Watchers : Score 1",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "앰비언트",
+     "ambient",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m138",
+    "cat": "electronic",
+    "name": "Dance with two or more",
+    "artist": "Komiku",
+    "dur": 134426,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m138.mp3",
+    "ext": "mp3",
+    "sha256": "677c559eae499173a2f03830deb54522decc07bd1724426a9ac2c596348c1a7d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/Helice_Awesome_Dance_Adventure_/dance-with-two-or-more/",
+    "album": "Helice Awesome Dance Adventure !!",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth"
+    ]
+   },
+   {
+    "id": "m139",
+    "cat": "electronic",
+    "name": "We need a plan",
+    "artist": "Komiku",
+    "dur": 119197,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m139.mp3",
+    "ext": "mp3",
+    "sha256": "2b48926ef7cf29ce9a4fd79b004e6adaf26977fa84e9e53b6b6bd4eff9acbdb6",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL4/Komiku_-_ULTRA_PERSON_VOL4_-_02_We_need_a_plan/",
+    "album": "ULTRA PERSON VOL4",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "칩튠",
+     "록",
+     "신스팝",
+     "팝",
+     "chiptune",
+     "rock",
+     "synth pop",
+     "techno"
+    ]
+   },
+   {
+    "id": "m140",
+    "cat": "electronic",
+    "name": "Boss 6 : Swoop attack",
+    "artist": "Komiku",
+    "dur": 122305,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m140.mp3",
+    "ext": "mp3",
+    "sha256": "b620365c6058c38bbd1074813f894c0a3d18853ae7f6fc762b8f4c2ce39f7f3a",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL4/Komiku_-_ULTRA_PERSON_VOL4_-_03_Boss_6_-_Swoop_attack/",
+    "album": "ULTRA PERSON VOL4",
+    "mood": "일렉트로닉",
+    "tags": [
+     "일렉트로닉",
+     "전자음",
+     "electronic",
+     "edm",
+     "synth",
+     "칩튠",
+     "록",
+     "신스팝",
+     "팝",
+     "chiptune",
+     "rock",
+     "synth pop",
+     "techno"
+    ]
+   },
+   {
+    "id": "m145",
+    "cat": "tense",
+    "name": "A really dark alley",
+    "artist": "Loyalty Freak Music",
+    "dur": 255399,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m145.mp3",
+    "ext": "mp3",
+    "sha256": "30296fc247c448af80073a7c219dce5fe087104c15fb8df0ef2144fe5739faa0",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/A_really_dark_alley/",
+    "album": "WITCHY, BATTY, SPOOKY, HALLOWEEN IN SEPTEMBER !!",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "앰비언트",
+     "할로윈",
+     "ambient",
+     "halloween",
+     "instrumental",
+     "holiday"
+    ]
+   },
+   {
+    "id": "m146",
+    "cat": "tense",
+    "name": "A ghost Waltz",
+    "artist": "Loyalty Freak Music",
+    "dur": 96026,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m146.mp3",
+    "ext": "mp3",
+    "sha256": "7c4903c404396da8e0498fe05c8def142332b1d04de8f9a0a20edee444ad8d4d",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/A_ghost_Waltz/",
+    "album": "WITCHY, BATTY, SPOOKY, HALLOWEEN IN SEPTEMBER !!",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "앰비언트",
+     "할로윈",
+     "ambient",
+     "halloween",
+     "instrumental",
+     "holiday"
+    ]
+   },
+   {
+    "id": "m147",
+    "cat": "tense",
+    "name": "Creepy Piano 3",
+    "artist": "HoliznaCC0",
+    "dur": 78838,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m147.mp3",
+    "ext": "mp3",
+    "sha256": "f9117564940605b003d6956ead82a8e2379b5e7590c12700e1e9c04bd4ba1b2b",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/creepy-piano-3/",
+    "album": "Background Music",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "OST",
+     "halloween",
+     "soundtrack",
+     "piano"
+    ]
+   },
+   {
+    "id": "m148",
+    "cat": "tense",
+    "name": "Creepy Piano 1",
+    "artist": "HoliznaCC0",
+    "dur": 137117,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m148.mp3",
+    "ext": "mp3",
+    "sha256": "a95fb8baefdb84e80bd565635a93fac1a24a35649a1762e9aab610f29d892432",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/creepy-piano-1/",
+    "album": "Background Music",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "OST",
+     "halloween",
+     "soundtrack",
+     "piano"
+    ]
+   },
+   {
+    "id": "m149",
+    "cat": "tense",
+    "name": "Creepy Piano 4",
+    "artist": "HoliznaCC0",
+    "dur": 69851,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m149.mp3",
+    "ext": "mp3",
+    "sha256": "82cd977477b738e62afad7c2475807babce8165bd4bc54e2c5449100d560eddf",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/background-music/creepy-piano-4/",
+    "album": "Background Music",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "OST",
+     "halloween",
+     "soundtrack",
+     "piano"
+    ]
+   },
+   {
+    "id": "m150",
+    "cat": "tense",
+    "name": "Words",
+    "artist": "HoliznaCC0",
+    "dur": 149420,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m150.mp3",
+    "ext": "mp3",
+    "sha256": "861b5f7021603a5aa14bae855d786fe6c07371b9f574a6c9206eae37781410c2",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/all-the-years-ive-haunted-part-2/words/",
+    "album": "All The Years I've Haunted (Part 2)",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "로파이",
+     "experimental",
+     "instrumental",
+     "lo-fi-experimental",
+     "lo-fi-instrumental"
+    ]
+   },
+   {
+    "id": "m151",
+    "cat": "tense",
+    "name": "The Ghost",
+    "artist": "HoliznaCC0",
+    "dur": 315063,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m151.mp3",
+    "ext": "mp3",
+    "sha256": "1fe77c7b7cffc62e529261ca93c1afec03915b605718524b6f8349fec1ddcd00",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/the-hero-and-the-haunting/the-ghost/",
+    "album": "The Hero and The Haunting",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "로파이",
+     "lo-fi"
+    ]
+   },
+   {
+    "id": "m152",
+    "cat": "tense",
+    "name": "The Psych Ward",
+    "artist": "HoliznaCC0",
+    "dur": 386847,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m152.mp3",
+    "ext": "mp3",
+    "sha256": "3828c4afb9c40fbf185a5e1d2ec7e5b6bd42626ddea25dc0241124b100178aec",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/the-hero-and-the-haunting/the-psych-ward/",
+    "album": "The Hero and The Haunting",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "로파이",
+     "lo-fi"
+    ]
+   },
+   {
+    "id": "m153",
+    "cat": "tense",
+    "name": "Halloween Lofi",
+    "artist": "HoliznaCC0",
+    "dur": 93388,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m153.mp3",
+    "ext": "mp3",
+    "sha256": "fd8258d596b1f77d5ee4edb07d559950fb9a14de8016b1ab89357c5347c50ccc",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/beats-from-the-crypt/halloween-lofi/",
+    "album": "Beats From The Crypt",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "로파이",
+     "힙합",
+     "halloween",
+     "instrumental",
+     "lo-fi-hip-hop"
+    ]
+   },
+   {
+    "id": "m154",
+    "cat": "tense",
+    "name": "True Grit 1",
+    "artist": "HoliznaCC0",
+    "dur": 285153,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m154.mp3",
+    "ext": "mp3",
+    "sha256": "e5b6ed23934f7256fbd9b4bcb518eb0cf4b8a9e4b4555f3281d926ad74dd9e7f",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/left-overs/true-grit-1/",
+    "album": "Left Overs",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "힙합",
+     "halloween",
+     "hip-hop beats",
+     "instrumental"
+    ]
+   },
+   {
+    "id": "m155",
+    "cat": "tense",
+    "name": "True Grit 2",
+    "artist": "HoliznaCC0",
+    "dur": 143360,
+    "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-library/sc_m155.mp3",
+    "ext": "mp3",
+    "sha256": "00f19668208997b58502795c4e5faa4c04bfc20c4609aea2bc9062aef3d4c794",
+    "license": "CC0 1.0",
+    "source": "https://freemusicarchive.org/music/holiznacc0/left-overs/true-grit-2/",
+    "album": "Left Overs",
+    "mood": "긴장감",
+    "tags": [
+     "긴장감",
+     "어두운",
+     "공포",
+     "tense",
+     "dark",
+     "suspense",
+     "할로윈",
+     "힙합",
+     "halloween",
+     "hip-hop beats",
+     "instrumental"
+    ]
    }
   ]
  },
@@ -499,7 +3398,14 @@
     "sha256": "d98afe95677927294d2ee7c8da63f1b45576097f262d9f7966b82a2156ef8a70",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/WakuWakuWakuWaku/sounds/366111/",
-    "title": "Indoor Footsteps.wav"
+    "title": "Indoor Footsteps.wav",
+    "tags": [
+     "발소리",
+     "걷기",
+     "footsteps",
+     "walk"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_heels",
@@ -512,7 +3418,15 @@
     "sha256": "032899ebf77360fe3ddf07045a5cade349c176ebd7a740ecd2a0b3c081b6a61c",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/ragamuffin/sounds/118984/",
-    "title": "female-foot-run-walk-marble.wav"
+    "title": "female-foot-run-walk-marble.wav",
+    "tags": [
+     "구두",
+     "하이힐",
+     "발소리",
+     "heels",
+     "footsteps"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_laugh",
@@ -525,7 +3439,14 @@
     "sha256": "71f740eeec361e37493016f901cbc1626d65c2f955cafbe01d277a4669220e81",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/plasterbrain/sounds/243022/",
-    "title": "Shrieking Laughter"
+    "title": "Shrieking Laughter",
+    "tags": [
+     "웃음",
+     "깔깔",
+     "laugh",
+     "laughter"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_applause",
@@ -538,7 +3459,14 @@
     "sha256": "cb0a42fbf74edea7ec969fc69797d57e18e86d2eacf223650a8b0374b751cd71",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/jayfrosting/sounds/333404/",
-    "title": "Cheer 2.wav"
+    "title": "Cheer 2.wav",
+    "tags": [
+     "박수",
+     "환호",
+     "applause",
+     "cheer"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_cheer",
@@ -551,7 +3479,14 @@
     "sha256": "54e069dc10d72e7ff792b030feddf84b6e2862bb112da5e32f57a4b7fa3e634b",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/moxobna/sounds/32260/",
-    "title": "smallcrowd.wav"
+    "title": "smallcrowd.wav",
+    "tags": [
+     "환호",
+     "관중",
+     "cheer",
+     "crowd"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_gasp",
@@ -564,7 +3499,14 @@
     "sha256": "ece7e532707a49fc545400eead12b85bbf373cdc120448ec2a4a584290795822",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/bacruz666/sounds/341908/",
-    "title": "Gasp."
+    "title": "Gasp.",
+    "tags": [
+     "헉",
+     "놀람",
+     "gasp",
+     "surprise"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_wow",
@@ -577,7 +3519,14 @@
     "sha256": "4e289c357263e2b19625189881d7ec2b31ba30a1bfdd15a93496ba456ac5caab",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/CHallSmith/sounds/870654/",
-    "title": "Group Wow 2"
+    "title": "Group Wow 2",
+    "tags": [
+     "와",
+     "감탄",
+     "wow",
+     "crowd"
+    ],
+    "mood": "사람"
    },
    {
     "id": "x_thunder",
@@ -590,7 +3539,14 @@
     "sha256": "12ce262a4c1f23f33d14dd847262d6782915233edfa9d392c82f55c6aa07139f",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Josh74000MC/sounds/475094/",
-    "title": "thunder3.ogg"
+    "title": "thunder3.ogg",
+    "tags": [
+     "천둥",
+     "번개",
+     "thunder",
+     "storm"
+    ],
+    "mood": "날씨"
    },
    {
     "id": "x_rain",
@@ -603,7 +3559,14 @@
     "sha256": "ef85d4998e24854f96824968dce6e437b91ab4d7ce8a4a98aab15489a298f373",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/lennyboy/sounds/244053/",
-    "title": "Thunder.ogg"
+    "title": "Thunder.ogg",
+    "tags": [
+     "천둥",
+     "폭풍",
+     "thunder",
+     "storm"
+    ],
+    "mood": "날씨"
    },
    {
     "id": "x_wind",
@@ -616,7 +3579,12 @@
     "sha256": "c33d9da5ccbc22bb551afcd3f0ce9853de5b51bd4c7ee0800552e4912b546af4",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/stomachache/sounds/45642/",
-    "title": "whislingwind.WAV"
+    "title": "whislingwind.WAV",
+    "tags": [
+     "바람",
+     "wind"
+    ],
+    "mood": "날씨"
    },
    {
     "id": "x_explosion",
@@ -629,7 +3597,14 @@
     "sha256": "b186930c48ac3cf9c97a9f19b4006709dcfba30eff66a0d73b158187a3a2b822",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/deleted_user_364925/sounds/47252/",
-    "title": "bad explosion"
+    "title": "bad explosion",
+    "tags": [
+     "폭발",
+     "펑",
+     "explosion",
+     "boom"
+    ],
+    "mood": "액션"
    },
    {
     "id": "x_bomb",
@@ -642,7 +3617,15 @@
     "sha256": "6bec9c971175fe76dc08632e9929fa7b991cf1cc7d9eec3df3a0ca200848bd37",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/EcoDTR/sounds/36846/",
-    "title": "LaserRocket.wav"
+    "title": "LaserRocket.wav",
+    "tags": [
+     "레이저",
+     "로켓",
+     "laser",
+     "rocket",
+     "sci-fi"
+    ],
+    "mood": "액션"
    },
    {
     "id": "x_punch",
@@ -655,7 +3638,14 @@
     "sha256": "b29ad6aad23836ef999671337dc3e39ec183177e8bf8320b191fadbd7c6dd5c9",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Ekokubza123/sounds/104183/",
-    "title": "punch.wav"
+    "title": "punch.wav",
+    "tags": [
+     "펀치",
+     "타격",
+     "punch",
+     "hit"
+    ],
+    "mood": "액션"
    },
    {
     "id": "x_whoosh",
@@ -668,7 +3658,16 @@
     "sha256": "ebdb219e7f36f7e1aecdb045d6d8bdad059119af319863777c7302a69fa41a92",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/qubodup/sounds/60013/",
-    "title": "Whoosh"
+    "title": "Whoosh",
+    "tags": [
+     "휙",
+     "쉭",
+     "전환",
+     "whoosh",
+     "swoosh",
+     "transition"
+    ],
+    "mood": "액션"
    },
    {
     "id": "x_glass",
@@ -681,7 +3680,14 @@
     "sha256": "3cf725050dd2a3685f0c80b165c22c63615059f3bb10695ae20ba3dd398bc7b4",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/avrahamy/sounds/141563/",
-    "title": "Glass Break"
+    "title": "Glass Break",
+    "tags": [
+     "유리",
+     "깨짐",
+     "glass",
+     "break"
+    ],
+    "mood": "액션"
    },
    {
     "id": "x_knock",
@@ -694,7 +3700,14 @@
     "sha256": "cff92494b274551cb6735865e4713efe46941085b8c3d4192916fe5aaecdf7a6",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Macif/sounds/194365/",
-    "title": "Door knocking (Angry).wav"
+    "title": "Door knocking (Angry).wav",
+    "tags": [
+     "노크",
+     "문",
+     "knock",
+     "door"
+    ],
+    "mood": "생활"
    },
    {
     "id": "x_phone",
@@ -707,7 +3720,14 @@
     "sha256": "35838ec9814cf692c085c163ccd3250522b6b671ef1fe73dc15a574e334a8e05",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/jourblue/sounds/344365/",
-    "title": "Cellphone ringing"
+    "title": "Cellphone ringing",
+    "tags": [
+     "전화",
+     "벨",
+     "phone",
+     "ring"
+    ],
+    "mood": "생활"
    },
    {
     "id": "x_clock",
@@ -720,7 +3740,14 @@
     "sha256": "7586dfe084b2f22171ee1092da477627ca2195c46e888d50b6f9d4fd69444642",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/olver/sounds/130388/",
-    "title": "Clock ticking"
+    "title": "Clock ticking",
+    "tags": [
+     "시계",
+     "똑딱",
+     "clock",
+     "tick"
+    ],
+    "mood": "생활"
    },
    {
     "id": "x_shutter",
@@ -733,7 +3760,15 @@
     "sha256": "e805680b4ee8a48bc537f266c866e74d60b076a76e52af3acbaacf77e8cb7392",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/pooky1/sounds/431588/",
-    "title": "iPhone Camera Capture.wav"
+    "title": "iPhone Camera Capture.wav",
+    "tags": [
+     "카메라",
+     "셔터",
+     "찰칵",
+     "camera",
+     "shutter"
+    ],
+    "mood": "생활"
    },
    {
     "id": "x_cash",
@@ -746,7 +3781,15 @@
     "sha256": "7459185c471d0b8ce87f8616f6f48f6e372be9c89f1ae86c6982618ab74e96d3",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Zott820/sounds/209578/",
-    "title": "Cash Register Purchase"
+    "title": "Cash Register Purchase",
+    "tags": [
+     "계산대",
+     "돈",
+     "띵",
+     "cash",
+     "register"
+    ],
+    "mood": "생활"
    },
    {
     "id": "x_horn",
@@ -759,7 +3802,15 @@
     "sha256": "47524b84fbb311d3817dc31b76cfbcab1a083990706fc217d3796252c0dcc8f7",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/MicktheMicGuy/sounds/434878/",
-    "title": "Car Honking"
+    "title": "Car Honking",
+    "tags": [
+     "경적",
+     "자동차",
+     "빵빵",
+     "horn",
+     "car"
+    ],
+    "mood": "탈것"
    },
    {
     "id": "x_siren",
@@ -772,7 +3823,14 @@
     "sha256": "5e5b128ff74f69c193222f0894c274cdb04bb8a938946c197c345a0522c98be0",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/guitarguy1985/sounds/70938/",
-    "title": "police2.wav"
+    "title": "police2.wav",
+    "tags": [
+     "사이렌",
+     "경찰",
+     "siren",
+     "police"
+    ],
+    "mood": "탈것"
    },
    {
     "id": "x_ding",
@@ -785,7 +3843,14 @@
     "sha256": "9a3ff4ca3d615225a06f0c861fe2683442258669504117ba84256b500dfa31e7",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/LittleRainySeasons/sounds/335908/",
-    "title": "Correct.mp3"
+    "title": "Correct.mp3",
+    "tags": [
+     "띵",
+     "정답",
+     "ding",
+     "correct"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_pop",
@@ -798,7 +3863,13 @@
     "sha256": "f710da77f4fcafb1dafb16b677b108469ee4127f03198738c3c0d3f39608aec7",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/deraj/sounds/202230/",
-    "title": "Pop sound"
+    "title": "Pop sound",
+    "tags": [
+     "뽁",
+     "팝",
+     "pop"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_boing",
@@ -811,7 +3882,14 @@
     "sha256": "bfaee321372ac6c4e51e7864d033b7e05bac07ba38b4abe1903a59849556ed8b",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/simon.rue/sounds/61847/",
-    "title": "Boink_v3.wav"
+    "title": "Boink_v3.wav",
+    "tags": [
+     "뾰잉",
+     "통통",
+     "boing",
+     "cartoon"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_drumroll",
@@ -824,7 +3902,13 @@
     "sha256": "c0ea6ec34e8034cc509efd57725f3f7c7b2613f10ad53c2862b97afb49225b5d",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/adriann/sounds/191718/",
-    "title": "drumroll.wav"
+    "title": "drumroll.wav",
+    "tags": [
+     "드럼롤",
+     "두구두구",
+     "drumroll"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_rimshot",
@@ -837,7 +3921,14 @@
     "sha256": "3b37a94e974244fe7c1a8b98d510cbfc1bc41463cd163e9251462954eaf7907c",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Sajmund/sounds/132418/",
-    "title": "Rimshot (sweet)"
+    "title": "Rimshot (sweet)",
+    "tags": [
+     "바둠츠",
+     "드럼",
+     "rimshot",
+     "joke"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_scratch",
@@ -850,7 +3941,13 @@
     "sha256": "ee71af1d2da7d46916a5ab06a9a5d5ec7ec307bb7deb98f556853d000c7fa0ad",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/simkiott/sounds/43404/",
-    "title": "record_scratch.wav"
+    "title": "record_scratch.wav",
+    "tags": [
+     "판 긁기",
+     "스크래치",
+     "record scratch"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_slide",
@@ -863,7 +3960,14 @@
     "sha256": "8285df3f6ed2e7161a2d11ae5b08a01f3a08673b23d1ea20ae76aef7270ea650",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/plasterbrain/sounds/395443/",
-    "title": "Cartoon Fall"
+    "title": "Cartoon Fall",
+    "tags": [
+     "떨어짐",
+     "만화",
+     "cartoon",
+     "fall"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_wrong",
@@ -876,7 +3980,15 @@
     "sha256": "0d38813e87b6c4697b7f2045745bed61188aacdbecb52ddad8fa08872f0bfb35",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/guitarguy1985/sounds/54047/",
-    "title": "buzzer.wav"
+    "title": "buzzer.wav",
+    "tags": [
+     "땡",
+     "오답",
+     "부저",
+     "wrong",
+     "buzzer"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_correct",
@@ -889,7 +4001,13 @@
     "sha256": "b6f50d151e6b24cb417d1f872bb745c3eb0929ca02d11633f347fc0884182f44",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/ertfelda/sounds/243701/",
-    "title": "correct"
+    "title": "correct",
+    "tags": [
+     "딩동댕",
+     "정답",
+     "correct"
+    ],
+    "mood": "예능"
    },
    {
     "id": "x_dog",
@@ -902,7 +4020,15 @@
     "sha256": "02546b58a07530cd5539041c989e413e64a592901349c8e2885c594db414dce6",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/LittleBigSounds/sounds/163459/",
-    "title": "LBS_FX DOG Small Alert Bark001.wav"
+    "title": "LBS_FX DOG Small Alert Bark001.wav",
+    "tags": [
+     "강아지",
+     "개",
+     "멍멍",
+     "dog",
+     "bark"
+    ],
+    "mood": "동물"
    },
    {
     "id": "x_cat",
@@ -915,7 +4041,14 @@
     "sha256": "2890268279c76f06dc0b7c2b59313becf63a152a1addcede5ee5161cee9eb45a",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/tuberatanka/sounds/110011/",
-    "title": "cat meow"
+    "title": "cat meow",
+    "tags": [
+     "고양이",
+     "야옹",
+     "cat",
+     "meow"
+    ],
+    "mood": "동물"
    },
    {
     "id": "x_bird",
@@ -928,7 +4061,15 @@
     "sha256": "41cba0ce77966a8ad539908263d144c6980fa1df5ce706663e034b8fc1b2803c",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Snapper4298/sounds/166703/",
-    "title": "sea gulls.wav"
+    "title": "sea gulls.wav",
+    "tags": [
+     "갈매기",
+     "새",
+     "바다",
+     "seagull",
+     "bird"
+    ],
+    "mood": "동물"
    },
    {
     "id": "x_rooster",
@@ -941,7 +4082,14 @@
     "sha256": "e970bfe8a4323088e1f404cb390198fcd08539b904bcaa6846f8680625985ef1",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/AGFX/sounds/43382/",
-    "title": "Rooster chicken calls_2.wav"
+    "title": "Rooster chicken calls_2.wav",
+    "tags": [
+     "닭",
+     "꼬끼오",
+     "rooster",
+     "chicken"
+    ],
+    "mood": "동물"
    },
    {
     "id": "x_typing",
@@ -954,7 +4102,14 @@
     "sha256": "56d38ee4ebc49bbf796c250b2ce95b7a72fc3b654e5bee6af60bee7e222d1681",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/Masgame/sounds/347544/",
-    "title": "Mouse click sounds"
+    "title": "Mouse click sounds",
+    "tags": [
+     "마우스",
+     "클릭",
+     "mouse",
+     "click"
+    ],
+    "mood": "UI"
    },
    {
     "id": "x_notify",
@@ -967,7 +4122,15 @@
     "sha256": "9524f331eb6dadfa2189b6a331a21ee411925a99fe0a8f4b5a9e440673d4cf71",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/NenadSimic/sounds/171697/",
-    "title": "Menu Selection Click"
+    "title": "Menu Selection Click",
+    "tags": [
+     "알림",
+     "클릭",
+     "메뉴",
+     "notify",
+     "menu"
+    ],
+    "mood": "UI"
    },
    {
     "id": "x_click",
@@ -980,7 +4143,14 @@
     "sha256": "6605964c2a88c99f197cfb7d759e21cddd863a45c35aacba57130b5b0c03306d",
     "license": "CC0 1.0",
     "source": "https://freesound.org/people/dland/sounds/320181/",
-    "title": "hint.wav"
+    "title": "hint.wav",
+    "tags": [
+     "클릭",
+     "힌트",
+     "click",
+     "hint"
+    ],
+    "mood": "UI"
    }
   ]
  }
