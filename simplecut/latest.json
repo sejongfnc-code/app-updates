@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "61207.17.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.2/simplecut-61207.17.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.2/simplecut-61207.17.2.apk",
-  "sha256": "956859206a278a3472566708b48d9a215317c02261dd07e3d91cea4bd4349815",
+  "versionCode": 31,
+  "versionName": "61207.17.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.3/simplecut-61207.17.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.3/simplecut-61207.17.3.apk",
+  "sha256": "b87727072f41ed61ff0b540a2e86a45316e7d1d93f48d9b6fde76f7b393a71c5",
   "package": "com.smh.simplecut",
-  "notes": "FSR 1 MIT 저작권 고지를 앱 안에 포함",
-  "size": 29418658
+  "notes": "훑는 동안에도 선명하게·밝기·필터가 유지됨 — 효과 없는 썸네일 덮개 제거(재생기 화면을 그대로 보여 줌), 재생기가 늦을 때만 효과를 입힌 보조 그림",
+  "size": 29421562
 }
