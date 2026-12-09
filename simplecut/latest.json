@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "61207.16.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.5/simplecut-61207.16.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.5/simplecut-61207.16.5.apk",
-  "sha256": "58800f30ce6383bfc6dbc1643dc10e8c1f2460b5fd6164b7f8571344e68233ce",
+  "versionCode": 24,
+  "versionName": "61207.16.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.6/simplecut-61207.16.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.6/simplecut-61207.16.6.apk",
+  "sha256": "3c725c377302fc60454ab01738a75c2830aa700e2232ee156ea8fa898d8176b1",
   "package": "com.smh.simplecut",
-  "notes": "툴바·메뉴 CapCut 순서로 정리, 손떨림 보정/보정(피부) 추가, 홈 빠른 도구, 조정·필터·불투명도·볼륨 실시간 미리보기, 재생 시 효과 깜박임 수정",
-  "size": 29280454
+  "notes": "내보내기를 갤러리 '카메라' 앨범(DCIM/Camera)에 최신순으로 저장, 내보내기 설정(해상도·프레임·비트레이트) CapCut식, 오디오/텍스트/스티커/오버레이/캡션/비율/배경/효과 메뉴 정리, 볼륨 0~1000, 전환·애니메이션·자르기·페이드·배경 실시간 미리보기, 자동 캡션·저장 속도 개선",
+  "size": 29308006
 }
