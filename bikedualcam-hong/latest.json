@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "61126.4.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.6/bikedualcam-hong-61126.4.6.apk",
-  "sha256": "911046c0a74b43bfc082f0aab4824adc86d0a94776476974fae8c5f1f4217a38",
-  "notes": "재생 화면: 전면 영상을 모든 보기(같이·혼자 보기·확대/크게 보기)에서 후면과 같은 방향으로. '같이'에서 전면에 더하던 180도 제거(거꾸로 보이던 문제), 전면 혼자 보기·크게 보기에는 180도 추가. 후면은 그대로.",
-  "size": 211745
+  "versionCode": 13,
+  "versionName": "61126.4.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.7/bikedualcam-hong-61126.4.7.apk",
+  "sha256": "9eafca74968c6273d2b07564737d158c103e1a0a70e8c84210ad59570c00fe07",
+  "notes": "메인 화면 미리보기: 한 카메라 크게 + 오른쪽 위 작은 창(PiP), 누르면 서로 바뀜. '● REC' 왼쪽 아래로 이동. 홍보 '클릭' 알약: 배너 그림 아래 빈 줄 오른쪽 끝(그림 아래 테두리에 반쯤 걸침)으로 옮겨 배너 글자를 가리지 않음.",
+  "size": 213057
 }
