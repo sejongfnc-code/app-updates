@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "61126.4.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.3/bikedualcam-hong-61126.4.3.apk",
-  "sha256": "d8265247144f12c568a1621df82b4133514eea482c5ca14ba73c62c50dfbde00",
-  "notes": "61126.4.3: 충격이 나도 일반 녹화 파일은 그대로 남고 충격 보관에 복사본이 추가됨. 충격 감도 설정(둔감/중간/민감) 추가.",
-  "size": 203181
+  "versionCode": 10,
+  "versionName": "61126.4.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.4/bikedualcam-hong-61126.4.4.apk",
+  "sha256": "05ce87976a1f8d605fa9a678889b886a26f6b8afcba6faf4a49aad36284a52f5",
+  "notes": "61126.4.4: 재생 화면에 같이/후면/전면 보기 선택 추가. 영상 누르면 그 카메라만 보기/다시 같이.",
+  "size": 209533
 }
