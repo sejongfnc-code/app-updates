@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "61111.18.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.7/mycatphonehong-61111.18.7.apk",
-  "sha256": "fd541dd7713663fd4e79f1b103a18ba3f82f0aa8053fe5a2c381f789de606218",
-  "notes": "보호자가 자동 영상통화를 거절하면 60분 동안 펫폰이 자동 영상통화를 다시 걸지 않아요(앱을 다시 켜도 유지). 이미 전화를 거는 중이거나 통화 중이면 두 번째 통화를 시작하지 않아요. '우리 앱 소개' 줄은 어두운 전광판 모양에 굵은 한 줄 소개와 작은 설명 한 줄이 보이고, 긴 글은 옆으로 흘러요(테두리만 0.8초마다 밝았다 어두워져요). 탭하면 앱이 설치돼 있어도 항상 구글 플레이 스토어 페이지가 열려요.",
-  "size": 46496322
+  "versionCode": 99,
+  "versionName": "61111.18.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.8/mycatphonehong-61111.18.8.apk",
+  "sha256": "c6dd7a786320f966f651e36b5a72ecaa646647744d655e96e105ab8e00383cd2",
+  "notes": "보호자가 자동 영상통화를 거절하면 60분 동안, 안 받아서 끝나면(27초 시간 초과) 60~120분 사이 무작위 시간 동안 펫폰이 자동 영상통화를 다시 걸지 않아요(앱을 다시 켜도 유지). 쉬는 동안에도 통화는 원래대로 고양이가 폰 앞에 있어야 걸려요. 이미 전화를 거는 중이거나 통화 중이면 두 번째 통화를 시작하지 않아요.",
+  "size": 46512700
 }
