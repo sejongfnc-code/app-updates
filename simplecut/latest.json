@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "61207.16.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.4/simplecut-61207.16.4.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.4/simplecut-61207.16.4.apk",
-  "sha256": "001680334283af609eeb72e5e2cd75a765c4247a1fec8621f3a35fc8c90303f7",
+  "versionCode": 23,
+  "versionName": "61207.16.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.5/simplecut-61207.16.5.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.5/simplecut-61207.16.5.apk",
+  "sha256": "58800f30ce6383bfc6dbc1643dc10e8c1f2460b5fd6164b7f8571344e68233ce",
   "package": "com.smh.simplecut",
-  "notes": "• 조정 화면을 캡컷처럼 새로 만들었어요: 사전 설정 · 필터 · 조정 · 동영상 품질 탭\n• 조정: 스마트(자동 조정·색상 맞춤·색 보정)와 사용자 지정(밝기~입자 18가지, HSL·그래프·컬러 휠)\n• 필터: 추천·크리스마스·새해 등 100여 개, 지금 화면으로 미리보기\n• 동영상 품질: 품질 보정·노이즈 감소·손떨림 보정·깜박임 제거 등\n• 슬라이더를 움직이면 미리보기가 바로 바뀌어요 (끊김 없이)\n• 재생을 누를 때 효과가 잠깐 빠졌다 나오던 문제를 고쳤어요",
-  "size": 29269246
+  "notes": "툴바·메뉴 CapCut 순서로 정리, 손떨림 보정/보정(피부) 추가, 홈 빠른 도구, 조정·필터·불투명도·볼륨 실시간 미리보기, 재생 시 효과 깜박임 수정",
+  "size": 29280454
 }
