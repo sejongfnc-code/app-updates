@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "61207.16.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.6/simplecut-61207.16.6.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.6/simplecut-61207.16.6.apk",
-  "sha256": "3c725c377302fc60454ab01738a75c2830aa700e2232ee156ea8fa898d8176b1",
+  "versionCode": 25,
+  "versionName": "61207.16.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.7/simplecut-61207.16.7.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.7/simplecut-61207.16.7.apk",
+  "sha256": "48a80b747881ed5f793690eee39b89a8bf3d29a0d22acf609aa23a100e998f01",
   "package": "com.smh.simplecut",
-  "notes": "내보내기를 갤러리 '카메라' 앨범(DCIM/Camera)에 최신순으로 저장, 내보내기 설정(해상도·프레임·비트레이트) CapCut식, 오디오/텍스트/스티커/오버레이/캡션/비율/배경/효과 메뉴 정리, 볼륨 0~1000, 전환·애니메이션·자르기·페이드·배경 실시간 미리보기, 자동 캡션·저장 속도 개선",
-  "size": 29308006
+  "notes": "속도: 0.1~100x(캡컷 눈금)·음조·부드러운 슬로우 모션, 곡선 사용자 지정 편집(비트 추가/삭제), 자르기: 자유 자르기 상자·비율 11종·기울기·재설정, 글자 스타일: 발광·곡선 추가, 간격에 정렬, 슬라이더 가운데 기준",
+  "size": 29334630
 }
