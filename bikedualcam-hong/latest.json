@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "27.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v27.0.2/bikedualcam-hong-27.0.2.apk",
-  "sha256": "ef5e546e262c5a684dab292def940f511577dcf07fde52feb8647fd1f413e267",
-  "notes": "바이크 듀얼캠hong 27.0.2: 스토어와 같은 화면(라이트 줄·홍보 카드·평생 버튼). 일반 3일·충격 15일 안내는 보이지만 보관 제한은 적용하지 않음",
-  "size": 2342105
+  "versionCode": 6,
+  "versionName": "61126.4.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.0/bikedualcam-hong-61126.4.0.apk",
+  "sha256": "528aea0a2bdde48066f35562576b148ca88e7c5c2384d117d17c4efe60f2904b",
+  "notes": "바이크/자전거 블랙박스hong 61126.4.0: 앱 이름을 '바이크/자전거 블랙박스'로 변경, 흔들림 보정 기본 켜짐(폰 자체 보정, 없으면 앱 자이로 보정), Play 결제 라이브러리 9.2.1",
+  "size": 193949
 }
