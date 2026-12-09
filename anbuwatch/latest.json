@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
-  "versionName": "61202.26.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.1/anbuwatch-61202.26.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.1/anbuwatch-61202.26.1.apk",
-  "sha256": "98a08b35a38b8bfdb70c8ac52affa38a500cec8aee60c4bd6a3865dcf060375d",
+  "versionCode": 44,
+  "versionName": "61202.26.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.2/anbuwatch-61202.26.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.2/anbuwatch-61202.26.2.apk",
+  "sha256": "365bb79b242b9c7bb32097b2589acb43493be58c5f91d30dd4b4821b3d7d9921",
   "package": "com.dotgee.anbuwatch",
-  "notes": "어르신 상세 맨 위 상태 배지('주의' 등)가 잘리지 않게 고쳤어요.",
-  "size": 5181094
+  "notes": "기기 표시를 '공폰만 / 어르신폰만 / 공폰·어르신폰'으로 바꿨고, 화면 맨 위가 상태바(시계)와 겹치지 않게 내렸어요.",
+  "size": 5181658
 }
