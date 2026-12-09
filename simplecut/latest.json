@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "61207.16.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.2/simplecut-61207.16.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.2/simplecut-61207.16.2.apk",
-  "sha256": "b3685f9df676e3dc4a1ef0e6d9ad5b2700419ca1cbc4141a212eb93a6efb93de",
+  "versionCode": 21,
+  "versionName": "61207.16.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.3/simplecut-61207.16.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.3/simplecut-61207.16.3.apk",
+  "sha256": "d9cbedf384b8e0271233792214bc9908976baf1341756cfa695163273546b254",
   "package": "com.smh.simplecut",
-  "notes": "• 내보내기 설정(해상도 ▾) 메뉴: 해상도·프레임 속도 칩 글자가 '…' 로 잘리던 것을 고쳤어요\n• 코덱 칩은 'H.264' · 'HEVC', 아래에 설명 한 줄",
-  "size": 29133526
+  "notes": "• 텍스트 추가: 템플릿을 눌러도 글자가 안 보이던 문제를 고쳤어요 (편집 중에는 애니메이션 없이 전체 글자를 바로 보여줘요)\n• 템플릿 작은 그림: 플래시 컷·블록 커서가 일부만 보이던 것, 형광펜 띠가 글자를 가리던 것을 고쳤어요\n• 재생·내보내기는 예전처럼 애니메이션이 나와요",
+  "size": 29134234
 }
