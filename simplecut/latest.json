@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "61207.16.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.8/simplecut-61207.16.8.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.8/simplecut-61207.16.8.apk",
-  "sha256": "7d90d3d8eac316bfe0a4ba58620ee9a690ca75897e7cc1d2625af765feabdcad",
+  "versionCode": 27,
+  "versionName": "61207.16.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.9/simplecut-61207.16.9.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.9/simplecut-61207.16.9.apk",
+  "sha256": "24b38d4715648ef54a7cf7211f55867d59cefb07174f7305db5075b84e10ddbc",
   "package": "com.smh.simplecut",
-  "notes": "편집효과에 신체 효과 12종(윤곽선·무지개·전기·점선·오라·열화상·분신·그림자·스포트라이트·배경 흐림·배경 흑백·인물 모자이크, 폰 안 ML Kit), 내보내기 스마트 HDR(화면마다 자동 톤 매핑)",
-  "size": 29356222
+  "notes": "템플릿 탭 (홈 아래 편집·템플릿, 직접 만든 템플릿 12개, 템플릿 사용으로 사진·영상 채워 바로 편집)",
+  "size": 29376046
 }
