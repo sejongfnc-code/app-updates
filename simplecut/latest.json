@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "61207.16.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.7/simplecut-61207.16.7.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.7/simplecut-61207.16.7.apk",
-  "sha256": "48a80b747881ed5f793690eee39b89a8bf3d29a0d22acf609aa23a100e998f01",
+  "versionCode": 26,
+  "versionName": "61207.16.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.8/simplecut-61207.16.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.8/simplecut-61207.16.8.apk",
+  "sha256": "7d90d3d8eac316bfe0a4ba58620ee9a690ca75897e7cc1d2625af765feabdcad",
   "package": "com.smh.simplecut",
-  "notes": "속도: 0.1~100x(캡컷 눈금)·음조·부드러운 슬로우 모션, 곡선 사용자 지정 편집(비트 추가/삭제), 자르기: 자유 자르기 상자·비율 11종·기울기·재설정, 글자 스타일: 발광·곡선 추가, 간격에 정렬, 슬라이더 가운데 기준",
-  "size": 29334630
+  "notes": "편집효과에 신체 효과 12종(윤곽선·무지개·전기·점선·오라·열화상·분신·그림자·스포트라이트·배경 흐림·배경 흑백·인물 모자이크, 폰 안 ML Kit), 내보내기 스마트 HDR(화면마다 자동 톤 매핑)",
+  "size": 29356222
 }
