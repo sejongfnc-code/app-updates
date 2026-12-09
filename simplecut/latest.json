@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "61207.16.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.0/simplecut-61207.16.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.0/simplecut-61207.16.0.apk",
-  "sha256": "3d1a7c5d0ce876e9735d71e72273fbf5b83f9f18eac4ed74b4f08992e7bd4b13",
+  "versionCode": 19,
+  "versionName": "61207.16.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.1/simplecut-61207.16.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.1/simplecut-61207.16.1.apk",
+  "sha256": "8a6d81bd955d6549d16f2529fa8a423bcb342d34744c14972fe1e714b73a619e",
   "package": "com.smh.simplecut",
-  "notes": "• 텍스트 추가 화면을 캡컷처럼 새로: 위에 미리보기(✕·크기/회전 손잡이), 아래 입력 줄 + ✓\n• 탭: 템플릿 · 글꼴 · 스타일 · 편집효과 · 애니메이션 · 거품 · 사전 설정\n• 심플하고 요즘 느낌의 템플릿 26개 (단어 상자·블록 커서·플래시 컷·알약 포함), 자동 캡션 템플릿에도 같은 스타일\n• 새 글꼴 프리텐다드·수트·지마켓 산스·Montserrat 등, 올드한 효과(3D·만화·무지개·네온)는 목록에서 뺐어요\n• 예전에 만든 프로젝트는 그대로 열려요",
-  "size": 29117082
+  "notes": "• 텍스트 추가를 캡컷처럼: 누르면 키보드 없이 아래 창이 바로 올라와요 (키보드는 입력 칸·키보드 버튼을 눌러야)\n• 창이 올라오면 미리보기가 잘리지 않게 부드럽게 줄어들어요 (키보드가 열려도 그대로)\n• 글자 상자 네 모서리 손잡이: ✕ 지우기 · 연필 수정 · 복사 · 크기·회전. 기본 글자는 영상 가운데, 너비 약 40%\n• 입력 줄: 키보드 버튼 · 입력 칸 · 접기(˅) · 흰색 ✓\n• 탭 7개 모두 옆으로 밀어 볼 수 있어요",
+  "size": 29128050
 }
