@@ -1,10 +1,10 @@
 {
-  "versionCode": 37,
-  "versionName": "61202.0.37",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.37/eorunnavi-61202.0.37.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.0.37/eorunnavi-61202.0.37.apk",
-  "sha256": "5b30b2a4590312aca8e467865dd9a8d245d521155fc064ea1665ab59d1dbaaba",
+  "versionCode": 38,
+  "versionName": "61202.1.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.1.0/eorunnavi-61202.1.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/eorunnavi-v61202.1.0/eorunnavi-61202.1.0.apk",
+  "sha256": "5156244a2d313e256049480a81723b0563dd89a0312be82d65c1ea1b1bc71e7b",
   "package": "com.smh.eorunnavi",
-  "notes": "어르신내비 61202.0.37\n\n- 자동차 안내 버튼을 2×2 격자로 바꿨습니다. 왼쪽 위 모의주행(주행 중에는 모의주행 멈추기), 왼쪽 아래 안내 끝내기, 오른쪽 위 무료도로 우선, 오른쪽 아래 고속도로 우선\n\n- 모의주행 버튼은 길을 고르기 전에도 항상 보입니다. 아직 준비가 안 됐으면 흐리게 보이고, 누르면 ‘먼저 무료도로 우선이나 고속도로 우선을 눌러주세요’라고 알려 줍니다. 실제 모의주행은 길을 고르고 경로가 나온 뒤에만 시작됩니다\n\n- 경로가 나오기 전에는 화살표 칸이 가로를 다 채웁니다\n\n앱 가격: 미정",
-  "size": 15361416
+  "notes": "어르신내비 61202.1.0\n\n- 길을 벗어나면 바로 새 길을 다시 찾습니다. 이때 ‘위치가 잘 안 잡혀요’, ‘GPS 약함’이 잘못 뜨지 않게 했습니다\n\n- 꺾는 곳 안내를 달리는 속도에 맞춰 더 일찍 알려 줍니다\n\n- 화면을 껐다 켜도 ‘신호가 약하다’고 하지 않습니다\n\n- 화면이 꺼지거나 다른 앱 창이 떠도 위치와 목소리 안내가 계속됩니다(안내하는 동안만, 알림은 맨 아래 조용히 접혀 있고 밀어서 지울 수 있습니다)\n\n- 차선 안내 그림은 TMAP이 알려 주는 차선만 그립니다(없는 차선은 그리지 않음)\n\n앱 가격: 미정",
+  "size": 15363824
 }
