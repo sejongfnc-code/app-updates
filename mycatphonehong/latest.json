@@ -1,8 +1,8 @@
 {
-  "versionCode": 99,
-  "versionName": "61111.18.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.8/mycatphonehong-61111.18.8.apk",
-  "sha256": "c6dd7a786320f966f651e36b5a72ecaa646647744d655e96e105ab8e00383cd2",
-  "notes": "보호자가 자동 영상통화를 거절하면 60분 동안, 안 받아서 끝나면(27초 시간 초과) 60~120분 사이 무작위 시간 동안 펫폰이 자동 영상통화를 다시 걸지 않아요(앱을 다시 켜도 유지). 쉬는 동안에도 통화는 원래대로 고양이가 폰 앞에 있어야 걸려요. 이미 전화를 거는 중이거나 통화 중이면 두 번째 통화를 시작하지 않아요.",
-  "size": 46512700
+  "versionCode": 100,
+  "versionName": "61111.18.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.9/mycatphonehong-61111.18.9.apk",
+  "sha256": "09ec12a1c6c45ac132e5cbc96115bd376c5c9355a27f8cac0c83dd34f853fdb0",
+  "notes": "펫폰이 자동 영상통화를 걸기 전에 지금 카메라에 고양이가 보이는지(최근 5초 안 고양이 점수 70% 이상) 확인하고, 안 보이면 걸지 않고 이유를 기록해요. '시선 끈 뒤', '장난감 소리 뒤', '아이가 대답함'으로 거는 통화도 똑같이 확인해요. 거절하면 60분, 안 받으면 60~120분 쉬는 규칙은 그대로예요. '우리 앱 소개' 칸 오른쪽 아래에 작은 '클릭' 표시가 생겼고 살짝 커졌다 작아져요. 탭하면 구글 플레이 스토어로 가요.",
+  "size": 46512683
 }
