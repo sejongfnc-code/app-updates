@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "61207.16.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.9/simplecut-61207.16.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.9/simplecut-61207.16.9.apk",
-  "sha256": "24b38d4715648ef54a7cf7211f55867d59cefb07174f7305db5075b84e10ddbc",
+  "versionCode": 28,
+  "versionName": "61207.17.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.0/simplecut-61207.17.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.0/simplecut-61207.17.0.apk",
+  "sha256": "35f53f7e61aa9e0debda65f965274dc6e9246d39b8c26b2b950c5fb5eabb2c0b",
   "package": "com.smh.simplecut",
-  "notes": "템플릿 탭 (홈 아래 편집·템플릿, 직접 만든 템플릿 12개, 템플릿 사용으로 사진·영상 채워 바로 편집)",
-  "size": 29376046
+  "notes": "카메라 추적(글자·스티커가 물체를 따라감), 자동 리프레임 화면 안정화·카메라 속도·정확한 프레임",
+  "size": 29397834
 }
