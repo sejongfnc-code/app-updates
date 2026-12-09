@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "61126.4.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.1/bikedualcam-hong-61126.4.1.apk",
-  "sha256": "602a7216ce9de961f45d33b12711875758707677b7567f92d1ef4569fa0b9bf0",
-  "notes": "61126.4.1: 24fps로 변경, 흔들림 보정 대폭 강화(자이로 보정 항상 사용, 20% 잘라내기, 부호 오류 수정, 롤링셔터 보정). 발열이 늘 수 있음.",
-  "size": 197973
+  "versionCode": 8,
+  "versionName": "61126.4.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.2/bikedualcam-hong-61126.4.2.apk",
+  "sha256": "8942a84ce490d481b3e96f843e50bce30e8a95b1f741e6715f58209de4165871",
+  "notes": "61126.4.2: 홍보 카드 가운데 ▶ 표시를 빼고, 오른쪽 아래 '닷지스튜디오' 위에 작은 '클릭' 표시(천천히 커졌다 작아짐)로 바꿈.",
+  "size": 199945
 }
