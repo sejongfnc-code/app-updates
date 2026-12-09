@@ -2,7 +2,7 @@
   "versionCode": 13,
   "versionName": "61126.4.7",
   "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.7/bikedualcam-hong-61126.4.7.apk",
-  "sha256": "9eafca74968c6273d2b07564737d158c103e1a0a70e8c84210ad59570c00fe07",
-  "notes": "메인 화면 미리보기: 한 카메라 크게 + 오른쪽 위 작은 창(PiP), 누르면 서로 바뀜. '● REC' 왼쪽 아래로 이동. 홍보 '클릭' 알약: 배너 그림 아래 빈 줄 오른쪽 끝(그림 아래 테두리에 반쯤 걸침)으로 옮겨 배너 글자를 가리지 않음.",
-  "size": 213057
+  "sha256": "f0cb16b7e40d8cd2c22aa5024ac261680a2e281720a9fad6387fd56be4610e56",
+  "notes": "메인 화면 미리보기: 한 카메라 크게 + 오른쪽 위 작은 창(PiP), 누르면 서로 바뀜. '● REC' 왼쪽 아래로 이동. 홍보 '클릭' 알약: 배너 그림 아래 빈 줄 오른쪽 끝으로 이동. '광고' 표시: 카드 왼쪽 위, 앱 아이콘 바로 위 빈 공간으로 이동(작게).",
+  "size": 213525
 }
