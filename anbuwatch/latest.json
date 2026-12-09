@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "61202.26.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.4/anbuwatch-61202.26.4.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.4/anbuwatch-61202.26.4.apk",
-  "sha256": "a9812daece9ff346c9026385cacc43dd8c4ffd455014c73708c519ca2a8d0903",
+  "versionCode": 47,
+  "versionName": "61202.26.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.5/anbuwatch-61202.26.5.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.5/anbuwatch-61202.26.5.apk",
+  "sha256": "b02ec205bf81442b6316bf14a2de0055d8d74b11cf55ace5ef82f8dd572bb3c8",
   "package": "com.dotgee.anbuwatch",
-  "notes": "업데이트 창이 떴다가 사라지면 앱을 앞으로 가져올 때마다 다시 열고, 위쪽 '업데이트 설치하기' 띠로도 열 수 있게 고쳤어요.",
-  "size": 5183714
+  "notes": "담당자 첫 화면 카드 보기에서 이름 옆 '주의' 배지와 기기 표시 밑이 잘리던 것을 고치고 배지를 완전한 알약으로 했어요. 홍보 칸 오른쪽 아래에 작은 '클릭' 표시를 넣었어요.",
+  "size": 5184538
 }
