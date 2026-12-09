@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "61207.16.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.1/simplecut-61207.16.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.1/simplecut-61207.16.1.apk",
-  "sha256": "8a6d81bd955d6549d16f2529fa8a423bcb342d34744c14972fe1e714b73a619e",
+  "versionCode": 20,
+  "versionName": "61207.16.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.2/simplecut-61207.16.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.2/simplecut-61207.16.2.apk",
+  "sha256": "b3685f9df676e3dc4a1ef0e6d9ad5b2700419ca1cbc4141a212eb93a6efb93de",
   "package": "com.smh.simplecut",
-  "notes": "• 텍스트 추가를 캡컷처럼: 누르면 키보드 없이 아래 창이 바로 올라와요 (키보드는 입력 칸·키보드 버튼을 눌러야)\n• 창이 올라오면 미리보기가 잘리지 않게 부드럽게 줄어들어요 (키보드가 열려도 그대로)\n• 글자 상자 네 모서리 손잡이: ✕ 지우기 · 연필 수정 · 복사 · 크기·회전. 기본 글자는 영상 가운데, 너비 약 40%\n• 입력 줄: 키보드 버튼 · 입력 칸 · 접기(˅) · 흰색 ✓\n• 탭 7개 모두 옆으로 밀어 볼 수 있어요",
-  "size": 29128050
+  "notes": "• 내보내기 설정(해상도 ▾) 메뉴: 해상도·프레임 속도 칩 글자가 '…' 로 잘리던 것을 고쳤어요\n• 코덱 칩은 'H.264' · 'HEVC', 아래에 설명 한 줄",
+  "size": 29133526
 }
