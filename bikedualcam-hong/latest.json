@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "61126.4.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.2/bikedualcam-hong-61126.4.2.apk",
-  "sha256": "8942a84ce490d481b3e96f843e50bce30e8a95b1f741e6715f58209de4165871",
-  "notes": "61126.4.2: 홍보 카드 가운데 ▶ 표시를 빼고, 오른쪽 아래 '닷지스튜디오' 위에 작은 '클릭' 표시(천천히 커졌다 작아짐)로 바꿈.",
-  "size": 199945
+  "versionCode": 9,
+  "versionName": "61126.4.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.3/bikedualcam-hong-61126.4.3.apk",
+  "sha256": "d8265247144f12c568a1621df82b4133514eea482c5ca14ba73c62c50dfbde00",
+  "notes": "61126.4.3: 충격이 나도 일반 녹화 파일은 그대로 남고 충격 보관에 복사본이 추가됨. 충격 감도 설정(둔감/중간/민감) 추가.",
+  "size": 203181
 }
