@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "61207.13.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.13.0/simplecut-61207.13.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.13.0/simplecut-61207.13.0.apk",
-  "sha256": "35376c20429185182e63549b66faec8b29bbe05164b9e53d42131edd83b2992b",
+  "versionCode": 16,
+  "versionName": "61207.14.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.14.0/simplecut-61207.14.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.14.0/simplecut-61207.14.0.apk",
+  "sha256": "26cd9a05f90ad49be1667c0a67ac619178f54a2b07d5d90c4e45c94a7c112721",
   "package": "com.smh.simplecut",
-  "notes": "• 메뉴 자리·이름을 캡컷과 같게: 편집·오디오·텍스트·편집효과·오버레이·캡션 …\n• 영상 고르면 크게 미리보기 → 자르기·HD·추가\n• 위: X · 🔍 기능 찾기 · 해상도(AI UHD) · 내보내기\n• 텍스트: AI 텍스트 효과, 텍스트 템플릿, 자동 가사, 텍스트를 오디오로 변환\n• 영상: 비트, 보정, 동영상 품질, 배경 제거, 모션 블러, 자동 리프레임\n• 소리: 노이즈 제거, 음성 아이솔레이션, 음성 보정, 음성 변조, 추출됨\n• 커버: 장면·앨범 사진 + 글자",
-  "size": 25130981
+  "notes": "• 아래 패널(조정·마스크·텍스트·오디오·속도 등)을 열어도 미리보기가 작아지지 않음 — 패널이 타임라인·메뉴 자리를 덮고 안에서 스크롤\n• 마스크 패널을 캡컷식으로: 없음·가로·미러링·원·직사각형·하트·별 한 줄 + 아래 막대(반전 · 마스크 · ✓)\n• 미리보기에서 노란 선·가운데 동그라미(이동)·∨(페더)·크기/모서리 손잡이·두 손가락 회전·핀치\n• 미리보기가 왼쪽 위에 작게 나오던 문제 방지(칸 크기가 바뀌면 화면을 새로 만듦)\n• 내보내기 화질 보정이 미리보기에 새어 나오던 것, 배경 제거가 꺼져 있어도 투명도가 곱해지던 것 수정",
+  "size": 25146861
 }
