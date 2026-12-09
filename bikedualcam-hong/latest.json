@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "61126.4.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.0/bikedualcam-hong-61126.4.0.apk",
-  "sha256": "528aea0a2bdde48066f35562576b148ca88e7c5c2384d117d17c4efe60f2904b",
-  "notes": "바이크/자전거 블랙박스hong 61126.4.0: 앱 이름을 '바이크/자전거 블랙박스'로 변경, 흔들림 보정 기본 켜짐(폰 자체 보정, 없으면 앱 자이로 보정), Play 결제 라이브러리 9.2.1",
-  "size": 193949
+  "versionCode": 7,
+  "versionName": "61126.4.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.1/bikedualcam-hong-61126.4.1.apk",
+  "sha256": "602a7216ce9de961f45d33b12711875758707677b7567f92d1ef4569fa0b9bf0",
+  "notes": "61126.4.1: 24fps로 변경, 흔들림 보정 대폭 강화(자이로 보정 항상 사용, 20% 잘라내기, 부호 오류 수정, 롤링셔터 보정). 발열이 늘 수 있음.",
+  "size": 197973
 }
