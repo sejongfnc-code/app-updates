@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "61126.4.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.4/bikedualcam-hong-61126.4.4.apk",
-  "sha256": "05ce87976a1f8d605fa9a678889b886a26f6b8afcba6faf4a49aad36284a52f5",
-  "notes": "61126.4.4: 재생 화면에 같이/후면/전면 보기 선택 추가. 영상 누르면 그 카메라만 보기/다시 같이.",
-  "size": 209533
+  "versionCode": 11,
+  "versionName": "61126.4.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.5/bikedualcam-hong-61126.4.5.apk",
+  "sha256": "3c19d04e6485ef6b4f6d4cc8a57d8c2076029a135aaa660ccf3fb8055aa3e387",
+  "notes": "재생 화면: 후면/전면 혼자 보기 세로로 똑바로 보이게 회전·크기 보정, '같이'는 전면 영상 180도 돌려 후면과 같은 방향. 아래 '확대'(같이)/'크게 보기'(혼자) 버튼: 제목·버튼·상태바 숨기고 세로 화면 꽉 채움, 다시 누르거나 뒤로가기로 복귀. 화면 회전 없음.",
+  "size": 211741
 }
