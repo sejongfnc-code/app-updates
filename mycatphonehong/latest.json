@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "61111.18.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.6/mycatphonehong-61111.18.6.apk",
-  "sha256": "233e701d1638bb64d7af8508af6d9eafb33f2a19b23f09ec55313db2c27f52a4",
-  "notes": "고양이가 폰을 쳐다보면 화면에서 아무리 작아도(옆모습·가장자리여도) 고양이 점수 70% 이상 한 장이면 '쳐다봄'으로 보고 낮에 영상통화를 걸어요(밤 시간·집에 있는 시간 11~19시 규칙은 그대로). 놀이 중에는 움직임이 없어도 20초마다 사진 한 장을 찍고(고양이 점수 28% 이상일 때), 사진을 못 보낸 이유는 항상 기록해요. 고양이가 잘 보이는데도 '펫이 안 보여 기다림'이라고 뜨던 글을 바로잡았어요. 놀이 중 카메라 확인이 잠금화면에서도 계속 도는지 1분마다 기록해요.",
-  "size": 46496307
+  "versionCode": 98,
+  "versionName": "61111.18.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.7/mycatphonehong-61111.18.7.apk",
+  "sha256": "fd541dd7713663fd4e79f1b103a18ba3f82f0aa8053fe5a2c381f789de606218",
+  "notes": "보호자가 자동 영상통화를 거절하면 60분 동안 펫폰이 자동 영상통화를 다시 걸지 않아요(앱을 다시 켜도 유지). 이미 전화를 거는 중이거나 통화 중이면 두 번째 통화를 시작하지 않아요. '우리 앱 소개' 줄은 어두운 전광판 모양에 굵은 한 줄 소개와 작은 설명 한 줄이 보이고, 긴 글은 옆으로 흘러요(테두리만 0.8초마다 밝았다 어두워져요). 탭하면 앱이 설치돼 있어도 항상 구글 플레이 스토어 페이지가 열려요.",
+  "size": 46496322
 }
