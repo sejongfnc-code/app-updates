@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "61207.17.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.1/simplecut-61207.17.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.1/simplecut-61207.17.1.apk",
-  "sha256": "09fe26b1618708b0045734a31b04a11dfaa488412341957714938dec8631a7a7",
+  "versionCode": 30,
+  "versionName": "61207.17.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.2/simplecut-61207.17.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.2/simplecut-61207.17.2.apk",
+  "sha256": "956859206a278a3472566708b48d9a215317c02261dd07e3d91cea4bd4349815",
   "package": "com.smh.simplecut",
-  "notes": "진짜 광학 흐름 사이 프레임(저장할 때, 느린 조각), FSR 1 초해상도(저장할 때 원본보다 크게 나오는 조각), 실패·멈춤 시 자동으로 끄고 다시 저장",
-  "size": 29417494
+  "notes": "FSR 1 MIT 저작권 고지를 앱 안에 포함",
+  "size": 29418658
 }
