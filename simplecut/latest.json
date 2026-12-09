@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "61207.15.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.15.0/simplecut-61207.15.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.15.0/simplecut-61207.15.0.apk",
-  "sha256": "6720d4f3d741a4e8f26d61129086871f73df17cce24ea315ebb1e4afa5d42087",
+  "versionCode": 18,
+  "versionName": "61207.16.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.0/simplecut-61207.16.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.16.0/simplecut-61207.16.0.apk",
+  "sha256": "3d1a7c5d0ce876e9735d71e72273fbf5b83f9f18eac4ed74b4f08992e7bd4b13",
   "package": "com.smh.simplecut",
-  "notes": "• 자동 캡션 새 엔진: 폰 안에서 한국어·영어 등 여러 언어를 알아들어요 (무료·오프라인)\n• 처음 한 번 인식 파일(약 60MB)을 받아요. '정확도 우선'(약 190MB)은 노래·음악이 큰 영상에 훨씬 정확\n• 캡컷처럼 자동 캡션 시트: 다음에서 생성 · 소스 언어(자동 감지) · 템플릿 · 고급 옵션 · 생성\n• 캡션이 짧은 한두 줄로 끊기고, 서로 겹치지 않고 한 줄 트랙에 모여요\n• 진행률 보기·취소, 받기 실패하면 다시 시도\n• 자동 가사도 새 엔진으로",
-  "size": 24018014
+  "notes": "• 텍스트 추가 화면을 캡컷처럼 새로: 위에 미리보기(✕·크기/회전 손잡이), 아래 입력 줄 + ✓\n• 탭: 템플릿 · 글꼴 · 스타일 · 편집효과 · 애니메이션 · 거품 · 사전 설정\n• 심플하고 요즘 느낌의 템플릿 26개 (단어 상자·블록 커서·플래시 컷·알약 포함), 자동 캡션 템플릿에도 같은 스타일\n• 새 글꼴 프리텐다드·수트·지마켓 산스·Montserrat 등, 올드한 효과(3D·만화·무지개·네온)는 목록에서 뺐어요\n• 예전에 만든 프로젝트는 그대로 열려요",
+  "size": 29117082
 }
