@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "61207.17.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.0/simplecut-61207.17.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.0/simplecut-61207.17.0.apk",
-  "sha256": "35f53f7e61aa9e0debda65f965274dc6e9246d39b8c26b2b950c5fb5eabb2c0b",
+  "versionCode": 29,
+  "versionName": "61207.17.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.1/simplecut-61207.17.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.1/simplecut-61207.17.1.apk",
+  "sha256": "09fe26b1618708b0045734a31b04a11dfaa488412341957714938dec8631a7a7",
   "package": "com.smh.simplecut",
-  "notes": "카메라 추적(글자·스티커가 물체를 따라감), 자동 리프레임 화면 안정화·카메라 속도·정확한 프레임",
-  "size": 29397834
+  "notes": "진짜 광학 흐름 사이 프레임(저장할 때, 느린 조각), FSR 1 초해상도(저장할 때 원본보다 크게 나오는 조각), 실패·멈춤 시 자동으로 끄고 다시 저장",
+  "size": 29417494
 }
