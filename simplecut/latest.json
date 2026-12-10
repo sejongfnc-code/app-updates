@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
-  "versionName": "61207.18.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.5/simplecut-61207.18.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.5/simplecut-61207.18.5.apk",
-  "sha256": "a0614e2dcb7f3d99e8a8abd442a539cd9fe66ceec9ffdc4074f734fab441e1f7",
+  "versionCode": 44,
+  "versionName": "61207.18.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.6/simplecut-61207.18.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.6/simplecut-61207.18.6.apk",
+  "sha256": "6d737dbcaa92a1b90cde74f4d9abd915c1d0518d04f8d99df7e55ced8470108b",
   "package": "com.smh.simplecut",
-  "notes": "레드컷 61207.18.5 · 앱 이름이 '레드컷'으로 바뀌었어요 · 처음으로 되감고 재생할 때 소리가 늦게 나오던 문제 고침 · 사운드: 전체 화면(누르면 바로 미리듣기·파형·즐겨찾기·+), 최근 사용·즐겨찾기·기기의 음악 · 볼륨: 0~1000, 페이드 인/아웃, 노이즈 제거, AI 목소리 보정 · 새 효과음: 휴대폰 진동, 불규칙 진동, 촵촵촵촵, 느린 박수",
-  "size": 48588839
+  "notes": "훑은 뒤 재생할 때 처음 소리가 안 나던 문제 고침 · 진동 효과음이 말소리를 덮던 문제 고침(음량 조정) · 효과음 화면을 사운드처럼 전체 화면으로 (인기 맨 위 새 효과음 7종, 검색)",
+  "size": 48592935
 }
