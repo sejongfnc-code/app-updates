@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "61126.4.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.11/bikedualcam-hong-61126.4.11.apk",
-  "sha256": "be0a6c2dfe043726ad2f9b9cef8777bcd08466acc2a7aebbdc321d5af7d8e2e0",
-  "notes": "메인 화면: 큰 미리보기를 오른쪽에 붙이고, 왼쪽 빈 공간 위에 작은 창(PIP), 아래에 정보 칸(날짜 연도 포함·시각·동네·녹화 상태·충격 감도)을 넣었어요. 재생 화면: 안드로이드 12 이하에서 뒤로가기 처리 오류 가능성 수정.",
-  "size": 220633
+  "versionCode": 18,
+  "versionName": "61126.4.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.12/bikedualcam-hong-61126.4.12.apk",
+  "sha256": "432436791882bd6399d2392c49e9f9c032224b96e744d1755783ea0211f4752e",
+  "notes": "4.12: 4.11 에서 앱이 켜지자마자 꺼지던 오류 수정 (정보 칸 글자 크기 계산 예외), 정보 칸·동네 표시 안전장치 추가",
+  "size": 221377
 }
