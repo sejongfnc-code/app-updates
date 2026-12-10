@@ -1,10 +1,10 @@
 {
-  "versionCode": 40,
-  "versionName": "61207.18.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.2/simplecut-61207.18.2.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.2/simplecut-61207.18.2.apk",
-  "sha256": "5075fb5f98d6800fa60f032a3c53d160a5f6c33f5e8ed270a830bc2fb7ec0002",
+  "versionCode": 41,
+  "versionName": "61207.18.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.3/simplecut-61207.18.3.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.3/simplecut-61207.18.3.apk",
+  "sha256": "0d0a5bab562e0aa0252ed3f986d2f4072dafe79320e45af61b8403194ab4c352",
   "package": "com.smh.simplecut",
-  "notes": "61207.18.2: 사진·영상 고르기에서 칸을 한 번만 누르면 바로 들어가요 (여러 개는 길게 누르거나 오른쪽 위 동그라미). 교체·오버레이·미디어 추가도 같아요. 음악·효과음은 줄을 누르면 바로 넣고, 애니메이션·전환은 누르면 그 자리로 가서 보여 줘요. 조정·필터·속도·볼륨 등 슬라이더를 아이콘 위(미리보기 바로 아래)로 올리고 크게(손잡이 위에 값). 내보내기 완료 화면이 작은 폰에서도 한 화면에 들어와요.",
-  "size": 43484312
+  "notes": "되돌림: 18.2 앱 안 갤러리 선택기를 없애고 18.1처럼 시스템 사진 선택기(구글 포토 포함)를 한 번 탭으로 씁니다. 선택한 파일은 앱 저장소로 복사해 미리보기가 안 깨집니다. 여러 개 선택은 새 프로젝트 길게 누르기/칩, 편집 + 길게 누르기. 사진·영상 읽기 권한 제거. 18.2 슬라이더·내보내기 화면 개선은 유지.",
+  "size": 43466276
 }
