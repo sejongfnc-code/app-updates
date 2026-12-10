@@ -1,10 +1,10 @@
 {
-  "versionCode": 37,
-  "versionName": "61207.17.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.9/simplecut-61207.17.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.9/simplecut-61207.17.9.apk",
-  "sha256": "2f141a17edcbbcb76a5efa2cb13f4ece321a10254a10d1f1716a4bc88957f2f4",
+  "versionCode": 38,
+  "versionName": "61207.18.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.0/simplecut-61207.18.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.0/simplecut-61207.18.0.apk",
+  "sha256": "6756ab875017b316f0d4fffcc9638f8de968396bcc02af650af15f30082ed880",
   "package": "com.smh.simplecut",
-  "notes": "이중 언어 캡션(폰 안 번역) · 홈 검색·즐겨찾기 · 볼륨/마스크/필터 강도 키프레임 · 음성 효과 11개 추가 · 음량 정규화",
-  "size": 43548820
+  "notes": "키프레임: 조정·필터/효과 세기, 타임라인 마름모 / 동영상 번역기 / 홈 검색 글씨 / 필터 세기 키프레임",
+  "size": 43578896
 }
