@@ -1,10 +1,10 @@
 {
-  "versionCode": 39,
-  "versionName": "61207.18.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.1/simplecut-61207.18.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.1/simplecut-61207.18.1.apk",
-  "sha256": "a7b9f437b1306293a965165e23a9bce69e8ab1bd2140e1fcee482d5b714b71de",
+  "versionCode": 40,
+  "versionName": "61207.18.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.2/simplecut-61207.18.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.2/simplecut-61207.18.2.apk",
+  "sha256": "5075fb5f98d6800fa60f032a3c53d160a5f6c33f5e8ed270a830bc2fb7ec0002",
   "package": "com.smh.simplecut",
-  "notes": "키프레임 그래프(곡선 6종)·곡선/HSL/컬러 휠 키프레임·음성을 노래로·효과음 664/음악 387 (CC0)·붓 줄 잘림",
-  "size": 43609528
+  "notes": "61207.18.2: 사진·영상 고르기에서 칸을 한 번만 누르면 바로 들어가요 (여러 개는 길게 누르거나 오른쪽 위 동그라미). 교체·오버레이·미디어 추가도 같아요. 음악·효과음은 줄을 누르면 바로 넣고, 애니메이션·전환은 누르면 그 자리로 가서 보여 줘요. 조정·필터·속도·볼륨 등 슬라이더를 아이콘 위(미리보기 바로 아래)로 올리고 크게(손잡이 위에 값). 내보내기 완료 화면이 작은 폰에서도 한 화면에 들어와요.",
+  "size": 43484312
 }
