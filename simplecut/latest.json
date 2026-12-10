@@ -1,10 +1,10 @@
 {
-  "versionCode": 31,
-  "versionName": "61207.17.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.3/simplecut-61207.17.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.3/simplecut-61207.17.3.apk",
-  "sha256": "b87727072f41ed61ff0b540a2e86a45316e7d1d93f48d9b6fde76f7b393a71c5",
+  "versionCode": 32,
+  "versionName": "61207.17.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.4/simplecut-61207.17.4.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.4/simplecut-61207.17.4.apk",
+  "sha256": "7ed7c8702108ee9277103e2e38e6283730849c8982dbe2d9e36582383020a94e",
   "package": "com.smh.simplecut",
-  "notes": "훑는 동안에도 선명하게·밝기·필터가 유지됨 — 효과 없는 썸네일 덮개 제거(재생기 화면을 그대로 보여 줌), 재생기가 늦을 때만 효과를 입힌 보조 그림",
-  "size": 29421562
+  "notes": "캡컷처럼: 템플릿 미리보기·메인 템플릿, 카메라 트래킹(얼굴·신체·사용자 지정), 재조명, AI 삭제, AI 확장, 오버레이 혼합, 애니메이션 인/아웃/콤보, 홈 휴지통, 추적이 크기·회전도 따라감, 회전한 자르기 상자, 곡선 글자 노래방",
+  "size": 27792442
 }
