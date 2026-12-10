@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "61111.18.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.14/mycatphonehong-61111.18.14.apk",
-  "sha256": "52434d4f02d6f7ff773596b142db663eee5e90a5a2907af94166fb1fdbff13c8",
-  "notes": "크게 보기에서 사진을 꾹 눌러 '가리기'를 하면 앱이 꺼지던 문제를 고쳤어요. 이제 가리거나 삭제해도 앱이 꺼지지 않고 다음 사진(마지막 사진이면 이전 사진)으로 넘어가요. 남은 사진이 없을 때만 크게 보기를 닫아요. 목록에 없는 사진이면 아무것도 바꾸지 않아요.",
-  "size": 46512715
+  "versionCode": 106,
+  "versionName": "61111.18.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.15/mycatphonehong-61111.18.15.apk",
+  "sha256": "2babb75a53e8dcf21fc479975d10c1af6cbbe73b18ae91736aaae459f338453e",
+  "notes": "자동 영상통화를 더 조심스럽게 걸도록 바꿨어요. 고양이가 폰을 1분 동안 계속 봐야 전화를 걸어요(8초 이하로 끊기는 건 이어서 봐요). 전화를 걸거나 통화를 하면 60~120분은 쉬어요(외출 중에도). 밤 22~7시와 전원 켠 뒤 1시간, 11~19시 밖에는 걸지 않아요. 연결이 안 된 것도 안 받은 것으로 쉬고, 받으면 27초 타이머가 꺼져요. 앱이 다시 켜져도 거는 중이던 전화 기록을 이어받아요. 크게 보기에서 가리기 뒤 다음 사진으로 넘길 때 앱이 꺼지던 진짜 원인도 고쳤어요.",
+  "size": 46512718
 }
