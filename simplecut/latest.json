@@ -1,10 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "61207.18.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.0/simplecut-61207.18.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.0/simplecut-61207.18.0.apk",
-  "sha256": "6756ab875017b316f0d4fffcc9638f8de968396bcc02af650af15f30082ed880",
+  "versionCode": 39,
+  "versionName": "61207.18.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.1/simplecut-61207.18.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.1/simplecut-61207.18.1.apk",
+  "sha256": "a7b9f437b1306293a965165e23a9bce69e8ab1bd2140e1fcee482d5b714b71de",
   "package": "com.smh.simplecut",
-  "notes": "키프레임: 조정·필터/효과 세기, 타임라인 마름모 / 동영상 번역기 / 홈 검색 글씨 / 필터 세기 키프레임",
-  "size": 43578896
+  "notes": "키프레임 그래프(곡선 6종)·곡선/HSL/컬러 휠 키프레임·음성을 노래로·효과음 664/음악 387 (CC0)·붓 줄 잘림",
+  "size": 43609528
 }
