@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "61128.2.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.2.0/yeojoaphoto-61128.2.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.2.0/yeojoaphoto-61128.2.0.apk",
-  "sha256": "f670082c5e581f3903a8c9eaaf3015008cb1cabb84faeec81d5a0ae24b94bc3d",
+  "versionCode": 21,
+  "versionName": "61128.3.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.3.0/yeojoaphoto-61128.3.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.3.0/yeojoaphoto-61128.3.0.apk",
+  "sha256": "46a0c6e15995cd636d8b0fc9316d27b725805bf4cdd34c979b7e687834068cd3",
   "package": "com.smh.yeojoaphoto",
-  "notes": "필터 15개 추가 (사진 아래 옆으로 밀어서 고르기: 맑게·뽀얗게·핑크빛·코랄·웜톤·쿨톤·청량·필름·빈티지·크림·무드·노을·선명하게·흑백·몽환). 다시 누르거나 '원본'을 누르면 꺼져요. 저장 사진에도 들어가요.",
-  "size": 43420036
+  "notes": "머리카락 그리기 추가 (크게 보기 → 머리카락 그리기: 결 그리기·숱 채우기·헤어라인 내리기·정수리 볼륨). '잔머리 정리' 이름을 '잔머리 지우기'로 바꿨어요.",
+  "size": 44234554
 }
