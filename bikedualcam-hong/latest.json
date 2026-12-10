@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "61126.4.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.8/bikedualcam-hong-61126.4.8.apk",
-  "sha256": "8631c60e3e9eafb32f2d7c4644fc56ad4702394a6a7b75abfcca1c390af90737",
-  "notes": "재생 화면 비율 보정: 같이·후면·전면·크게 보기에서 영상을 늘리거나 찌그러뜨리지 않고 원래 비율 그대로(남는 곳은 검은 여백) 보여 줘요. 메인 미리보기와 작은 창(PiP)도 원래 비율로 보여 줘요.",
-  "size": 214253
+  "versionCode": 15,
+  "versionName": "61126.4.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bikedualcam-hong-v61126.4.9/bikedualcam-hong-61126.4.9.apk",
+  "sha256": "5211915555f84fff4314eb1cbd50f7468d46dba1ef3f9fbf5dcaf55a5338dc6d",
+  "notes": "재생 화면: 모든 보기(같이·후면·전면)에서 영상을 옆으로 돌리지 않고 녹화된 세로 그대로 똑바로(머리 위, 글자 정상) 보여 줘요. 확대/크게 보기는 다른 화면 요소를 모두 숨기고 영상을 화면 전체 크기로(비율 유지) 보여 주고, 같이 확대는 두 영상이 가장 크게 보이게 배치해요. 영상을 누르거나 뒤로가기로 돌아와요.",
+  "size": 214861
 }
