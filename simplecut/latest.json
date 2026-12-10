@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "61207.17.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.4/simplecut-61207.17.4.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.4/simplecut-61207.17.4.apk",
-  "sha256": "7ed7c8702108ee9277103e2e38e6283730849c8982dbe2d9e36582383020a94e",
+  "versionCode": 33,
+  "versionName": "61207.17.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.5/simplecut-61207.17.5.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.5/simplecut-61207.17.5.apk",
+  "sha256": "180637c338302be1a43083fea5efda564e3766869e6fbafc64971c9d5d6add6c",
   "package": "com.smh.simplecut",
-  "notes": "캡컷처럼: 템플릿 미리보기·메인 템플릿, 카메라 트래킹(얼굴·신체·사용자 지정), 재조명, AI 삭제, AI 확장, 오버레이 혼합, 애니메이션 인/아웃/콤보, 홈 휴지통, 추적이 크기·회전도 따라감, 회전한 자르기 상자, 곡선 글자 노래방",
-  "size": 27792442
+  "notes": "위 막대 해상도(AI UHD ▾) 메뉴를 누르면 앱이 꺼지던 문제 고침",
+  "size": 27799274
 }
