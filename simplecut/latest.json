@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "61207.18.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.3/simplecut-61207.18.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.3/simplecut-61207.18.3.apk",
-  "sha256": "0d0a5bab562e0aa0252ed3f986d2f4072dafe79320e45af61b8403194ab4c352",
+  "versionCode": 42,
+  "versionName": "61207.18.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.4/simplecut-61207.18.4.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.4/simplecut-61207.18.4.apk",
+  "sha256": "dba81bbc3f28cae18ac3e9b4d0895fea250b7d62ea30617f44fa79b769f4e057",
   "package": "com.smh.simplecut",
-  "notes": "되돌림: 18.2 앱 안 갤러리 선택기를 없애고 18.1처럼 시스템 사진 선택기(구글 포토 포함)를 한 번 탭으로 씁니다. 선택한 파일은 앱 저장소로 복사해 미리보기가 안 깨집니다. 여러 개 선택은 새 프로젝트 길게 누르기/칩, 편집 + 길게 누르기. 사진·영상 읽기 권한 제거. 18.2 슬라이더·내보내기 화면 개선은 유지.",
-  "size": 43466276
+  "notes": "새 프로젝트·도구·추가·교체·오버레이·스티커·커버를 누르면 '내 앨범'(폰 갤러리) / '구글 포토' 두 버튼이 먼저 나와요. 둘 다 한 번 탭으로 바로 들어가고, 고른 파일은 18.3과 같은 방식으로 앱 저장소에 복사해요. 여러 개 선택은 그대로예요.",
+  "size": 43472552
 }
