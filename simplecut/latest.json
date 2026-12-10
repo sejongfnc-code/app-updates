@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "61207.17.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.5/simplecut-61207.17.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.5/simplecut-61207.17.5.apk",
-  "sha256": "180637c338302be1a43083fea5efda564e3766869e6fbafc64971c9d5d6add6c",
+  "versionCode": 34,
+  "versionName": "61207.17.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.6/simplecut-61207.17.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.6/simplecut-61207.17.6.apk",
+  "sha256": "2509d77b71e6f07a8b6d8aaef76cfffb0f0ae63e518b372a22ce15bea977aeb3",
   "package": "com.smh.simplecut",
-  "notes": "위 막대 해상도(AI UHD ▾) 메뉴를 누르면 앱이 꺼지던 문제 고침",
-  "size": 27799274
+  "notes": "부드러운 슬로우 모션을 캡컷처럼 미리 만들어 미리보기에서도 보임(진행 막대·적용/실패 표시) · 내보내기 실패 시 조용히 넘어가던 문제 알림 · 큰 원본 내보낼 때 계단 현상 줄임 · 해상도 메뉴에 실제 크기·비트레이트·예상 용량 · AI UHD 작은 원본도 키움 · 소리 비트레이트 단계별 · 남은 시간·완료 화면 설정 표시",
+  "size": 27812366
 }
