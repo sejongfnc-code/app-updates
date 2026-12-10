@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "61207.17.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.7/simplecut-61207.17.7.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.7/simplecut-61207.17.7.apk",
-  "sha256": "0193216fc42225170975dc3a9032c3a6aafca170477ebcfe711952f182450525",
+  "versionCode": 36,
+  "versionName": "61207.17.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.8/simplecut-61207.17.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.17.8/simplecut-61207.17.8.apk",
+  "sha256": "b82bad96ac2544dd14ab2de6dc1b915a0e05b8350902e64e746caa1e1781cdd8",
   "package": "com.smh.simplecut",
-  "notes": "시선 맞춤(AI) 추가 · 장면 분할(컷 자동 감지) 추가 · 오버레이에도 시선 맞춤 · 내보내기 인코더 실패 시 H.264/소프트웨어 인코더로 자동 재시도",
-  "size": 35408073
+  "notes": "편집효과 하위 메뉴(동영상·신체 효과) · 얼굴 모자이크·시선 감추기 · 배경 제거 사용자 지정 제거·테두리 · 배경 이미지 10종·색상환 · 캡션 편집 · 스티커 즐겨찾기 · 홈 여러 개 선택 삭제",
+  "size": 35448257
 }
