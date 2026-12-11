@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "15.0.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/madenglish-v15.0.17/madenglish-15.0.17.apk",
-  "sha256": "0b8b4a0f3ccef4a2c1f59d7ec09ae4dee73c1e2b968e737da903f80144533419",
-  "notes": "15.0.17: 앱 이름을 '섹시한 막말영어쌤'으로 변경, 프로반 긴 문장 글자 크기 맞춤",
-  "size": 39311739
+  "versionCode": 18,
+  "versionName": "61115.16.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/madenglish-v61115.16.0/madenglish-61115.16.0.apk",
+  "sha256": "56e7d846ec4caa67d10d2a537ea55b46a289b09947bcd040e7d1fbfe6e46a7fa",
+  "notes": "새 문장 600개 추가 (상황별 회화)",
+  "size": 44667603
 }
