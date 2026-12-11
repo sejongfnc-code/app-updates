@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "61128.4.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.7/yeojoaphoto-61128.4.7.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.7/yeojoaphoto-61128.4.7.apk",
-  "sha256": "a196f528ccb2397241e13817d6f5278663d0e71ab2a25b9fc9615cf0aa8ddec0",
+  "versionCode": 30,
+  "versionName": "61128.4.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.8/yeojoaphoto-61128.4.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.8/yeojoaphoto-61128.4.8.apk",
+  "sha256": "23b1fcd1b13d878d7c3ae92a93afc0f99910ae9898a8467c120eea620e577e44",
   "package": "com.smh.yeojoaphoto",
-  "notes": "4.7: 앨범 목록을 갤러리처럼 정리",
-  "size": 43205261
+  "notes": "앨범 버튼이 갤럭시 갤러리 앨범 화면으로 열려요",
+  "size": 43205457
 }
