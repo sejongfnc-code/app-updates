@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "61207.18.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.14/simplecut-61207.18.14.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.14/simplecut-61207.18.14.apk",
-  "sha256": "4e0c89a5f843e26a30e47af609e240ff0298cd1f4b171544db3ff1657ce5d599",
+  "versionCode": 53,
+  "versionName": "61207.18.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.15/simplecut-61207.18.15.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.15/simplecut-61207.18.15.apk",
+  "sha256": "1b26ac905bc7cbdc897d137f7ae5e1907e006f65ae2b314648b07a3f0548db0d",
   "package": "com.smh.simplecut",
-  "notes": "PC로 화질 올리기 — 조각을 고르고 'PC로 화질 올리기'를 누르면, 같은 와이파이의 PC(그래픽카드)가 4배(최대 4K)로 키우고 얼굴도 또렷하게 고쳐 돌려줘요. 받은 영상으로 조각이 바뀌고, '원래대로'로 되돌릴 수 있어요. PC에 '레드컷 PC 화질'을 먼저 설치해 주세요.",
-  "size": 48700675
+  "notes": "저장한 영상이 옆으로 누워 나오던 문제를 고쳤어요. 4초가 넘는 세로 영상을 저장하면 가로로 누운 채 위아래가 검게 나오던 것을, 편집 화면과 같은 방향으로 저장되게 했어요",
+  "size": 48704775
 }
