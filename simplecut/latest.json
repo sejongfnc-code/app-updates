@@ -1,10 +1,10 @@
 {
-  "versionCode": 49,
-  "versionName": "61207.18.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.11/simplecut-61207.18.11.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.11/simplecut-61207.18.11.apk",
-  "sha256": "a148f3acdf6f1587b61cf0f5299d9e4fc85f0a836b818515383b3ddabe53ce6f",
+  "versionCode": 50,
+  "versionName": "61207.18.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.12/simplecut-61207.18.12.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.12/simplecut-61207.18.12.apk",
+  "sha256": "9162acfab265b9c9ee7dcaaf44a1ef9faedcdbaf0007e9dde2173e68efaabfab",
   "package": "com.smh.simplecut",
-  "notes": "내보내기 작은 창을 이전의 3분의 2 크기로 줄였어요. AI 저장 중 취소(X)가 제대로 멈춰요. '멈추고 나가기'로 나가면 다음에 '이어서 하시겠습니까?'에서 끝낸 부분부터 이어서 저장해요. 내보내기 화면에서 일시정지·계속, 일시정지 중 설정 바꾸기를 할 수 있어요. 내보내기 화면 미리보기 그림이 검게 보이던 문제를 고쳤어요",
-  "size": 56474989
+  "notes": "비율 조정에서 '사용자 지정'으로 상자를 줄인 뒤 ✓ 를 눌러도 잘리지 않던 문제를 고쳤어요. 앱 안의 AI 업스케일(AI UHD·초고해상도)을 빼서 앱 용량이 줄었어요",
+  "size": 48665087
 }
