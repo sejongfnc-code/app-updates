@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "61128.4.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.4/yeojoaphoto-61128.4.4.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.4/yeojoaphoto-61128.4.4.apk",
-  "sha256": "85f314a897fffc4b9feb65773fc2f9c835d01b5c05b38084d4f6f6be62ed5f36",
+  "versionCode": 27,
+  "versionName": "61128.4.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.5/yeojoaphoto-61128.4.5.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.5/yeojoaphoto-61128.4.5.apk",
+  "sha256": "bc5b15cea8d2e0ac0aa3985ebdea5289f5d6fc417d1633ccbbea1d80e67d82f5",
   "package": "com.smh.yeojoaphoto",
-  "notes": "4.4: 다른기능보기 세기 막대가 고른 기능에 맞게 표시, 편집 화면 지우개 추가",
+  "notes": "4.5: 저장하면 바로 처음 화면으로",
   "size": 43205265
 }
