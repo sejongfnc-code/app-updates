@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "61207.18.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.8/simplecut-61207.18.8.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.8/simplecut-61207.18.8.apk",
-  "sha256": "68ef56d93f65f3ba94861f0bf8ae2ca52862170633c9284f92824e7c628fe3fc",
+  "versionCode": 47,
+  "versionName": "61207.18.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.9/simplecut-61207.18.9.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.9/simplecut-61207.18.9.apk",
+  "sha256": "ec31cf5130d19b8e5f9414850b2b1f0043b579d39e8f1aa1d72a0d138a12626e",
   "package": "com.smh.simplecut",
-  "notes": "자르기를 캡컷 '비율 조정'처럼 전체 화면으로 (큰 화면에서 바로 자르기·시간 막대·회전 눈금자·가로 세로 비율 카드·재설정)",
-  "size": 48624327
+  "notes": "내보내는 중 뒤로 가기·다른 앱으로 나가면 퍼센트만 보이는 작은 창으로 줄어요 (끌어서 옮기기, 두 번 누르면 원래 화면). 내보내기는 계속되고 끝나면 알림이 와요",
+  "size": 48636343
 }
