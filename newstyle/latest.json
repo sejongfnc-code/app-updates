@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "61010.62.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.11/newstyle-61010.62.11.apk",
-  "sha256": "3a71122032fcfb8f2372ae3d12f2d90ea7b52bf029ca14941191b4d6684885ba",
-  "notes": "설정 첫 화면에서 ‘💌 펜팔 짝꿍찾기’ 카드를 맨 위로 올리고, 광고 카드는 ‘설명서 보기’ 아래(커뮤니티 카드 위)로 내렸어요. 번역 모드를 켜기 전에 입력한 한국어를 DEL로 지울 수 없던 문제를 고쳤어요. 번역 띠가 비어 있으면 DEL은 평소처럼 입력창의 글자를 지워요. 번역 띠 윗줄 ‘한/영’ 옆에 작은 안내 ‘속어·은어·줄임말은 못 알아들어요’를 넣었어요.",
-  "size": 23639711
+  "versionCode": 159,
+  "versionName": "61010.62.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.12/newstyle-61010.62.12.apk",
+  "sha256": "5ba6ca31e845914ad9de4d02bd700231a5294248bec8b7e0dfe982ad993aaf5e",
+  "notes": "번역 모드를 켠 채 카톡에서 ‘보내기’를 누른 뒤 다시 입력하면 번역 띠가 사라져 아무것도 안 보이던 문제를 고쳤어요. 입력창이 새로 연결될 때 번역 띠가 같이 지워지던 것이 원인이에요. 이제 보내기를 몇 번 하든 입력하면 한국어와 번역이 계속 보이고, Enter로 입력창에 들어가요.",
+  "size": 23639715
 }
