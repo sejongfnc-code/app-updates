@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "61120.6.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.6/threefingercapture-61120.6.6.apk",
-  "sha256": "e013ba233f37057e1ae5b0e56f87b4d6a1b780374d13fe0a5718b978a68afcb6",
-  "notes": "'최근 캡쳐 보기' 버튼을 광고 칸 위로 옮겼어요. 광고 위 안내 문구를 '우리가 만든 앱이에요. 한 번만 구경 와 주세요'로 바꿨어요.",
-  "size": 2124072
+  "versionCode": 28,
+  "versionName": "61120.6.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.7/threefingercapture-61120.6.7.apk",
+  "sha256": "4232c7d6cd2c760757d19277ff185141cffe0b69683303b699dff3fdae49fde7",
+  "notes": "테두리 빛을 갤럭시 엣지 라이팅처럼 얇은 무지개 그라데이션 선으로 바꾸고 훨씬 빠르고 가볍게 만들었어요. 캡쳐 화면을 얻자마자 바로 시작해요. 설정에서 단색(RGB)으로 바꿀 수도 있어요.",
+  "size": 2142232
 }
