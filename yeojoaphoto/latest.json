@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "61128.4.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.1/yeojoaphoto-61128.4.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.1/yeojoaphoto-61128.4.1.apk",
-  "sha256": "4efca286083592fa56b462928ff0a44c01066b3d3c769d81fcdce6f5a677f831",
+  "versionCode": 24,
+  "versionName": "61128.4.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.2/yeojoaphoto-61128.4.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.2/yeojoaphoto-61128.4.2.apk",
+  "sha256": "dc22fff84e61386e262c331f92e62de225cd8a3366354a630ce58bf78e46cdf8",
   "package": "com.smh.yeojoaphoto",
-  "notes": "꾸미기 게이지(필터 세기·머리색 등)에서 손을 떼면 앱이 꺼지거나 멈추던 문제 고침",
-  "size": 43155969
+  "notes": "4.2: 사진 고르면 바로 편집, 사진 꽉 찬 화면, 한 번 누르면 메뉴 보이기/숨기기, 버튼 이름 다른기능보기/메인화면",
+  "size": 43172353
 }
