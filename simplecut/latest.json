@@ -3,8 +3,8 @@
   "versionName": "61207.18.15",
   "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.15/simplecut-61207.18.15.apk",
   "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.15/simplecut-61207.18.15.apk",
-  "sha256": "1b26ac905bc7cbdc897d137f7ae5e1907e006f65ae2b314648b07a3f0548db0d",
+  "sha256": "d48cb61fd4e68248a2bf3a8e8c2e150708cc8325a823f2bf65c28bb27225630b",
   "package": "com.smh.simplecut",
-  "notes": "저장한 영상이 옆으로 누워 나오던 문제를 고쳤어요. 4초가 넘는 세로 영상을 저장하면 가로로 누운 채 위아래가 검게 나오던 것을, 편집 화면과 같은 방향으로 저장되게 했어요",
-  "size": 48704775
+  "notes": "저장한 영상이 옆으로 누워 나오던 문제를 고쳤어요. 4초가 넘는 세로 영상을 저장하면 가로로 누운 채 위아래가 검게 나오던 것을, 편집 화면과 같은 방향으로 저장되게 했어요. 편집 첫 화면 맨 앞에 'PC로 화질 올리기' 버튼을 따로 뒀고, PC를 못 찾을 때 까닭을 알려 주며, IP 입력칸이 키보드에 가려지지 않아요",
+  "size": 48708479
 }
