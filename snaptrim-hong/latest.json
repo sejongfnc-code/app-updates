@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "61108.26.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.0/snaptrim-hong-61108.26.0.apk",
-  "sha256": "d87a986d739a8b9f04bb5b0564a5569471ac9f87b71686257b1f72527a35b6a3",
-  "notes": "작업 중 작은 창을 오른쪽 위에 아주 작게 표시, 사진별 진행률, 길게 눌러 이동, 구석으로 숨기기, 두 번 눌러 복귀, 끝나면 3초 뒤 닫힘",
+  "versionCode": 6,
+  "versionName": "61108.26.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.1/snaptrim-hong-61108.26.1.apk",
+  "sha256": "46aac24be63f6419e23f6d9ba784dc1863ef6638032bd55651500bf1c2e1d2bb",
+  "notes": "작은 창을 예전 네모 창 모양(절반 크기)으로 바꾸고 손가락으로 바로 끌어 옮길 수 있게 함, 구석 숨김 제거, 상태바 아래 화면 안에만 표시",
   "size": 25698140
 }
