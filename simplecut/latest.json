@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "61207.18.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.10/simplecut-61207.18.10.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.10/simplecut-61207.18.10.apk",
-  "sha256": "91aac464fa5cbd546dfb26cc91c4ad4d0b4f1501796585dfdbb0ddddcdbc653b",
+  "versionCode": 49,
+  "versionName": "61207.18.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.11/simplecut-61207.18.11.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.11/simplecut-61207.18.11.apk",
+  "sha256": "a148f3acdf6f1587b61cf0f5299d9e4fc85f0a836b818515383b3ddabe53ce6f",
   "package": "com.smh.simplecut",
-  "notes": "AI UHD·초고해상도·동영상 품질의 품질 보정을 진짜 AI(Real-ESRGAN)로 바꿔 저장해요. 오래 걸려도 끝까지 AI로 처리하고, AI가 실패하면 'AI 실패 → 일반 화질로 저장됨'을 보여줘요. 내보내기 작은 창을 5배 키웠어요",
-  "size": 56441637
+  "notes": "내보내기 작은 창을 이전의 3분의 2 크기로 줄였어요. AI 저장 중 취소(X)가 제대로 멈춰요. '멈추고 나가기'로 나가면 다음에 '이어서 하시겠습니까?'에서 끝낸 부분부터 이어서 저장해요. 내보내기 화면에서 일시정지·계속, 일시정지 중 설정 바꾸기를 할 수 있어요. 내보내기 화면 미리보기 그림이 검게 보이던 문제를 고쳤어요",
+  "size": 56474989
 }
