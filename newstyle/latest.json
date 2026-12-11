@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "61010.62.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.10/newstyle-61010.62.10.apk",
-  "sha256": "32b6288c17952d796a792aa6d5673bc0c440f40f9fc8c1f8ed2d6d035884da20",
-  "notes": "번역 모드가 첫 문장 뒤에는 잘 안 되던 문제를 고쳤어요. 채팅 앱이 전송 후 입력칸을 다시 열면 번역 모드가 꺼지던 것을, 같은 앱 안에서는 켜진 채로 유지하도록 했어요. ENTER를 누르면 입력한 글을 바로 다시 번역해서(최대 1.5초, 작은 로딩 표시) 번역문을 넣고 전송해요. 번역이 안 되면 한국어가 남고 전송되지 않아요. 예전 글의 번역이 들어가지 않아요. ←/→ 화살표는 62.9 이전처럼 누르는 즉시 움직이고, 누르고 있으면 계속 움직여요.",
+  "versionCode": 158,
+  "versionName": "61010.62.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.11/newstyle-61010.62.11.apk",
+  "sha256": "3a71122032fcfb8f2372ae3d12f2d90ea7b52bf029ca14941191b4d6684885ba",
+  "notes": "설정 첫 화면에서 ‘💌 펜팔 짝꿍찾기’ 카드를 맨 위로 올리고, 광고 카드는 ‘설명서 보기’ 아래(커뮤니티 카드 위)로 내렸어요. 번역 모드를 켜기 전에 입력한 한국어를 DEL로 지울 수 없던 문제를 고쳤어요. 번역 띠가 비어 있으면 DEL은 평소처럼 입력창의 글자를 지워요. 번역 띠 윗줄 ‘한/영’ 옆에 작은 안내 ‘속어·은어·줄임말은 못 알아들어요’를 넣었어요.",
   "size": 23639711
 }
