@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "61204.0.7-edge",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/toiletmusic-edge-v61204.0.7-edge/toiletmusic-61204.0.7-edge.apk",
-  "sha256": "6744284615f93d18a92861978f09324eae7dda952b828c12fbb2055db2653142",
-  "notes": "엣지판 0.7: 숨김 보고 전송 보강(안드로이드 5~7 대응), 실패 보고 재전송",
-  "size": 1930573
+  "versionCode": 8,
+  "versionName": "61204.0.8-edge",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/toiletmusic-edge-v61204.0.8-edge/toiletmusic-61204.0.8-edge.apk",
+  "sha256": "0033870fa289cce3f18794fccdbf45c116046e89c3d90ebc5737a67c745cd586",
+  "notes": "엣지판 0.8: 끝말잇기 제거, 음악 재시작 수정",
+  "size": 1859567
 }
