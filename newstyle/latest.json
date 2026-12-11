@@ -1,8 +1,8 @@
 {
-  "versionCode": 154,
-  "versionName": "61010.62.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.7/newstyle-61010.62.7.apk",
-  "sha256": "2afae902bbbe743130194f4bc873bdea09d98e394da5ef932e9121e64d019858",
-  "notes": "스페이스 오른쪽 ←/→ 커서키 폭을 각각 이전의 2/3로 줄이고, 줄어든 만큼 스페이스바를 넓혔어요.",
-  "size": 3297471
+  "versionCode": 155,
+  "versionName": "61010.62.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.8/newstyle-61010.62.8.apk",
+  "sha256": "7e679fb149d1287e7203a108d47d1f789acc69cd44c465c1406ee8360b6d4c83",
+  "notes": "스페이스 오른쪽 위칸에 번역 키(기본 한영)를 넣었어요. 0.3~1초 누르면 번역, 1초 누르면 언어 선택(한영·한일·한중·한베·한태). 아래 ←|→는 그 칸 아래 반쪽입니다. 마이크·크기 점은 접힌 상태에서 0.3초 눌러야 켜지고, 3초 안 쓰면 다시 작아집니다.",
+  "size": 23623331
 }
