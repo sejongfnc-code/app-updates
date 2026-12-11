@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "61120.6.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.5/threefingercapture-61120.6.5.apk",
-  "sha256": "4cc95f8d0009af965e32c59cfbce56fd29d84853c42a4abbd73bbef4860bfcf1",
-  "notes": "캡쳐 저장 후 테두리 빛을 다듬었어요. 선은 가늘게, 화면 가장자리에 딱 붙여 폰의 둥근 모서리를 따라가고, 안쪽으로 은은하게 번지는 밝은 빛 번짐을 더했어요.",
-  "size": 2123780
+  "versionCode": 27,
+  "versionName": "61120.6.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.6/threefingercapture-61120.6.6.apk",
+  "sha256": "e013ba233f37057e1ae5b0e56f87b4d6a1b780374d13fe0a5718b978a68afcb6",
+  "notes": "'최근 캡쳐 보기' 버튼을 광고 칸 위로 옮겼어요. 광고 위 안내 문구를 '우리가 만든 앱이에요. 한 번만 구경 와 주세요'로 바꿨어요.",
+  "size": 2124072
 }
