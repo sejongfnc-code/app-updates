@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "61128.4.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.6/yeojoaphoto-61128.4.6.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.6/yeojoaphoto-61128.4.6.apk",
-  "sha256": "13ff38c377f025aef368b973dea53578cb3d775175270ab53758473f8aba9f9f",
+  "versionCode": 29,
+  "versionName": "61128.4.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.7/yeojoaphoto-61128.4.7.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.7/yeojoaphoto-61128.4.7.apk",
+  "sha256": "a196f528ccb2397241e13817d6f5278663d0e71ab2a25b9fc9615cf0aa8ddec0",
   "package": "com.smh.yeojoaphoto",
-  "notes": "4.6: 새 사진은 항상 원본 상태로 시작",
+  "notes": "4.7: 앨범 목록을 갤러리처럼 정리",
   "size": 43205261
 }
