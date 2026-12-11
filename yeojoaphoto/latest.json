@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "61128.4.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.3/yeojoaphoto-61128.4.3.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.3/yeojoaphoto-61128.4.3.apk",
-  "sha256": "e3e8d444e34df6076e26128bffad23c4abb98772ce86fc2c76e6d73003ecabf7",
+  "versionCode": 26,
+  "versionName": "61128.4.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.4/yeojoaphoto-61128.4.4.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.4/yeojoaphoto-61128.4.4.apk",
+  "sha256": "85f314a897fffc4b9feb65773fc2f9c835d01b5c05b38084d4f6f6be62ed5f36",
   "package": "com.smh.yeojoaphoto",
-  "notes": "4.3: 홈 카메라/앨범/포토, 사진 고르면 원본으로 바로 편집, 사진 위로 꽉 차게, 뒤로가기 버튼, 반투명 바 제거",
-  "size": 43188881
+  "notes": "4.4: 다른기능보기 세기 막대가 고른 기능에 맞게 표시, 편집 화면 지우개 추가",
+  "size": 43205265
 }
