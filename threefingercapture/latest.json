@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "61120.6.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.3/threefingercapture-61120.6.3.apk",
-  "sha256": "71610091a962b136cb0268edd93b9af8cb5be976f82ece59f8b534b42f620b7d",
-  "notes": "저장될 때 흐르는 테두리 빛이 안 보이던 문제를 고치고 더 굵고 눈에 띄게 했습니다. 설정의 '빛 미리보기' 버튼으로 바로 확인할 수 있습니다.",
-  "size": 2123748
+  "versionCode": 25,
+  "versionName": "61120.6.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/threefingercapture-v61120.6.4/threefingercapture-61120.6.4.apk",
+  "sha256": "6dbf48ee7254686c4d98b49344377325e2401b3995d4a27494f10f5f6add7369",
+  "notes": "테두리 빛을 삼성 엣지 라이팅 느낌으로 바꿨습니다: 순백 빛이 카메라 구멍에서 양쪽 테두리를 따라 그려지고, 만나면 구멍 쪽부터 지워집니다. 이제 앱이 백그라운드에서 스스로 새 버전을 확인해 설치합니다(연결 때, 3시간마다, 캡처 때).",
+  "size": 2123780
 }
