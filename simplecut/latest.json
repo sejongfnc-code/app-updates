@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
-  "versionName": "61207.18.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.16/simplecut-61207.18.16.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.16/simplecut-61207.18.16.apk",
-  "sha256": "3dce75be8ac33f3f2603efc22ec6918680cdbb9c937b72f59ba683f9f5dc8e47",
+  "versionCode": 55,
+  "versionName": "61207.18.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.17/simplecut-61207.18.17.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.17/simplecut-61207.18.17.apk",
+  "sha256": "7a6f7f855bf41f163742ce9bd1f16fb6defbd0f04f2aaa247dbc95cc10777595",
   "package": "com.smh.simplecut",
-  "notes": "저장한 영상이 옆으로 누워 나오던 문제를 고쳤어요. 4초가 넘는 세로 영상을 저장하면 가로로 누운 채 위아래가 검게 나오던 것을, 편집 화면과 같은 방향으로 저장되게 했어요. 편집 첫 화면 맨 앞에 'PC로 화질 올리기' 버튼을 따로 뒀고, PC를 못 찾을 때 까닭을 알려 주며, IP 입력칸이 키보드에 가려지지 않아요",
-  "size": 48708479
+  "notes": "자른 뒤 재생선을 옮기면 그 아래 메인 조각이 자동 선택돼요(앞으로 가면 앞 조각, 뒤로 가면 뒤 조각). 도구 창을 닫으면 아래 도구 막대가 열기 전 가로 위치 그대로 돌아와요",
+  "size": 48711279
 }
