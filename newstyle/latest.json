@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "61010.62.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.5/newstyle-61010.62.5.apk",
-  "sha256": "763d354e0b116982cb455d5e5a0ae70f87bede246b457e865fb336930b9dc3a5",
-  "notes": "입력 연결 끊김 감지·조합 정리: 글자가 입력창에 안 들어가면 짧게 진동하고 키보드를 접어요. 입력창이 다시 시작돼도 쓰던 글자를 정리해요.",
-  "size": 3303610
+  "versionCode": 153,
+  "versionName": "61010.62.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.6/newstyle-61010.62.6.apk",
+  "sha256": "cb1e2e98c0ef321754760cf0b41cb39d0dda6439a8158c82454f884a0fd005c4",
+  "notes": "델키를 가로로 1.3배 넓히고, 스페이스는 그 폭만큼 줄였어요. 스페이스 오른쪽 ←/→ 커서키는 위·아래 겹침 대신 나란히 전체 높이로 두었어요. 홍보 카드 가운데 ▶는 빼고 오른쪽 아래에 살짝 커졌다 작아지는 클릭 글자를 넣었어요.",
+  "size": 3297471
 }
