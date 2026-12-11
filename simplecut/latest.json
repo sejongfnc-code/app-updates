@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "61207.18.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.9/simplecut-61207.18.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.9/simplecut-61207.18.9.apk",
-  "sha256": "ec31cf5130d19b8e5f9414850b2b1f0043b579d39e8f1aa1d72a0d138a12626e",
+  "versionCode": 48,
+  "versionName": "61207.18.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.10/simplecut-61207.18.10.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.18.10/simplecut-61207.18.10.apk",
+  "sha256": "91aac464fa5cbd546dfb26cc91c4ad4d0b4f1501796585dfdbb0ddddcdbc653b",
   "package": "com.smh.simplecut",
-  "notes": "내보내는 중 뒤로 가기·다른 앱으로 나가면 퍼센트만 보이는 작은 창으로 줄어요 (끌어서 옮기기, 두 번 누르면 원래 화면). 내보내기는 계속되고 끝나면 알림이 와요",
-  "size": 48636343
+  "notes": "AI UHD·초고해상도·동영상 품질의 품질 보정을 진짜 AI(Real-ESRGAN)로 바꿔 저장해요. 오래 걸려도 끝까지 AI로 처리하고, AI가 실패하면 'AI 실패 → 일반 화질로 저장됨'을 보여줘요. 내보내기 작은 창을 5배 키웠어요",
+  "size": 56441637
 }
