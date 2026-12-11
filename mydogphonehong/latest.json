@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "61212.0.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mydogphonehong-v61212.0.1/mydogphonehong-61212.0.1.apk",
+  "sha256": "65c7d9099902ab070d4d1a575df9057203ba7b2e20a518f30176adab17a89cf1",
+  "notes": "멍폰(마이펫폰 멍버전) 첫 테스트판이에요. 강아지 얼굴이 30초 이상 보일 때만 영상통화가 걸리고, 짖으면 보호자폰에 알림만 가요(밤 10시~아침 7시엔 소리 없이). 짖고 20초 조용해지면 노란 공·파란 삑삑이 뼈다귀·간식 놀이나 강아지 TV를 틀어 줘요. 강아지가 영상을 보는 동안엔 영상을 멈추거나 바꾸지 않아요. 냥폰과 따로 설치돼요.",
+  "size": 46316530
+}
