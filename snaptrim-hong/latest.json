@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "61108.26.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.2/snaptrim-hong-61108.26.2.apk",
-  "sha256": "2a60e5006e319797ee65a3f2ba43fc39bb5a8b0546fff555d93867c168de875d",
-  "notes": "작은 창의 마지막 위치를 기억, 왼쪽·오른쪽·아래 벽 밖으로 밀어 숨기기(24dp 남김), 두 번 눌러 복귀",
-  "size": 25698140
+  "versionCode": 8,
+  "versionName": "61108.26.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.3/snaptrim-hong-61108.26.3.apk",
+  "sha256": "067bde30dbd8b66539a8feed831893036f054e1b720602bf01a3b59cae16dca1",
+  "notes": "작은 창에 한 줄로 전체/현재[진행률] 표시, 사진마다 끝나는 대로 자동 저장, 자동저장 켜기/끄기, 수동 자르기 저장은 새 파일로",
+  "size": 25699176
 }
