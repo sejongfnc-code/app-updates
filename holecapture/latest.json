@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "61212.0.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.4/holecapture-61212.0.4.apk",
-  "sha256": "ed32fb468787ff2ee8a91c09a1929c7ba7da33c5e8bbb878a0cfbc49fa1bd505",
-  "notes": "원래 SnapTrim 처리 흐름으로 되돌림, 처리 중 새 캡쳐는 바로 같은 줄에 추가, 원본 미리보기, 진행률 표시 통일, 진행 창 스크린샷 제외, 전체취소 보강, 카드별 X 버튼",
-  "size": 31936068
+  "versionCode": 5,
+  "versionName": "61212.0.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.5/holecapture-61212.0.5.apk",
+  "sha256": "1e8475be71d890ad5ec2262e931b8b099b3c480d3815ef70e8a78831f1fa3765",
+  "notes": "설정이 끝났으면 앱을 열 때 바로 작업 카드 화면, 자동 자르기에서 검은 띠(위아래·좌우) 자르기",
+  "size": 32870764
 }
