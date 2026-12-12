@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "61128.4.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.10/yeojoaphoto-61128.4.10.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.10/yeojoaphoto-61128.4.10.apk",
-  "sha256": "31ad82d0293bc159024164a2816dc8260b82eab6a9f378086444b6a864a1d0d9",
+  "versionCode": 33,
+  "versionName": "61128.4.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.11/yeojoaphoto-61128.4.11.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeojoaphoto-v61128.4.11/yeojoaphoto-61128.4.11.apk",
+  "sha256": "b670eaf3d377f7c5bde15e6cbf221cd27eecfb3ebc9955bca02bb0b27129cfb4",
   "package": "com.smh.yeojoaphoto",
-  "notes": "아래 버튼이 내 폰에 저장 / 다른 사진 / 적용으로 바뀌었어요",
+  "notes": "다른기능보기 지우개가 다시 돼요",
   "size": 43221845
 }
