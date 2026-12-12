@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "61010.62.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.14/newstyle-61010.62.14.apk",
-  "sha256": "d6e8b0357dc456fcf8466c639dcf81a66c5d2dfbda861c9e554fb476d4a76366",
-  "notes": "← → 키를 누르면 다른 키처럼 노란색으로 반짝여요. 키보드 위쪽 빈 띠 등을 눌렀을 때 터치가 뒤 앱으로 넘어가지 않게 키보드 전체가 터치를 받아요. 입력칸에서 포커스가 빠지면 0.15초 뒤 키보드가 스스로 내려가고, 그동안 누른 키가 나중에 뒤늦게 찍히지 않아요.",
+  "versionCode": 162,
+  "versionName": "61010.62.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.15/newstyle-61010.62.15.apk",
+  "sha256": "96c5eee8583bcab278a5ab50201c49c8509bc79183bddb473ed3391a7bdf68ad",
+  "notes": "← 를 누르고 있으면 한/영 키의 ‘한’ 쪽에 노란 ◀, → 를 누르고 있으면 ‘영’ 쪽에 노란 ▶ 가 보여요. 누르고 있는 동안(자동 반복 포함) 계속 보이고, 손을 떼면 약 0.2초 뒤 사라져요. 보기만 하는 표시라 입력은 달라지지 않아요.",
   "size": 23639715
 }
