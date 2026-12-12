@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "61212.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.3/holecapture-61212.0.3.apk",
+  "sha256": "4b2ca239e3dd7d0055b1d733ec39605df98fb96edf7da4d311db744f46cacd36",
+  "notes": "설정 마법사, 새 아이콘, 삼성 캡쳐 감지 보강, 검은 띠 자르기 후 남은 배지 지우기, 완료 알림이 정리된 결과를 보여 줌, 중복 처리 방지, 가격 미정",
+  "size": 32827324
+}
