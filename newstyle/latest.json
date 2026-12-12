@@ -1,8 +1,8 @@
 {
-  "versionCode": 160,
-  "versionName": "61010.62.13",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.13/newstyle-61010.62.13.apk",
-  "sha256": "1aa07e9591dff29de313ba967f75985064958cf0aeaff41508e7b9b0058cca59",
-  "notes": "번역 칸(한/영과 아래 ← →)을 양옆으로 실제 1mm씩 넓혔어요. 왼쪽은 스페이스 바에서, 오른쪽은 DEL 키에서 1mm씩 가져왔고, 한/영 키도 같이 넓어졌어요. 설정 화면 광고 칸 위 문구는 광고 목록(json)의 header 값을 읽어 보여 주고, 값이 없거나 받아오지 못하면 ‘저희 회사에서 만든 앱이에요 한번만 구경오시겠어요??’를 보여 줘요.",
+  "versionCode": 161,
+  "versionName": "61010.62.14",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.14/newstyle-61010.62.14.apk",
+  "sha256": "d6e8b0357dc456fcf8466c639dcf81a66c5d2dfbda861c9e554fb476d4a76366",
+  "notes": "← → 키를 누르면 다른 키처럼 노란색으로 반짝여요. 키보드 위쪽 빈 띠 등을 눌렀을 때 터치가 뒤 앱으로 넘어가지 않게 키보드 전체가 터치를 받아요. 입력칸에서 포커스가 빠지면 0.15초 뒤 키보드가 스스로 내려가고, 그동안 누른 키가 나중에 뒤늦게 찍히지 않아요.",
   "size": 23639715
 }
