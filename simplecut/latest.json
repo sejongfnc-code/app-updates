@@ -1,10 +1,10 @@
 {
-  "versionCode": 56,
-  "versionName": "61207.19.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.19.0/simplecut-61207.19.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.19.0/simplecut-61207.19.0.apk",
-  "sha256": "e60fc8bd069e40176da617d036eeeb3b18296d9cd0e4dba71690c1cea1933de9",
+  "versionCode": 57,
+  "versionName": "61207.20.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.20.0/simplecut-61207.20.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.20.0/simplecut-61207.20.0.apk",
+  "sha256": "44c705b158a368eb1d5370c73a5b2729daae973006d69b1e02a6a820a4fde28f",
   "package": "com.smh.simplecut",
-  "notes": "트래킹 새 화면(얼굴·몸·사용자 지정, 미리보기 위 박스 조절, 진행률·취소, 놓친 구간 표시). 얼굴 추적을 ML Kit로 바꿔 더 정확해졌어요. 애니메이션 창을 인/아웃/조합 탭·카테고리·움직이는 미리보기 타일로 새로 만들고 효과를 늘렸어요. 자르기·속도 변경 시 키프레임 시간 밀림 수정",
-  "size": 50475199
+  "notes": "카메라 트래킹 얼굴·몸 자동 찾기가 안 되던 문제 고침, 트래킹 버튼을 앞쪽으로 옮기고 '트랙' 버튼이 가려지지 않게 함, 클립에서 편집효과를 닫으면 클립 도구 막대로 돌아옴",
+  "size": 51123031
 }
