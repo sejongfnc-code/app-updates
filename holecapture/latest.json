@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "61212.0.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.10/holecapture-61212.0.10.apk",
-  "sha256": "f37d3df8d6d1bc916c0d55278ee7c0c0c5644d5ec129beda8127f292dac52853",
-  "notes": "구멍 캡쳐 스위치·자동 켜기, 진행 창 FLAG_SECURE 제거",
-  "size": 32172927
+  "versionCode": 11,
+  "versionName": "61212.0.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.11/holecapture-61212.0.11.apk",
+  "sha256": "1fa4b7f143f62d3610094ee9cf316c1b63e03abd3cecabec36d3beef63fde6c0",
+  "notes": "설정 완료 시 체크리스트·설정 안내 자동 숨김, 작업 카드 크게, 보고 화면 숨김, 설정 칸, 자동 정리 필터 4가지, 알림 조용하게",
+  "size": 43286614
 }
