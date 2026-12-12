@@ -1,8 +1,8 @@
 {
-  "versionCode": 159,
-  "versionName": "61010.62.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.12/newstyle-61010.62.12.apk",
-  "sha256": "5ba6ca31e845914ad9de4d02bd700231a5294248bec8b7e0dfe982ad993aaf5e",
-  "notes": "번역 모드를 켠 채 카톡에서 ‘보내기’를 누른 뒤 다시 입력하면 번역 띠가 사라져 아무것도 안 보이던 문제를 고쳤어요. 입력창이 새로 연결될 때 번역 띠가 같이 지워지던 것이 원인이에요. 이제 보내기를 몇 번 하든 입력하면 한국어와 번역이 계속 보이고, Enter로 입력창에 들어가요.",
+  "versionCode": 160,
+  "versionName": "61010.62.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.13/newstyle-61010.62.13.apk",
+  "sha256": "1aa07e9591dff29de313ba967f75985064958cf0aeaff41508e7b9b0058cca59",
+  "notes": "번역 칸(한/영과 아래 ← →)을 양옆으로 실제 1mm씩 넓혔어요. 왼쪽은 스페이스 바에서, 오른쪽은 DEL 키에서 1mm씩 가져왔고, 한/영 키도 같이 넓어졌어요. 설정 화면 광고 칸 위 문구는 광고 목록(json)의 header 값을 읽어 보여 주고, 값이 없거나 받아오지 못하면 ‘저희 회사에서 만든 앱이에요 한번만 구경오시겠어요??’를 보여 줘요.",
   "size": 23639715
 }
