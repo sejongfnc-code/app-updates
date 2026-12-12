@@ -1,8 +1,8 @@
 {
-  "versionCode": 163,
-  "versionName": "61010.62.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.16/newstyle-61010.62.16.apk",
-  "sha256": "9f68b0369c27fab9c2e23c50d73f27095902eee89487d66d3f972a6130d3e6cb",
-  "notes": "키보드 맨 아래 줄 밑의 빈 띠를 눌러도 바로 위에 있는 맨 아래 줄 키가 눌려요. ← → 블록의 아래끝을 옆 키들과 맞췄어요. 한/영 키의 화살표 표시는 없앴고, ← 는 부드럽고 낮은 ‘똑’, → 는 날카롭고 높은 ‘딱’ 소리가 누를 때마다(자동 반복 포함) 나요. 키보드 소리 설정이 꺼져 있어도 나요.",
-  "size": 23664003
+  "versionCode": 164,
+  "versionName": "61010.62.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.17/newstyle-61010.62.17.apk",
+  "sha256": "281917427a2969600a0c7ecfd9a5dcbc5195b0a5e22dfa807566f13f11686ac5",
+  "notes": "키보드가 스스로 사라지던 자동 숨김을 없앴어요. 입력칸이 잠깐 끊겨도 키보드가 사라지지 않고, 그동안 누른 키는 입력되지 않아요. 맨 아래 검은 띠와 가운데 모드의 검은 띠는 눌러도 아무 반응이 없고, 키보드 밖으로 넘어가지도 않아요.",
+  "size": 23664007
 }
