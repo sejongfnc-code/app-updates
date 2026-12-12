@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "61212.0.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.8/holecapture-61212.0.8.apk",
-  "sha256": "8b31f3151a522360bccb407824d5a44646a8b99620c6c5bbd105286ea5458689",
-  "notes": "구멍 캡쳐 단독 동작 수정, 작은 진행 창 위치·이동 개선",
-  "size": 32156539
+  "versionCode": 9,
+  "versionName": "61212.0.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.9/holecapture-61212.0.9.apk",
+  "sha256": "107046500855ee1a0acbcc5e663916773a25e5bf630e4b35f30e1e867e5af521",
+  "notes": "구멍 캡쳐 진단·자동 복구, 진행 창 자동 표시·5초 뒤 닫힘, PiP 원래대로, 정리 중 업데이트 안내",
+  "size": 32172923
 }
