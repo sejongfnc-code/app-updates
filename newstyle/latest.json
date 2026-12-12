@@ -1,8 +1,8 @@
 {
-  "versionCode": 164,
-  "versionName": "61010.62.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.17/newstyle-61010.62.17.apk",
-  "sha256": "281917427a2969600a0c7ecfd9a5dcbc5195b0a5e22dfa807566f13f11686ac5",
-  "notes": "키보드가 스스로 사라지던 자동 숨김을 없앴어요. 입력칸이 잠깐 끊겨도 키보드가 사라지지 않고, 그동안 누른 키는 입력되지 않아요. 맨 아래 검은 띠와 가운데 모드의 검은 띠는 눌러도 아무 반응이 없고, 키보드 밖으로 넘어가지도 않아요.",
+  "versionCode": 166,
+  "versionName": "61010.62.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.19/newstyle-61010.62.19.apk",
+  "sha256": "31f3a354a76df6cd30140b8023697726a59a2afacfffe7b5e837fa1f200062c5",
+  "notes": "← 와 → 의 소리를 서로 바꿨어요. 이제 ← 는 날카롭고 높은 ‘딱’, → 는 부드럽고 낮은 ‘똑’ 소리가 나요. 두 소리 크기는 전보다 40% 줄였어요.",
   "size": 23664007
 }
