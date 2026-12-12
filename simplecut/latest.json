@@ -1,10 +1,10 @@
 {
-  "versionCode": 57,
-  "versionName": "61207.20.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.20.0/simplecut-61207.20.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.20.0/simplecut-61207.20.0.apk",
-  "sha256": "44c705b158a368eb1d5370c73a5b2729daae973006d69b1e02a6a820a4fde28f",
+  "versionCode": 58,
+  "versionName": "61207.21.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.21.0/simplecut-61207.21.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.21.0/simplecut-61207.21.0.apk",
+  "sha256": "bf4fb01db34f9f840de5c72f589463a5da5000f237e2506806434c45fe5048d8",
   "package": "com.smh.simplecut",
-  "notes": "카메라 트래킹 얼굴·몸 자동 찾기가 안 되던 문제 고침, 트래킹 버튼을 앞쪽으로 옮기고 '트랙' 버튼이 가려지지 않게 함, 클립에서 편집효과를 닫으면 클립 도구 막대로 돌아옴",
-  "size": 51123031
+  "notes": "사용자 지정 트래킹이 상자 안 배경에 붙어 대상을 못 따라가던 문제 개선(상자 안쪽으로 따라감·화면 가장자리에서도 따라감·더 넓게 찾음). 트래킹 결과의 적용 버튼을 위로, 도구 이름이 잘리지 않게",
+  "size": 51125711
 }
