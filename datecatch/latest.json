@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "61212.2.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.2/datecatch-61212.2.2.apk",
-  "sha256": "749517303b13a4adb836693eb14b4ff9e83bc02fa5c97fabf61b22a2d049073f",
-  "notes": "통화 녹음 화면에서 제목을 누르던 문제를 고치고 AI 반짝이 단추를 누르도록 했어요. 설정 카드에서 끝난 항목의 버튼을 숨기고, 낱말 배우기 결과를 보여 줘요.",
+  "versionCode": 11,
+  "versionName": "61212.2.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.3/datecatch-61212.2.3.apk",
+  "sha256": "51730f86c67163cb894b02ad4030bff3678766a0c91f838a63db3d076d166cc0",
+  "notes": "아직 글자로 바꾸지 않은 통화 녹음 화면에서 제목을 누르던 문제를 고치고 AI 반짝이 단추를 누르도록 했어요.",
   "size": 8323491
 }
