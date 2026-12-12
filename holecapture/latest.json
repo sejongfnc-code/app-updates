@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "61212.0.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.6/holecapture-61212.0.6.apk",
-  "sha256": "0ea91e0c18155ccf59ffea99e1ac8bed270d375157324619910ad96e45364618",
-  "notes": "자동 정리할 캡쳐 선택: 얼굴 나온 사진만 / 풍경 사진만 / 스크린샷 전체",
+  "versionCode": 7,
+  "versionName": "61212.0.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.7/holecapture-61212.0.7.apk",
+  "sha256": "93584e88bb383df611c865d8f10afc2149bf19c2852f9b2ee11bbe1dbfc1cf5c",
+  "notes": "캡쳐 자동 정리 복구 대응, 얼굴 확인 안전장치, 선택 버튼 정렬",
   "size": 32156539
 }
