@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "61212.0.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.5/holecapture-61212.0.5.apk",
-  "sha256": "1e8475be71d890ad5ec2262e931b8b099b3c480d3815ef70e8a78831f1fa3765",
-  "notes": "설정이 끝났으면 앱을 열 때 바로 작업 카드 화면, 자동 자르기에서 검은 띠(위아래·좌우) 자르기",
-  "size": 32870764
+  "versionCode": 6,
+  "versionName": "61212.0.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.6/holecapture-61212.0.6.apk",
+  "sha256": "0ea91e0c18155ccf59ffea99e1ac8bed270d375157324619910ad96e45364618",
+  "notes": "자동 정리할 캡쳐 선택: 얼굴 나온 사진만 / 풍경 사진만 / 스크린샷 전체",
+  "size": 32156539
 }
