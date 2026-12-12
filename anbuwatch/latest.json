@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "61202.26.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.5/anbuwatch-61202.26.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.5/anbuwatch-61202.26.5.apk",
-  "sha256": "b02ec205bf81442b6316bf14a2de0055d8d74b11cf55ace5ef82f8dd572bb3c8",
+  "versionCode": 48,
+  "versionName": "61202.26.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.6/anbuwatch-61202.26.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/anbuwatch-v61202.26.6/anbuwatch-61202.26.6.apk",
+  "sha256": "c4b34ffefe1efc4f303bea46a83a8319e2f30ead572d48caf33ea9761add33a9",
   "package": "com.dotgee.anbuwatch",
-  "notes": "담당자 첫 화면 카드 보기에서 이름 옆 '주의' 배지와 기기 표시 밑이 잘리던 것을 고치고 배지를 완전한 알약으로 했어요. 홍보 칸 오른쪽 아래에 작은 '클릭' 표시를 넣었어요.",
-  "size": 5184538
+  "notes": "자정이 지나 움직임이 이어지면 새 날의 움직임 횟수가 0에 머물던 것을 고쳤어요. 움직임이 끊기지 않고 이어지면 1분마다 1번씩 세요. 밤 움직임도 세요. 홍보 칸 위 문구는 온라인 목록의 header 값을 따라요.",
+  "size": 5185478
 }
