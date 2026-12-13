@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "61207.26.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.26.1/simplecut-61207.26.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.26.1/simplecut-61207.26.1.apk",
-  "sha256": "b230bbb2bc681e509bf5a7eb6886409b43661c3adada3a921c91326142ada30b",
+  "versionCode": 66,
+  "versionName": "61207.27.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.27.0/simplecut-61207.27.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.27.0/simplecut-61207.27.0.apk",
+  "sha256": "7caa8b0c0dcb088dad099fd2aee2a70bd7cffab26fbef15e5afdd11e59a87f20",
   "package": "com.smh.simplecut",
-  "notes": "위 막대 X 옆에 'PC' 단추(PC로 화질 올리기) · 자동 비트가 박자에 맞게 비트 표시 + '비트에서 영상 자르기' · 효과음 100여 개 추가(총소리·폭발·천둥·귀신·뼈·충격음 등, 비슷한 소리는 폴더로 묶음) · 배경음(빗소리·카페·바람·파도 등) · 소리마다 그 소리에 맞는 그림(모닥불=불 등) · 녹음 카운트다운·음량 막대·'녹음 음질 개선'",
-  "size": 53420203
+  "notes": "자르면 재생선 아래 조각이 자동으로 선택돼요 (영상·녹음·배경음·효과음) + '앞 삭제' '뒤 삭제' 단추 · 녹음 음질 개선은 이제 자동이 아니라 직접 켜고 세기를 조절 (노이즈 제거·음성 보정·음량) · 목소리 변조 (남자·여자·아이·로봇·다람쥐·괴물·메아리) · 업데이트 확인이 GitHub Pages 와 raw 를 둘 다 보고 더 새 버전을 골라요 (Pages 가 늦어도 새 버전이 보여요) · 소리 목록도 둘 중 더 새 목록을 써요 · 위 막대 X 옆에 'PC' 단추(PC로 화질 올리기) · 자동 비트가 박자에 맞게 비트 표시 + '비트에서 영상 자르기' · 효과음 100여 개 추가(총소리·폭발·천둥·귀신·뼈·충격음 등, 비슷한 소리는 폴더로 묶음) · 배경음(빗소리·카페·바람·파도 등) · 소리마다 그 소리에 맞는 그림(모닥불=불 등) · 녹음 카운트다운·음량 막대·'녹음 음질 개선'",
+  "size": 53441015
 }
