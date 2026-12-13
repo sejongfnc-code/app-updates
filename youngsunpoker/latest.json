@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "20.0.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/youngsunpoker-v20.0.4/youngsunpoker-20.0.4.apk",
-  "sha256": "b130456dcf03a73f31bf6de59bedf82877a1324e3efb06a27c6891a35a1372c5",
-  "notes": "포카 20.0.4: 앱 이름이 '굴욕주기 맞포커'로 바뀌었어요. '버릴 카드 1장을 누르세요' 안내가 판돈 상자와 안 겹치고, '내 차례예요' 줄을 없앴어요. 폰 글자 크기 설정이 게임 글자에도 반영돼요(최대 1.3배).",
-  "size": 5744347
+  "versionCode": 16,
+  "versionName": "61115.10.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/youngsunpoker-v61115.10.0/youngsunpoker-61115.10.0.apk",
+  "sha256": "b27b823212aec2d4db73c01e1e778ce12f7e1db10357a146d2a62f3dc2cda5da",
+  "notes": "맞포커 61115.10.0: 이름을 '굴욕주기 영선 맞포커'로 바꾸고, 방번호를 보낼 때 8자리만 보내요.",
+  "size": 5750271
 }
