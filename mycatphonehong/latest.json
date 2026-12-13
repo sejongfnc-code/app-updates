@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "61111.18.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.23/mycatphonehong-61111.18.23.apk",
-  "sha256": "97de5cf884cf1b402fb1c61454dcaaf06f75f6c33f443575064f1b7b95d24bee",
-  "notes": "집냥폰 영상통화를 예전처럼 밝고 큰 전체 통화 화면으로 되돌렸어요. 주인폰 몰래 보기 화면에는 영상통화와 같은 자리에 주인 얼굴 작은 창이 보여요.",
-  "size": 46561888
+  "versionCode": 115,
+  "versionName": "61111.18.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.24/mycatphonehong-61111.18.24.apk",
+  "sha256": "494e7aefb8471b9ca9b784d20dcc8e24edab86a0cce9424ad269ab3ea4022843",
+  "notes": "영상통화 뒤 쉬는 시간을 10분으로 줄였어요. 연속으로 오지는 않아요.",
+  "size": 46561900
 }
