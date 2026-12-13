@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "20.0.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/youngsunmatgo-v20.0.12/youngsunmatgo-20.0.12.apk",
-  "sha256": "364672a8b97af7daabc49bc2a7f12e5736d019290c8d3122f8149fd982dd1a44",
-  "notes": "맞고 20.0.12: 앱 이름이 '굴욕주기 맞고'로 바뀌었어요.",
-  "size": 6164231
+  "versionCode": 28,
+  "versionName": "61115.14.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/youngsunmatgo-v61115.14.2/youngsunmatgo-61115.14.2.apk",
+  "sha256": "b07d0820297113f886857ecb600a6591ee87718e3991c13b0149f6d7a6263d8b",
+  "notes": "맞고 61115.14.2: 친구에게 방번호를 보낼 때 방번호 8자리만 보내요.",
+  "size": 6175131
 }
