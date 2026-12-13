@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "61111.18.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.22/mycatphonehong-61111.18.22.apk",
-  "sha256": "ea4888f417b482f108941a30c53feae98ba70d44e422d6fcf4ea05958eaf4433",
-  "notes": "영상통화가 오면 놀이 화면은 그대로 두고 위쪽에 작은 창으로만 떠요. 놀이는 유튜브로만 하고(앱 안 게임·합성음은 꺼 둠, 간격 90분), 대기모드에서는 1시간에 한 번 화면 없이 호기심 소리를 내고 고양이가 건드리면 놀이로 바꿔요. 자동 영상통화는 고양이가 90%로 30초·75%로 1분·50%로 1분 30초·40%로 2분 보일 때만 걸고(보장 통화 없앰), 통화·몰래 보기 중에도 카메라 영상으로 계속 살펴봐요. 주인폰: 받는 화면이 잠금·꺼짐·다른 앱 위에서도 맨 앞에 남고, 소리 버튼은 라이트 끄기 아래로 옮겼고, 몰래 보기는 통화 화면과 같은 모양에 나가기 버튼 하나예요. '유튜브 게임' 버튼 이름은 '유튜브로 놀아주기'로 바뀌었어요.",
-  "size": 46561883
+  "versionCode": 114,
+  "versionName": "61111.18.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.23/mycatphonehong-61111.18.23.apk",
+  "sha256": "97de5cf884cf1b402fb1c61454dcaaf06f75f6c33f443575064f1b7b95d24bee",
+  "notes": "집냥폰 영상통화를 예전처럼 밝고 큰 전체 통화 화면으로 되돌렸어요. 주인폰 몰래 보기 화면에는 영상통화와 같은 자리에 주인 얼굴 작은 창이 보여요.",
+  "size": 46561888
 }
