@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "61010.62.21",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.21/newstyle-61010.62.21.apk",
-  "sha256": "1f83ec4470bc183f76b49a84f38c82eca6eb322781db07a9ce8de4348fbe010a",
-  "notes": "61010.62.21: 한글 조합 중 숫자·기호, 빠른 쌍자음 두 번 누르기(지운 뒤 등)도 누르는 순간 입력. 진단 기록에 '손 뗄 때 입력된 이유' 추가.",
+  "versionCode": 169,
+  "versionName": "61010.62.22",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.22/newstyle-61010.62.22.apk",
+  "sha256": "4a98fcc58213046d93e031ca0ddf140a238b4b58481bb879f1b5975cb317a426",
+  "notes": "61010.62.22: 스페이스·엔터를 누를 때, 조합 중인 글자가 없으면 입력창에 보내던 불필요한 '조합 마침' 호출을 생략.",
   "size": 23664007
 }
