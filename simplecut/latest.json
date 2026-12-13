@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "61207.21.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.21.0/simplecut-61207.21.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.21.0/simplecut-61207.21.0.apk",
-  "sha256": "bf4fb01db34f9f840de5c72f589463a5da5000f237e2506806434c45fe5048d8",
+  "versionCode": 59,
+  "versionName": "61207.22.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.22.0/simplecut-61207.22.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.22.0/simplecut-61207.22.0.apk",
+  "sha256": "bd4c2d5ba3acfabb112ea8efce845541654c5285a0b1ced75590b263baf0b072",
   "package": "com.smh.simplecut",
-  "notes": "사용자 지정 트래킹이 상자 안 배경에 붙어 대상을 못 따라가던 문제 개선(상자 안쪽으로 따라감·화면 가장자리에서도 따라감·더 넓게 찾음). 트래킹 결과의 적용 버튼을 위로, 도구 이름이 잘리지 않게",
-  "size": 51125711
+  "notes": "사용자 지정 트래킹을 점 추적(KLT) 방식으로 바꿔 상자가 대상을 더 잘 따라가요(가운데가 조금 벗어나도·흔들려도). 놓치면 놓친 구간으로 표시. AI 삭제를 큰 미리보기에 바로 칠하도록 새 화면. 편집 화면에서 'PC로 화질 올리기' 제거",
+  "size": 51084663
 }
