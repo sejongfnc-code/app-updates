@@ -1,10 +1,10 @@
 {
-  "versionCode": 61,
-  "versionName": "61207.24.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.24.0/simplecut-61207.24.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.24.0/simplecut-61207.24.0.apk",
-  "sha256": "494a79dc91932cb1c7ffbc67f8e520bef734bcf21284fc80a5f732bd632f372f",
+  "versionCode": 62,
+  "versionName": "61207.25.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.25.0/simplecut-61207.25.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.25.0/simplecut-61207.25.0.apk",
+  "sha256": "74f5a235edb8c7a2d4a796eec201b81a0042e927a5202bd8f97e89146e59122b",
   "package": "com.smh.simplecut",
-  "notes": "AI 삭제에서 뒤로가기를 누르면 '변경사항을 버릴까요?'를 물어보고, 버리면 열기 전으로 돌아가요. 트래킹 결과 끝쪽에 잘못 나오던 작은 빨간(놓침) 띠를 없앴어요",
-  "size": 51096935
+  "notes": "느린 폰에서 내보내기가 'MUXING_TIMEOUT'으로 실패하던 문제를 고쳤어요 (기다리는 시간 10초 → 60초)",
+  "size": 51092555
 }
