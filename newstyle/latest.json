@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "61010.62.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.22/newstyle-61010.62.22.apk",
-  "sha256": "4a98fcc58213046d93e031ca0ddf140a238b4b58481bb879f1b5975cb317a426",
-  "notes": "61010.62.22: 스페이스·엔터를 누를 때, 조합 중인 글자가 없으면 입력창에 보내던 불필요한 '조합 마침' 호출을 생략.",
+  "versionCode": 170,
+  "versionName": "61010.62.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.23/newstyle-61010.62.23.apk",
+  "sha256": "451919dede04c597e5e67233caa25ab0b96b662827fabc5b27610344cd43ba9b",
+  "notes": "맞춤법에 없는 겹받침 글자(예: 맍)가 입력되지 않도록 수정",
   "size": 23664007
 }
