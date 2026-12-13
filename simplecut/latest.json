@@ -1,10 +1,10 @@
 {
-  "versionCode": 67,
-  "versionName": "61207.27.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.27.1/simplecut-61207.27.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.27.1/simplecut-61207.27.1.apk",
-  "sha256": "8271326c8fc6835bf962b24842d2fbfa017c30206e0b061b42cf1314b91bcd06",
+  "versionCode": 68,
+  "versionName": "61207.28.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.28.0/simplecut-61207.28.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.28.0/simplecut-61207.28.0.apk",
+  "sha256": "bed92931216f1c41135c2671ece499d6b63e261bca14c8488d55f5da661369fc",
   "package": "com.smh.simplecut",
-  "notes": "음질 개선을 만지다가 앱이 멈추던 문제를 고쳤어요 · 소리 크기 재기를 뒤에서 처리해 화면이 안 멈춰요 (재는 동안 작은 진행 표시) · 노이즈 제거·음성 보정·음량 슬라이더를 끌 때 미리보기를 매번 다시 만들지 않고 바로 반영 · 긴 녹음(5분 이상)도 안전하게 · 목소리 변조·자르기·앞/뒤 삭제 연타에도 안정 · 목록 사진 읽기와 녹음 끝내기도 화면 밖에서 · 화면이 4초 넘게 멈추면 원인을 자동 기록 · 자르면 재생선 아래 조각 자동 선택 + 앞/뒤 삭제 · 녹음 음질 개선은 직접 켜고 세기 조절 · 목소리 변조 (남자·여자·아이·로봇·다람쥐·괴물·메아리) · 업데이트 확인은 Pages 와 raw 중 더 새것을 사용",
-  "size": 53452307
+  "notes": "헤드셋을 끼고 녹음할 수 있어요 · 블루투스·유선 헤드셋이 연결돼 있으면 녹음하는 동안에도 영상·배경음·효과음이 헤드셋으로 들려요 (헤드셋이 없으면 예전처럼 소리를 꺼서 마이크에 안 섞여요) · 녹음 화면에서 마이크 고르기: 휴대폰 마이크(기본) / 헤드셋 마이크 (블루투스 헤드셋 마이크는 전화 통화처럼 들려요, 못 쓰면 휴대폰 마이크로 자동 전환) · 블루투스로 들으면 소리가 늦게 도착하는 만큼 녹음 조각을 앞으로 당겨 영상과 맞춰요 · 녹음 도중 헤드셋이 빠지면 바로 영상 소리를 꺼요 · 녹음 단추를 누르면 3-2-1 전에 한 줄 안내가 잠깐 나와요 · 음질 개선을 만져도 멈추지 않게 고친 27.1 안정성 개선 유지 · 자르면 재생선 아래 조각 자동 선택 + 앞/뒤 삭제 · 목소리 변조 (남자·여자·아이·로봇·다람쥐·괴물·메아리)",
+  "size": 53466227
 }
