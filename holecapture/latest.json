@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "61212.0.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.12/holecapture-61212.0.12.apk",
-  "sha256": "0d568b9e8672cfe6ee1c57518c573432de8d63bf31fa1d91a7f523e7b65dd979",
-  "notes": "PIP창 왼쪽 아래 박힘 수정, 캡쳐 후 5초 '1. no' 버튼(누르면 편집 패스)",
-  "size": 44067170
+  "versionCode": 13,
+  "versionName": "61212.0.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.13/holecapture-61212.0.13.apk",
+  "sha256": "16ea41f2366a122d97f0dd92773565adf7534ca3d5d6990b6943f00bb72b1aa7",
+  "notes": "PIP창·no버튼 왼쪽 아래 구역 금지, 삼성 캡쳐에도 1. no 표시",
+  "size": 43302998
 }
