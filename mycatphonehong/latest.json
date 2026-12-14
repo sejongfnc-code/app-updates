@@ -1,8 +1,8 @@
 {
-  "versionCode": 116,
-  "versionName": "61111.18.25",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.25/mycatphonehong-61111.18.25.apk",
-  "sha256": "ec9662bd25a63cc57b23e3aab0649f8207414df582c1cfceb6da7c0c3f9c5461",
-  "notes": "자동 영상통화 조건을 쉽게 바꿨어요. 고양이가 35% 이상 20초 보이면 걸고, 35% 이상이면 점수가 바뀌어도 이어서 세며, 10초까지 끊겨도 이어서 세요.",
-  "size": 46561891
+  "versionCode": 117,
+  "versionName": "61111.18.26",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.26/mycatphonehong-61111.18.26.apk",
+  "sha256": "a0db5bc0d703429d90440d84912bdeb0925b92fe8d30dfcd0efb956c811ab630",
+  "notes": "보호자가 집에 있을 때 영상통화 사이 간격을 90분에서 30분으로 줄였어요. 기록에 보호자가 집인지 외출인지 판정한 근거를 남겨요.",
+  "size": 46561897
 }
