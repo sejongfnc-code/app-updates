@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "61208.0.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.6/yeongdownloader-61208.0.6.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.6/yeongdownloader-61208.0.6.apk",
-  "sha256": "c3f80b36485ba58eeca044aadd5ba90718fadce455bc352ac661835abb232ba5",
+  "versionCode": 8,
+  "versionName": "61208.0.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.8/yeongdownloader-61208.0.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.8/yeongdownloader-61208.0.8.apk",
+  "sha256": "98950dd34c84502b2ba5e12c7f5b4cd0148c674cd4518c5615c733cfb9b181f1",
   "package": "com.yeongdownloader",
-  "notes": "자동 업데이트가 제대로 뜨게 고쳤어요.",
-  "size": 76389961
+  "notes": "이모지가 들어간 제목 때문에 영상 저장이 실패하던 문제를 고쳤어요.",
+  "size": 76403409
 }
