@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "61214.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/cheokcheok-v61214.0.2/cheokcheok-61214.0.2.apk",
-  "notes": "사진으로 찾기·사진 보여 줘 추가, 통화 기능 삭제, 답 안 나오는 문제 고침",
-  "sha256": "517a2fec9a534bc397e80604338a0e56d2e7cc57f8aabf9ad1b47cb34a4b00f6",
+  "versionCode": 3,
+  "versionName": "61214.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/cheokcheok-v61214.0.3/cheokcheok-61214.0.3.apk",
+  "notes": "하루 15번 질문 제한을 껐어요",
+  "sha256": "0eb195405df399ca6bef5b31b8b9de2dfe16f7fa65299344cd4727a0933a3c1c",
   "size": 3181011
 }
