@@ -1,8 +1,8 @@
 {
-  "versionCode": 117,
-  "versionName": "61111.18.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.26/mycatphonehong-61111.18.26.apk",
-  "sha256": "a0db5bc0d703429d90440d84912bdeb0925b92fe8d30dfcd0efb956c811ab630",
-  "notes": "보호자가 집에 있을 때 영상통화 사이 간격을 90분에서 30분으로 줄였어요. 기록에 보호자가 집인지 외출인지 판정한 근거를 남겨요.",
-  "size": 46561897
+  "versionCode": 118,
+  "versionName": "61111.18.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.27/mycatphonehong-61111.18.27.apk",
+  "sha256": "9bbd1afc4adffb2dd2c903bf0e80b911da1b2af270a968b7278687c6ecd9578c",
+  "notes": "고양이가 계속 보여서 거는 영상통화도 보호자가 집에 있을 때 규칙(30분 간격, 하루 4번)을 지켜요.",
+  "size": 46561902
 }
