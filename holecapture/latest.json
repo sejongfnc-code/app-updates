@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "61212.0.15",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.15/holecapture-61212.0.15.apk",
-  "sha256": "5a1668ec441cbeca1a0858cc736d6a18f4e6be959b149d0796e95207481abcb5",
-  "notes": "작업 끝나고 3초 뒤 PIP 내역 리셋, 새 캡쳐는 1/1부터",
-  "size": 43301582
+  "versionCode": 16,
+  "versionName": "61212.0.16",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.16/holecapture-61212.0.16.apk",
+  "sha256": "30b2c76be75578d7b1d779a88f3be94a878a72f93401c328fea7d15e149bc250",
+  "notes": "상단 스위치 = 앱 실행 켜기/끄기, 결과는 항상 스크린샷 폴더 저장, no 옆 전원 버튼으로 끄기(사람 모양 접근성 버튼으로 다시 켜기)",
+  "size": 43318822
 }
