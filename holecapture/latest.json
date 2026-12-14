@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "61212.0.13",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.13/holecapture-61212.0.13.apk",
-  "sha256": "16ea41f2366a122d97f0dd92773565adf7534ca3d5d6990b6943f00bb72b1aa7",
-  "notes": "PIP창·no버튼 왼쪽 아래 구역 금지, 삼성 캡쳐에도 1. no 표시",
-  "size": 43302998
+  "versionCode": 14,
+  "versionName": "61212.0.14",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.14/holecapture-61212.0.14.apk",
+  "sha256": "42ce32a86d28dc505c812751634d7590c2b12c0640ae5fc832a05f70d2f9823c",
+  "notes": "목록 추가 알림 제거, 1. no를 PIP창 아래에 붙여 한 창으로, 3초",
+  "size": 43301578
 }
