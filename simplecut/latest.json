@@ -1,10 +1,10 @@
 {
-  "versionCode": 68,
-  "versionName": "61207.28.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.28.0/simplecut-61207.28.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.28.0/simplecut-61207.28.0.apk",
-  "sha256": "bed92931216f1c41135c2671ece499d6b63e261bca14c8488d55f5da661369fc",
+  "versionCode": 69,
+  "versionName": "61207.29.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.29.0/simplecut-61207.29.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.29.0/simplecut-61207.29.0.apk",
+  "sha256": "12c98495541787e75f85da590c87414ec8af4fc03525f2fb00bd311123c8d5ac",
   "package": "com.smh.simplecut",
-  "notes": "헤드셋을 끼고 녹음할 수 있어요 · 블루투스·유선 헤드셋이 연결돼 있으면 녹음하는 동안에도 영상·배경음·효과음이 헤드셋으로 들려요 (헤드셋이 없으면 예전처럼 소리를 꺼서 마이크에 안 섞여요) · 녹음 화면에서 마이크 고르기: 휴대폰 마이크(기본) / 헤드셋 마이크 (블루투스 헤드셋 마이크는 전화 통화처럼 들려요, 못 쓰면 휴대폰 마이크로 자동 전환) · 블루투스로 들으면 소리가 늦게 도착하는 만큼 녹음 조각을 앞으로 당겨 영상과 맞춰요 · 녹음 도중 헤드셋이 빠지면 바로 영상 소리를 꺼요 · 녹음 단추를 누르면 3-2-1 전에 한 줄 안내가 잠깐 나와요 · 음질 개선을 만져도 멈추지 않게 고친 27.1 안정성 개선 유지 · 자르면 재생선 아래 조각 자동 선택 + 앞/뒤 삭제 · 목소리 변조 (남자·여자·아이·로봇·다람쥐·괴물·메아리)",
-  "size": 53466227
+  "notes": "편집효과(빛효과 등)를 새로 넣으면 이제 영상 전체에 걸려요 (예전엔 3초 정도만 걸렸어요). 손잡이로 길이를 줄일 수 있어요 · 텍스트 메뉴에 '화면 자막 번역' 추가: 영상에 글자로 박힌 자막을 읽어서 번역하고, 결과를 고칠 수 있는 글자로 타임라인에 넣어요 (원문 + 번역 / 번역만, 전체 화면 읽기, 원래 자막 가리기, 결과 한꺼번에 지우기) · 자막 번역은 구글 번역을 먼저 쓰고, 인터넷이 없거나 실패하면 폰 안 번역으로 자동으로 바꿔요 (자동 캡션 번역·동영상 번역기·화면 자막 번역 모두) · 헤드셋 끼고 녹음하기 · 음질 개선 멈춤 수정 유지",
+  "size": 61688562
 }
