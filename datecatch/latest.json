@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "61212.2.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.5/datecatch-61212.2.5.apk",
-  "sha256": "24f40ac437919e35ac12128d3b2e7a2a0a41ba3f30f9b90d14892c569b36b68a",
-  "notes": "반짝이(AI) 단추를 그림 모양으로 찾아 누르고, 통화 뒤 녹음 목록에서 이번 통화 줄을 찾고, 통화 끝 안내 음성·처리 중 화면 유지·꺼짐 뒤 이어하기, 보고 자동 전송(화면엔 안 보임)을 넣었어요.",
-  "size": 8356335
+  "versionCode": 14,
+  "versionName": "61212.2.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.6/datecatch-61212.2.6.apk",
+  "sha256": "b5c2636c805198c095375a269a125c54e8aab3ccb51380b58ae131fa9b053b20",
+  "notes": "통화 뒤 녹음 목록에서 줄을 한 번만 누르고 재생 화면이 뜰 때까지 기다리며, 정보 화면이 열리면 뒤로 가서 반짝이를 모양으로 찾아 누르게 고쳤어요. '전체 기능 끄기' 스위치도 넣었어요.",
+  "size": 8372719
 }
