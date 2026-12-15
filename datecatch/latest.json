@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "61212.2.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.3/datecatch-61212.2.3.apk",
-  "sha256": "51730f86c67163cb894b02ad4030bff3678766a0c91f838a63db3d076d166cc0",
-  "notes": "아직 글자로 바꾸지 않은 통화 녹음 화면에서 제목을 누르던 문제를 고치고 AI 반짝이 단추를 누르도록 했어요.",
-  "size": 8323491
+  "versionCode": 12,
+  "versionName": "61212.2.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.4/datecatch-61212.2.4.apk",
+  "sha256": "4e5670d8015774732ec1170c97d590ba3c55e10f611e20a04805fe173a0ec278",
+  "notes": "설치·업데이트 뒤 처음 실행한 시각 이후 새로 온 글·알림·통화만 일정으로 잡고, 통화 녹음 화면에서 제목 대신 반짝이(AI) 단추만 누르도록 고쳤어요.",
+  "size": 8339879
 }
