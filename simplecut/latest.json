@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "61207.32.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.1/simplecut-61207.32.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.1/simplecut-61207.32.1.apk",
-  "sha256": "e7bb36cdc4a628dd31c9c2607dd7d1c4bf2c1f8037b9f0b7f0ea1587d5b3478d",
+  "versionCode": 76,
+  "versionName": "61207.32.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.2/simplecut-61207.32.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.2/simplecut-61207.32.2.apk",
+  "sha256": "2bf0e9aecff3268f96a073699506cb40b85e35c2656fd1c221aef2bb16ab08fc",
   "package": "com.smh.simplecut",
-  "notes": "조정·필터 같은 창을 닫으면(체크·뒤로가기) 그 창을 열었던 메뉴로 돌아가요. 메인 아래 막대에서 조정을 열었다면 메인 막대로, 조각을 골라 열었다면 조각 막대로, 누른 단추가 보이던 자리와 가로 스크롤 위치 그대로 돌아와요 · 조각 막대 맨 앞에 분할·삭제를 붙여 두던 31.0 방식을 되돌리고, 31.0 이전 차례로 돌렸어요 · 아래 막대 바로 위에 동그란 분할(왼쪽, 편집 위)·삭제(오른쪽) 단추를 따로 두었어요. 아무것도 고르지 않았을 때도 보이고, 그때는 재생선 아래 메인 조각을 나눠요/지워요(되돌리기 가능). 고른 것이 있으면 그것을 나눠요/지워요. 재생선 아래 조각이 없으면 흐리게 보여요 · 단추는 타임라인 아래 따로 자리를 두어 재생선·자르기 손잡이·트랙을 가리지 않아요",
-  "size": 61837642
+  "notes": "손 안 대는 자동 업데이트: 새 버전이 있으면 앱을 열 때 받아서, 이제 '업데이트' 창을 누르지 않아도 바로 설치해요. 안드로이드 12 이상에서는 확인 창 없이 설치될 수 있어요(이 앱이 직접 설치한 업데이트일 때). 휴대폰이 확인을 요구하면 설치 창에서 한 번만 누르면 돼요.",
+  "size": 61837618
 }
