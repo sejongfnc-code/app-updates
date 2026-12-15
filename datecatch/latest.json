@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "61212.2.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.9/datecatch-61212.2.9.apk",
-  "sha256": "50ed5f4f2aa95ef74270d16012870293b77f54daa463171231caca79436ae4ad",
-  "notes": "메인 화면 '전체 기능' 스위치를 켜짐(초록)=정상으로 바꿨어요. 닷지스칼프 일정을 넣은 뒤 네이버 캘린더에서 노란 별 스티커를 붙여요(실패하면 조용히 멈춤). 보고가 ntfy.sh에서 막히면 다른 무료 서버로 보내요.",
-  "size": 8405515
+  "versionCode": 18,
+  "versionName": "61212.2.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.10/datecatch-61212.2.10.apk",
+  "sha256": "f857284ec2f81e65ce39bc58ed5b8106db707b95744d0529322a07c389b01202",
+  "notes": "자동 감지는 시간이 적힌 글만 일정으로 잡아요(요일·날짜만 있으면 안 잡음). 퀵설정 '스케줄 잡기' 타일과 알림창 상시 '스케줄 잡기' 단추로 보고 있는 화면에서 직접 일정을 잡아요. 보고 서버 5곳, 숨은 기록(버전 글자 길게 누르기) 추가.",
+  "size": 8422775
 }
