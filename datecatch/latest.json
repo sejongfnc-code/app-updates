@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "61212.2.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.6/datecatch-61212.2.6.apk",
-  "sha256": "b5c2636c805198c095375a269a125c54e8aab3ccb51380b58ae131fa9b053b20",
-  "notes": "통화 뒤 녹음 목록에서 줄을 한 번만 누르고 재생 화면이 뜰 때까지 기다리며, 정보 화면이 열리면 뒤로 가서 반짝이를 모양으로 찾아 누르게 고쳤어요. '전체 기능 끄기' 스위치도 넣었어요.",
+  "versionCode": 15,
+  "versionName": "61212.2.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.7/datecatch-61212.2.7.apk",
+  "sha256": "5f48ef9d75bc8559e9bc30bea5bcb98f8a144969e631cde51449e53b4d42bfc2",
+  "notes": "반짝이를 누른 뒤 뜨는 메뉴에서 '텍스트 변환'을 노드로 눌러 변환을 시키고(최대 60초 기다림), 변환 글을 읽어 스케줄을 잡도록 고쳤어요. 메뉴가 안 뜨면 반짝이를 다시 누르고, 이미 변환된 녹음은 바로 읽어요.",
   "size": 8372719
 }
