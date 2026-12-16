@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "61212.2.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.14/datecatch-61212.2.14.apk",
-  "sha256": "8c764294fa9653f12c95fbc8e0b209dcee52d4bddb0ead087e1486bdfe65b617",
-  "notes": "카톡·문자·파트너센터 새 글을 키보드가 꺼져 있어도 읽고(받은 글·보낸 글), 보낸 직후 새 말풍선을 놓치던 문제를 고쳤어요. '스케줄 잡을까요?' 창에 띠롱 소리, 못 잡았을 때 띠롱띠롱+큰 글자 안내, 언어 선택 창은 선택 표시가 없어도 텍스트 변환을 눌러요.",
+  "versionCode": 23,
+  "versionName": "61212.2.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.15/datecatch-61212.2.15.apk",
+  "sha256": "81d3e3d011e637b1fd4ca26fcff7c8d9fa6e3ad90cf118f5af2f17ad12d8c8cb",
+  "notes": "보낸 글을 입력칸에서 못 잡아도 화면의 새 말풍선으로 다시 읽어요(보낸 직후 스크롤 때문에 걸러지던 것, 화면이 계속 바뀌어 읽기가 미뤄지던 것, 노드가 많아 대화방으로 못 알아보던 것 고침). 새 글을 안 읽고 거르면 이유를 보고하고, 앱이 꺼지면 안드로이드가 기록한 끝난 이유(응답 없음·오류 등)를 다음 실행 때 보고해요.",
   "size": 8439187
 }
