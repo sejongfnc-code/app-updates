@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "61109.5.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bvrpro-v61109.5.0/bvrpro-61109.5.0.apk",
-  "sha256": "3e03a8ae33d62579d743da80ad15aa0e730142b5cfb3030993d4ff7dbe45c1af",
+  "versionCode": 10,
+  "versionName": "61109.6.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/bvrpro-v61109.6.0/bvrpro-61109.6.0.apk",
+  "sha256": "742f84173385114b3e9e8d5def5cd960546ce856c6b3fa90d6400c43da8be5cf",
   "package": "com.smh.bvrpro",
-  "notes": "설정 맨 위에서 사진·영상·녹음·가짜통화 기능을 개별로 켜고 끌 수 있어요(기본 전부 꺼짐). 손 안 대는 자동 업데이트가 들어갔어요.",
-  "size": 2341101
+  "notes": "앱 갤러리에서 '선택'이나 길게 누르기로 여러 개를 고르거나 전체 선택해서 한 번에 지울 수 있어요.",
+  "size": 2349269
 }
