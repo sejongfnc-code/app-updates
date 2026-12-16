@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "61212.2.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.17/datecatch-61212.2.17.apk",
-  "sha256": "0ed1054e72b3e5cf80f2aee7a3e472a1b8959c32da1c29953223c29a8b7c4380",
-  "notes": "카톡 등에서 내가 보낸 글을 일정으로 못 잡던 문제를 고쳤어요. 보낸 직후 새로 생긴 내 말풍선은 시각 표시가 없어도 읽어요. 시간이 적힌 글만 일정으로 물어봐요. 통화는 그대로예요.",
-  "size": 8455595
+  "versionCode": 26,
+  "versionName": "61212.2.18",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.18/datecatch-61212.2.18.apk",
+  "sha256": "1e1d5dfa74d432c850d4110faaedeff91b58be5616807f697f99d5ef703483a1",
+  "notes": "카톡 채팅창 맨 아래에 새로 올라온 말풍선(받은 글·보낸 글)을 바로 읽어요. 시각 표시를 못 읽어도, 같은 글을 다시 보내도 새로 올라온 글이면 읽어요. 시간이 적힌 글만 일정으로 물어봐요. 통화는 그대로예요.",
+  "size": 8455599
 }
