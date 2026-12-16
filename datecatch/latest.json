@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "61212.2.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.12/datecatch-61212.2.12.apk",
-  "sha256": "c3efba18e1d200600ec350106bafcfb3b71f5f95edb1a4c6b02d0ed3fdbbeaeb",
-  "notes": "통화가 끝나면 '스케줄 잡을까요?' 창과 함께 진동이 0.7초 울려요. 앱이 잡은 스케줄은 입금 조건 없이 모두 닷지스칼프 캘린더에 바로 넣고 노란 별을 붙여 ✓로 저장해요. 이번 통화 녹음만 골라요. '17일 오후 3시'처럼 월이 없는 날짜도 이번 달로 잡아요. 못 잡으면 소리로 알리고 '다시 잡을까요?'를 띄워요.",
-  "size": 8422803
+  "versionCode": 21,
+  "versionName": "61212.2.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.13/datecatch-61212.2.13.apk",
+  "sha256": "3faad6ee3bc1338fa3807d1bd2179b2730da154bbfc7574a5f49d9e69e792eba",
+  "notes": "통화 녹음에서 텍스트 변환을 누른 뒤 삼성 음성녹음의 '언어 선택' 창이 뜨면, 한국어가 선택돼 있을 때 그 창 아래쪽 '텍스트 변환' 단추를 앱이 한 번 눌러요.",
+  "size": 8439187
 }
