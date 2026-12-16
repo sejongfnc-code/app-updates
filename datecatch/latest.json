@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "61212.2.15",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.15/datecatch-61212.2.15.apk",
-  "sha256": "81d3e3d011e637b1fd4ca26fcff7c8d9fa6e3ad90cf118f5af2f17ad12d8c8cb",
-  "notes": "보낸 글을 입력칸에서 못 잡아도 화면의 새 말풍선으로 다시 읽어요(보낸 직후 스크롤 때문에 걸러지던 것, 화면이 계속 바뀌어 읽기가 미뤄지던 것, 노드가 많아 대화방으로 못 알아보던 것 고침). 새 글을 안 읽고 거르면 이유를 보고하고, 앱이 꺼지면 안드로이드가 기록한 끝난 이유(응답 없음·오류 등)를 다음 실행 때 보고해요.",
-  "size": 8439187
+  "versionCode": 24,
+  "versionName": "61212.2.16",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.16/datecatch-61212.2.16.apk",
+  "sha256": "8184b3a553d9b5b8c837e65b18b08b957c533ec52131ea16c1f8d7baa3cc9ad0",
+  "notes": "'읽을 앱 고르기'에서 '＋ 감시할 앱 추가'를 누르면 폰에 깔린 앱 목록이 나와요. 고른 앱도 카톡·문자처럼 새로 온 글과 내가 보낸 글 중 시간이 적힌 것만 일정으로 물어봐요. 빼기로 다시 뺄 수 있어요. 통화는 그대로예요.",
+  "size": 8455599
 }
