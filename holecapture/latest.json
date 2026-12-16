@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "61212.0.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.16/holecapture-61212.0.16.apk",
-  "sha256": "30b2c76be75578d7b1d779a88f3be94a878a72f93401c328fea7d15e149bc250",
-  "notes": "상단 스위치 = 앱 실행 켜기/끄기, 결과는 항상 스크린샷 폴더 저장, no 옆 전원 버튼으로 끄기(사람 모양 접근성 버튼으로 다시 켜기)",
-  "size": 43318822
+  "versionCode": 17,
+  "versionName": "61212.0.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.17/holecapture-61212.0.17.apk",
+  "sha256": "3e544a30b94b1d9a44f6610b91303aa8ac3fe9fd55e357a0c5b10abd73dff529",
+  "notes": "방금 캡쳐한 그 사진만 편집해요. 예전에 있던 스크린샷이나 복사·복원된 옛 사진은 더 이상 가져오지 않고, 같은 캡쳐가 다시 잡혀 '1. no'가 다시 뜨지 않게 했어요.",
+  "size": 43318826
 }
