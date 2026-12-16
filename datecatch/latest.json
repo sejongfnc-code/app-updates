@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "61212.2.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.11/datecatch-61212.2.11.apk",
-  "sha256": "fd14431b99e612060fa52fac615d1c08fa525639b7b5d40e970f8a0172c71f86",
-  "notes": "통화가 끝나면 '스케줄 잡을까요?' 예/아니오 창이 떠요. 예를 눌러야 녹음 내용을 읽어 일정을 잡아요. 제목은 닉네임 + 시술내용으로 만들어요. 노란 별 스티커를 붙인 뒤 편집 화면 오른쪽 위 ✓를 눌러 저장해요.",
-  "size": 8422775
+  "versionCode": 20,
+  "versionName": "61212.2.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.12/datecatch-61212.2.12.apk",
+  "sha256": "c3efba18e1d200600ec350106bafcfb3b71f5f95edb1a4c6b02d0ed3fdbbeaeb",
+  "notes": "통화가 끝나면 '스케줄 잡을까요?' 창과 함께 진동이 0.7초 울려요. 앱이 잡은 스케줄은 입금 조건 없이 모두 닷지스칼프 캘린더에 바로 넣고 노란 별을 붙여 ✓로 저장해요. 이번 통화 녹음만 골라요. '17일 오후 3시'처럼 월이 없는 날짜도 이번 달로 잡아요. 못 잡으면 소리로 알리고 '다시 잡을까요?'를 띄워요.",
+  "size": 8422803
 }
