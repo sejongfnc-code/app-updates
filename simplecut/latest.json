@@ -1,10 +1,10 @@
 {
-  "versionCode": 79,
-  "versionName": "61207.32.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.5/simplecut-61207.32.5.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.5/simplecut-61207.32.5.apk",
-  "sha256": "3144342150ac1ba0b5466fae2a90e57d97cd2d5fa75c67b02cd27c8477216677",
+  "versionCode": 80,
+  "versionName": "61207.32.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.6/simplecut-61207.32.6.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.6/simplecut-61207.32.6.apk",
+  "sha256": "4fed8fb28b2cd1622f707944ddbb9cc5ed204bc53869b68161d7b5ec72a97b74",
   "package": "com.smh.simplecut",
-  "notes": "자동 캡션이 신음·음악 속 짧은 대사도 소리로 찾아 자막을 만들어요. 외국어 영상에서 짧은 말이 한국어로 잘못 바뀌던 것과 대사가 몇 초 일찍 뜨던 것을 고쳤어요. 자동 캡션 안에 '전체 삭제'가 생겼어요(자동 캡션만 지우고, 되돌리기로 살릴 수 있어요).",
-  "size": 61835402
+  "notes": "자동 캡션: 숨소리·신음 같은 말 없는 소리에 자막이 생기던 것과 자막이 말보다 1~2초 먼저 뜨던 것을 고쳤어요. 중국어 영상에서 두 사람 대사가 한 줄로 묶이던 것을 나눴고, 번역은 이어지는 대사를 문맥과 같이 번역해 말끝을 자연스럽게 맞췄어요. 재생 중에 타임라인을 넘기면 손을 뗀 곳에서 재생이 이어져요.",
+  "size": 61846258
 }
