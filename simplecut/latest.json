@@ -1,10 +1,10 @@
 {
-  "versionCode": 81,
-  "versionName": "61207.32.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.7/simplecut-61207.32.7.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.7/simplecut-61207.32.7.apk",
-  "sha256": "8dafab1912288e5d2045f8c22c437572cfc0469967856343622e261feda459a4",
+  "versionCode": 82,
+  "versionName": "61207.32.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.8/simplecut-61207.32.8.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.8/simplecut-61207.32.8.apk",
+  "sha256": "1088e03415dcd6c25867dba370fe9e59800ad62ebe3ee6dc7ee45a7a614dcd6f",
   "package": "com.smh.simplecut",
-  "notes": "속도 곡선을 넣은 영상을 분할하면 자른 경계가 가운데 중심바에서 벗어나 영상 줄이 밀려 보이던 문제를 고쳤어요. 이제 분할한 뒤에도 중심바가 자른 자리에 그대로 있어요.",
-  "size": 61846366
+  "notes": "분할한 앞 조각을 지우면 헤드가 뒤 영상 중간에 남던 문제를 고쳤어요. 이제 헤드가 자른 곳 앞, 뒤 영상의 처음에 있어요.",
+  "size": 61846522
 }
