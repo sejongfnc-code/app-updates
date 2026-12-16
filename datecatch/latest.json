@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "61212.2.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.10/datecatch-61212.2.10.apk",
-  "sha256": "f857284ec2f81e65ce39bc58ed5b8106db707b95744d0529322a07c389b01202",
-  "notes": "자동 감지는 시간이 적힌 글만 일정으로 잡아요(요일·날짜만 있으면 안 잡음). 퀵설정 '스케줄 잡기' 타일과 알림창 상시 '스케줄 잡기' 단추로 보고 있는 화면에서 직접 일정을 잡아요. 보고 서버 5곳, 숨은 기록(버전 글자 길게 누르기) 추가.",
+  "versionCode": 19,
+  "versionName": "61212.2.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.11/datecatch-61212.2.11.apk",
+  "sha256": "fd14431b99e612060fa52fac615d1c08fa525639b7b5d40e970f8a0172c71f86",
+  "notes": "통화가 끝나면 '스케줄 잡을까요?' 예/아니오 창이 떠요. 예를 눌러야 녹음 내용을 읽어 일정을 잡아요. 제목은 닉네임 + 시술내용으로 만들어요. 노란 별 스티커를 붙인 뒤 편집 화면 오른쪽 위 ✓를 눌러 저장해요.",
   "size": 8422775
 }
