@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "61010.62.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.24/newstyle-61010.62.24.apk",
-  "sha256": "50015a7dd50c914d9c8fb17643471322821ab0e58fdbeab6e94b2a00268ea0de",
-  "notes": "키보드 위 투명 띠를 없애고, 마이크 버튼과 키보드 크기 버튼을 ㄱ·ㅓ 키 위쪽 구석의 1/4 원(부채꼴)으로 옮김. 누르는 범위는 보이는 노란 모양과 똑같음",
+  "versionCode": 172,
+  "versionName": "61010.62.25",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.25/newstyle-61010.62.25.apk",
+  "sha256": "5589b3e39c9cd3d5eeff8e09808f75961463a03bdf3e591b01d0a312d3d02766",
+  "notes": "구석 1/4 원 버튼을 없애고 이전(61010.62.23) 상단 30dp 띠 양옆 노란 점(마이크·크기 버튼) 방식으로 복귀. 상단 30dp 띠 가로 전체를 키보드 배경색으로 채워 키보드 칸으로 확장하고 앱 입력창이 가려지지 않게 인셋 조정",
   "size": 24641073
 }
