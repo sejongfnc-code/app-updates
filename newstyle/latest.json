@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "61010.62.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.23/newstyle-61010.62.23.apk",
-  "sha256": "451919dede04c597e5e67233caa25ab0b96b662827fabc5b27610344cd43ba9b",
-  "notes": "맞춤법에 없는 겹받침 글자(예: 맍)가 입력되지 않도록 수정",
-  "size": 23664007
+  "versionCode": 171,
+  "versionName": "61010.62.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.24/newstyle-61010.62.24.apk",
+  "sha256": "50015a7dd50c914d9c8fb17643471322821ab0e58fdbeab6e94b2a00268ea0de",
+  "notes": "키보드 위 투명 띠를 없애고, 마이크 버튼과 키보드 크기 버튼을 ㄱ·ㅓ 키 위쪽 구석의 1/4 원(부채꼴)으로 옮김. 누르는 범위는 보이는 노란 모양과 똑같음",
+  "size": 24641073
 }
