@@ -1,10 +1,10 @@
 {
-  "versionCode": 82,
-  "versionName": "61207.32.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.8/simplecut-61207.32.8.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.8/simplecut-61207.32.8.apk",
-  "sha256": "1088e03415dcd6c25867dba370fe9e59800ad62ebe3ee6dc7ee45a7a614dcd6f",
+  "versionCode": 83,
+  "versionName": "61207.32.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.9/simplecut-61207.32.9.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.9/simplecut-61207.32.9.apk",
+  "sha256": "0976ce81b42fae9f26f4f5806f74b809b913807d049314b786fa378b7897e2b7",
   "package": "com.smh.simplecut",
-  "notes": "분할한 앞 조각을 지우면 헤드가 뒤 영상 중간에 남던 문제를 고쳤어요. 이제 헤드가 자른 곳 앞, 뒤 영상의 처음에 있어요.",
-  "size": 61846522
+  "notes": "음악 라이브러리 전면 개편: 새 CC0 음악 494곡(쇼츠·릴스·트렌디 폰크/트랩/아프로비트/하우스/시티팝/퓨처베이스/일렉트로팝/로파이 등) 추가 및 36개 세분화 카테고리 분류. 새 음악은 목록 상단, 기존 음악 387곡은 하단 배치. 기존 효과음 685개 그대로 유지.",
+  "size": 60127230
 }
