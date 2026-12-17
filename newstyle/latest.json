@@ -1,8 +1,8 @@
 {
-  "versionCode": 173,
-  "versionName": "61010.62.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.26/newstyle-61010.62.26.apk",
-  "sha256": "11362e8a2300472def61bf0a1ca199672652d4537a13b93b2af0dd8f46e0821f",
-  "notes": "상단 칸 왼쪽 마이크·오른쪽 크기 버튼: 평소엔 작은 9dp 둥근 네모, 0.5초 누르면 진동과 함께 26dp 큰 둥근 네모로 켜지고 그다음 한 번 탭으로 바로 동작. 좌우 끝에서 28dp 안쪽에 배치, 보이지 않는 터치 범위는 가로 64dp × 상단 칸 전체 높이로 넓힘. 3초 안 쓰거나 일반 키를 누르면 다시 작아짐",
-  "size": 24641069
+  "versionCode": 174,
+  "versionName": "61010.62.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.27/newstyle-61010.62.27.apk",
+  "sha256": "20e89aa05ba881e808a1530235b2a5e5db6fea76b9f8d2dd03acc931fe7128fc",
+  "notes": "상단 왼쪽 마이크·오른쪽 크기 버튼을 0.5초 눌러 켜질 때 '우웅~' 진동(80ms, 진동 설정 따름). 오른쪽 크기 버튼은 켜진 뒤 탭해서 크기가 바뀔 때마다 한/영 밑 → 버튼음. 왼쪽 마이크는 진동만, 소리 없음",
+  "size": 24641073
 }
