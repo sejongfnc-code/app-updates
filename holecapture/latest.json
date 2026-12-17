@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "61212.0.19",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.19/holecapture-61212.0.19.apk",
-  "sha256": "31e87604f90810f531e33c74e030f7912378db28940e032b534fc205e28d92c3",
-  "notes": "앱이 작동 중일 때 작은 창 밑의 채팅이나 버튼이 안 눌리던 문제를 고쳤어요. 편집 중에는 작은 창이 터치를 막지 않고, '1. no'와 전원 버튼이 뜨는 3초 동안만 눌러져요.",
-  "size": 43318826
+  "versionCode": 20,
+  "versionName": "61212.0.20",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.20/holecapture-61212.0.20.apk",
+  "sha256": "c0cf2a95d3ade67764cf65ef35a10478a85db44c099bfea642a3214623c46e9c",
+  "notes": "작은 창(PIP)을 다시 끌어서 옮길 수 있게 했어요. 진행 표시(%) 상자를 잡고 끌면 옮겨지고, '1. no'와 전원 버튼도 그대로 눌려요. 작은 창의 나머지 부분은 밑의 채팅이나 버튼이 눌리도록 터치를 통과시켜요.",
+  "size": 43318822
 }
