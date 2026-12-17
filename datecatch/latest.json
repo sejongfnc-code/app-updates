@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "61212.2.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.20/datecatch-61212.2.20.apk",
-  "sha256": "b97d83e33b4a81a87be060b5bf111fcf7e947cd2b53e696840f26a219c69e00b",
-  "notes": "지금 폰 시간 앞뒤 10분 안에 새로 들어온 정보만 일정으로 잡아요. 보험·광고 글은 거르고, '이 앱 무시' 버튼은 빼고 '지우기'는 '취소'로 바꿨어요. 처리 안 한 일정 알림과 통화 '스케줄 잡을까요?' 창은 처리할 때까지 3분마다 다시 알려요.",
+  "versionCode": 29,
+  "versionName": "61212.2.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.21/datecatch-61212.2.21.apk",
+  "sha256": "3f0c3dcf33985fcf0a90ca55f947661dcbc971ae375e4cdd54b778e2400384c2",
+  "notes": "전화를 걸다가 상대가 받기 전에 끊은 통화에서는 스케줄 잡을까요? 창이 뜨지 않게 했어요.",
   "size": 8472027
 }
