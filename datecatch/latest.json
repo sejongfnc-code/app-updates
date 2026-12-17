@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "61212.2.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.18/datecatch-61212.2.18.apk",
-  "sha256": "1e1d5dfa74d432c850d4110faaedeff91b58be5616807f697f99d5ef703483a1",
-  "notes": "카톡 채팅창 맨 아래에 새로 올라온 말풍선(받은 글·보낸 글)을 바로 읽어요. 시각 표시를 못 읽어도, 같은 글을 다시 보내도 새로 올라온 글이면 읽어요. 시간이 적힌 글만 일정으로 물어봐요. 통화는 그대로예요.",
+  "versionCode": 27,
+  "versionName": "61212.2.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.19/datecatch-61212.2.19.apk",
+  "sha256": "e26b1fe654699b12ed62b080d25360c8a57c568e262555e756533f5d628c9130",
+  "notes": "카톡 닉네임과 문자 보낸 사람 이름(전화번호 포함)을 일정 제목에 그대로 써요. 수정에서 고친 이름·제목은 같은 일정 알림창이 다시 떠도 유지돼요. 통화는 그대로예요.",
   "size": 8455599
 }
