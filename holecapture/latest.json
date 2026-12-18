@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "61212.0.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.20/holecapture-61212.0.20.apk",
-  "sha256": "c0cf2a95d3ade67764cf65ef35a10478a85db44c099bfea642a3214623c46e9c",
-  "notes": "작은 창(PIP)을 다시 끌어서 옮길 수 있게 했어요. 진행 표시(%) 상자를 잡고 끌면 옮겨지고, '1. no'와 전원 버튼도 그대로 눌려요. 작은 창의 나머지 부분은 밑의 채팅이나 버튼이 눌리도록 터치를 통과시켜요.",
+  "versionCode": 21,
+  "versionName": "61212.0.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.21/holecapture-61212.0.21.apk",
+  "sha256": "d6d797b1b5e56cbb106d2d5a62a5299e656572337b0b1797ecbec98faf3c00d5",
+  "notes": "앱 아이콘에 숫자 '1' 표시가 남지 않게 했어요. 앱을 열면 남아 있던 완료 알림이 지워지고, 완료 알림은 아이콘 숫자를 띄우지 않아요.",
   "size": 43318822
 }

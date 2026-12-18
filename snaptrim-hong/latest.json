@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "61108.26.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.3/snaptrim-hong-61108.26.3.apk",
-  "sha256": "067bde30dbd8b66539a8feed831893036f054e1b720602bf01a3b59cae16dca1",
-  "notes": "작은 창에 한 줄로 전체/현재[진행률] 표시, 사진마다 끝나는 대로 자동 저장, 자동저장 켜기/끄기, 수동 자르기 저장은 새 파일로",
+  "versionCode": 9,
+  "versionName": "61108.26.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/snaptrim-hong-v61108.26.4/snaptrim-hong-61108.26.4.apk",
+  "sha256": "823645da0d86c6a532ce96eb7d7b0d26f0d95cac0fd523c82d0e10ff25703dff",
+  "notes": "앱 아이콘에 숫자 '1' 표시가 남지 않게 했어요. 앱을 열면 남아 있던 완료 알림이 지워지고, 완료 알림은 아이콘 숫자를 띄우지 않아요.",
   "size": 25699176
 }
