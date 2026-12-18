@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "61212.2.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.23/datecatch-61212.2.23.apk",
-  "sha256": "24b5a27ed4a1f7e2386e56eecb22f5fcbbba4b9b6b320bab2cf891b505f411e8",
-  "notes": "통화가 끝난 뒤 뜨는 \"스케줄 잡을까요?\" / \"다시 잡을까요?\" 창에 예/아니오를 안 누르면(놓치면) 창이 뜬 때부터 3분마다 다시 알려 주고, 예/아니오를 누르면 다시 알리지 않게 했어요.",
-  "size": 8472027
+  "versionCode": 32,
+  "versionName": "61212.2.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.24/datecatch-61212.2.24.apk",
+  "sha256": "9a2b38dcbe1913287dbeaf7b4c8322b7cacac5c6238bafd50b590cac80551a8f",
+  "notes": "네이버 캘린더 연동(CalDAV)을 넣었어요. 앱 설정에서 네이버 아이디와 애플리케이션 비밀번호를 저장하면 일정을 '닷지스칼프' 캘린더에 바로 넣고, 네이버에서 지운 일정은 '스케줄 완료해주세요' 알람을 울리지 않아요. 네이버 일정 추가 화면에서는 '기본' 폴더를 '닷지스칼프'로 바꾸고 노란 별 스티커를 붙여 저장하고, 완료를 누르면 브이표 스티커로 바꿔요.",
+  "size": 8488411
 }
