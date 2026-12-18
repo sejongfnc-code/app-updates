@@ -1,8 +1,8 @@
 {
-  "versionCode": 175,
-  "versionName": "61010.62.28",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.28/newstyle-61010.62.28.apk",
-  "sha256": "a00aa4dcfdd9082e8b6db15286b565a841edaa8d7d7c8896dc1616d4ecb432f3",
-  "notes": "상단 왼쪽 마이크·오른쪽 크기 버튼에 손이 닿는 순간부터 '우웅~' 진동 0.5초(최대 세기, 진동 설정과 무관하게 울림). 0.5초 전에 떼면 진동 멈춤. 오른쪽 버튼은 크기가 바뀔 때마다 한/영 밑 → 버튼음, 왼쪽 마이크는 진동만",
+  "versionCode": 176,
+  "versionName": "61010.62.29",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.29/newstyle-61010.62.29.apk",
+  "sha256": "1e36560b35f17d2022d0b248cb0255a6365f3d146b854b3d058997d4ca20a42f",
+  "notes": "빈 입력창에서 상용구 패널이 떴다가 바로 닫히던 문제 수정: 같은 입력창이 다시 시작돼도 열린 상용구 패널 유지, 패널이 열린 뒤 0.2초 안에 오는 터치 취소는 무시",
   "size": 24641073
 }
