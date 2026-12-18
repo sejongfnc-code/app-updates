@@ -1,10 +1,10 @@
 {
-  "versionCode": 83,
-  "versionName": "61207.32.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.9/simplecut-61207.32.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.9/simplecut-61207.32.9.apk",
-  "sha256": "0976ce81b42fae9f26f4f5806f74b809b913807d049314b786fa378b7897e2b7",
+  "versionCode": 84,
+  "versionName": "61207.32.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.10/simplecut-61207.32.10.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.10/simplecut-61207.32.10.apk",
+  "sha256": "08d73f20a7990442c6e0da2fdbed367d002c16b2d916a8ce41a8396a982897a4",
   "package": "com.smh.simplecut",
-  "notes": "음악 라이브러리 전면 개편: 새 CC0 음악 494곡(쇼츠·릴스·트렌디 폰크/트랩/아프로비트/하우스/시티팝/퓨처베이스/일렉트로팝/로파이 등) 추가 및 36개 세분화 카테고리 분류. 새 음악은 목록 상단, 기존 음악 387곡은 하단 배치. 기존 효과음 685개 그대로 유지.",
-  "size": 60127230
+  "notes": "갤러리 등에서 영상·사진을 공유하기로 레드컷에 바로 불러와 새 프로젝트로 열 수 있어요 (한 개·여러 개, 영상+사진 섞어서도 가능).",
+  "size": 60134838
 }
