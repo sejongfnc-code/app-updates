@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "61212.2.25",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.25/datecatch-61212.2.25.apk",
-  "sha256": "ad187b832fefd4d85cf1f00a4e1c3c1eb1e9cd27946946787a9b1fa54f045e80",
-  "notes": "카카오톡에서 보낸 글을 입력칸에서 놓치던 문제를 고쳤어요. 입력칸이 비워질 때 비워지기 전 글이 끝부분만 와도 기억해 둔 전체 글을 보낸 글로 읽고, 입력칸에 안내 문구가 보여도 보낸 직후로 보고 화면의 새 말풍선을 다시 읽어요.",
-  "size": 8488411
+  "versionCode": 34,
+  "versionName": "61212.2.26",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.26/datecatch-61212.2.26.apk",
+  "sha256": "49357d3a5850d764fa37588e7eb423f00681c44cb7a8daec1be619de0482670a",
+  "notes": "카카오톡에서 글을 보냈는데 아무 반응이 없던 문제를 고쳤어요. 보낼 때 입력칸이 비워졌다는 신호가 오지 않아도, 화면의 입력칸이 빈 것을 직접 확인해 방금 보낸 글로 보고 새로 나타난 말풍선을 읽어요.",
+  "size": 8504795
 }
