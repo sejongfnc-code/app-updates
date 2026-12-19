@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "61111.18.28",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.28/mycatphonehong-61111.18.28.apk",
-  "sha256": "5e4224dd60e2ba158aa483122060d89e60ae46455e8e7abe7276c97112834c6d",
-  "notes": "영상통화 중 고양이 놀이(유튜브) 화면을 그대로 유지하고 소리만 20%로 낮춰 집중을 방해하지 않아요. 통화 소리 버튼 13개를 놀아주기·실시간 보기와 겹치지 않는 실제 새소리 13종으로 바꿨어요. 유튜브 고양이 TV 31개 전체를 매번 무작위로 섞어 재생해요.",
-  "size": 47595182
+  "versionCode": 120,
+  "versionName": "61111.18.29",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.29/mycatphonehong-61111.18.29.apk",
+  "sha256": "3396324c558a4da409d1bc28eea2a3033a6ca6e9a924c180b60c6c289a6e8046",
+  "notes": "영상통화 중에도 놀이(유튜브) 화면은 그대로 두고, 그 위에 주인 얼굴을 몰래보기 작은 창의 2배 크기 작은 창으로 보여 줘요. 통화 중 소리 버튼은 통화 스피커 길로 나서 유튜브·주인 목소리와 함께 들려요. 실시간 보기 소리 버튼 13개를 통화·놀아주기와 겹치지 않는 다른 실제 새소리로 바꿨어요.",
+  "size": 47814718
 }
