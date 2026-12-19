@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "61111.18.27",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.27/mycatphonehong-61111.18.27.apk",
-  "sha256": "9bbd1afc4adffb2dd2c903bf0e80b911da1b2af270a968b7278687c6ecd9578c",
-  "notes": "고양이가 계속 보여서 거는 영상통화도 보호자가 집에 있을 때 규칙(30분 간격, 하루 4번)을 지켜요.",
-  "size": 46561902
+  "versionCode": 119,
+  "versionName": "61111.18.28",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.28/mycatphonehong-61111.18.28.apk",
+  "sha256": "5e4224dd60e2ba158aa483122060d89e60ae46455e8e7abe7276c97112834c6d",
+  "notes": "영상통화 중 고양이 놀이(유튜브) 화면을 그대로 유지하고 소리만 20%로 낮춰 집중을 방해하지 않아요. 통화 소리 버튼 13개를 놀아주기·실시간 보기와 겹치지 않는 실제 새소리 13종으로 바꿨어요. 유튜브 고양이 TV 31개 전체를 매번 무작위로 섞어 재생해요.",
+  "size": 47595182
 }
