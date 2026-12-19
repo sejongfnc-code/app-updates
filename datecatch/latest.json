@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "61212.2.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.24/datecatch-61212.2.24.apk",
-  "sha256": "9a2b38dcbe1913287dbeaf7b4c8322b7cacac5c6238bafd50b590cac80551a8f",
-  "notes": "네이버 캘린더 연동(CalDAV)을 넣었어요. 앱 설정에서 네이버 아이디와 애플리케이션 비밀번호를 저장하면 일정을 '닷지스칼프' 캘린더에 바로 넣고, 네이버에서 지운 일정은 '스케줄 완료해주세요' 알람을 울리지 않아요. 네이버 일정 추가 화면에서는 '기본' 폴더를 '닷지스칼프'로 바꾸고 노란 별 스티커를 붙여 저장하고, 완료를 누르면 브이표 스티커로 바꿔요.",
+  "versionCode": 33,
+  "versionName": "61212.2.25",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.25/datecatch-61212.2.25.apk",
+  "sha256": "ad187b832fefd4d85cf1f00a4e1c3c1eb1e9cd27946946787a9b1fa54f045e80",
+  "notes": "카카오톡에서 보낸 글을 입력칸에서 놓치던 문제를 고쳤어요. 입력칸이 비워질 때 비워지기 전 글이 끝부분만 와도 기억해 둔 전체 글을 보낸 글로 읽고, 입력칸에 안내 문구가 보여도 보낸 직후로 보고 화면의 새 말풍선을 다시 읽어요.",
   "size": 8488411
 }
