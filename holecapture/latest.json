@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "61212.0.21",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.21/holecapture-61212.0.21.apk",
-  "sha256": "d6d797b1b5e56cbb106d2d5a62a5299e656572337b0b1797ecbec98faf3c00d5",
-  "notes": "앱 아이콘에 숫자 '1' 표시가 남지 않게 했어요. 앱을 열면 남아 있던 완료 알림이 지워지고, 완료 알림은 아이콘 숫자를 띄우지 않아요.",
-  "size": 43318822
+  "versionCode": 22,
+  "versionName": "61212.0.22",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.22/holecapture-61212.0.22.apk",
+  "sha256": "1d203b3e5416eba05ee06f8056a8b17a5ba3a5f1d8d170cd38215bd29aaff7d3",
+  "notes": "아래 내비게이션 바의 홈(동그라미) 버튼 오른쪽에 작은 캡쳐 버튼이 생겼어요. 누르면 카메라 구멍처럼 바로 캡쳐하고 깔끔하게 편집해요. 앱 화면 위쪽 '하단 버튼' 스위치로 켜고 끌 수 있어요.",
+  "size": 43352262
 }
