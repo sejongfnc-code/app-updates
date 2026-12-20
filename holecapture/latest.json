@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "61212.0.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.22/holecapture-61212.0.22.apk",
-  "sha256": "1d203b3e5416eba05ee06f8056a8b17a5ba3a5f1d8d170cd38215bd29aaff7d3",
-  "notes": "아래 내비게이션 바의 홈(동그라미) 버튼 오른쪽에 작은 캡쳐 버튼이 생겼어요. 누르면 카메라 구멍처럼 바로 캡쳐하고 깔끔하게 편집해요. 앱 화면 위쪽 '하단 버튼' 스위치로 켜고 끌 수 있어요.",
+  "versionCode": 23,
+  "versionName": "61212.0.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.23/holecapture-61212.0.23.apk",
+  "sha256": "151d37db2b6020db434eca5417ef85e2c68d80559754b693cbdb51f03badfcb5",
+  "notes": "아래 내비게이션 바 캡쳐 버튼을 홈(동그라미) 버튼과 뒤로가기 버튼 사이 가운데로 옮겼어요. 배경 원을 없애고 다른 내비게이션 버튼처럼 작고 차분한 회색 카메라 모양으로 바꿨어요.",
   "size": 43352262
 }
