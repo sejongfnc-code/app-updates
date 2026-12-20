@@ -1,8 +1,8 @@
 {
-  "versionCode": 176,
-  "versionName": "61010.62.29",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.29/newstyle-61010.62.29.apk",
-  "sha256": "1e36560b35f17d2022d0b248cb0255a6365f3d146b854b3d058997d4ca20a42f",
-  "notes": "빈 입력창에서 상용구 패널이 떴다가 바로 닫히던 문제 수정: 같은 입력창이 다시 시작돼도 열린 상용구 패널 유지, 패널이 열린 뒤 0.2초 안에 오는 터치 취소는 무시",
-  "size": 24641073
+  "versionCode": 177,
+  "versionName": "61010.62.30",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.30/newstyle-61010.62.30.apk",
+  "sha256": "f7c6dbbc3550088ecafeae17cd91127b7c12be0d2e0025f945ad4398d880dc0b",
+  "notes": "비밀번호 칸에서 영문 키를 길게 눌러 상용구를 넣을 때 길게 누른 글자(mm)가 앞에 남던 문제 수정",
+  "size": 24641069
 }
