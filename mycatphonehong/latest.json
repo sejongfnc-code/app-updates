@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "61111.18.30",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.30/mycatphonehong-61111.18.30.apk",
-  "sha256": "0f58a2ea1da8ee41448f3fde13591205e4fe0b2d2f3c9f60aefcef14cab1db4b",
-  "notes": "영상통화 중에도 놀이(유튜브) 화면은 그대로 두고, 그 위에 주인 얼굴을 몰래보기 작은 창의 2배 크기 작은 창으로 보여 줘요. 통화 중 소리 버튼은 통화 스피커 길로 나서 유튜브·주인 목소리와 함께 들려요. 실시간 보기 소리 버튼 13개를 통화·놀아주기와 겹치지 않는 다른 실제 새소리로 바꿨어요.",
-  "size": 47878840
+  "versionCode": 122,
+  "versionName": "61111.18.31",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.31/mycatphonehong-61111.18.31.apk",
+  "sha256": "c21c33009431971a13baa403e57cca5008c71b9ff86e35fd5dc71b0149ef4ec1",
+  "notes": "영상통화·실시간 보기 소리 버튼 소리를 50%로 줄였어요. 실시간 보기(몰래보기)에서 새소리가 스피커로 나오게 고쳤어요.",
+  "size": 47878842
 }
