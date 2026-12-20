@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "61111.18.31",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.31/mycatphonehong-61111.18.31.apk",
-  "sha256": "c21c33009431971a13baa403e57cca5008c71b9ff86e35fd5dc71b0149ef4ec1",
-  "notes": "영상통화·실시간 보기 소리 버튼 소리를 50%로 줄였어요. 실시간 보기(몰래보기)에서 새소리가 스피커로 나오게 고쳤어요.",
-  "size": 47878842
+  "versionCode": 123,
+  "versionName": "61111.18.32",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.32/mycatphonehong-61111.18.32.apk",
+  "sha256": "8f2c4f63560cb5b75c9f5588df727ac26bc7e711ccceaefcbbf437a607e03f79",
+  "notes": "영상통화·실시간 보기 새소리(소리 버튼)를 지금보다 50% 더 줄였어요.",
+  "size": 47878826
 }
