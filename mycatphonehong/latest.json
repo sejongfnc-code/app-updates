@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "61111.18.32",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.32/mycatphonehong-61111.18.32.apk",
-  "sha256": "8f2c4f63560cb5b75c9f5588df727ac26bc7e711ccceaefcbbf437a607e03f79",
-  "notes": "영상통화·실시간 보기 새소리(소리 버튼)를 지금보다 50% 더 줄였어요.",
-  "size": 47878826
+  "versionCode": 124,
+  "versionName": "61111.18.33",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.33/mycatphonehong-61111.18.33.apk",
+  "sha256": "ea68473d9b9f3d10478c3e5f8b4f8f0ea48892b3c86ef85e383f0ae1b00db5a6",
+  "notes": "새소리 26종의 크기를 고르게 낮췄고, 영상통화·실시간 보기 중 소리 버튼이 집 폰의 미디어 음량에 맞춰 나요. 미디어 음량이 0이면 소리 버튼도 나지 않아요.",
+  "size": 47916311
 }
