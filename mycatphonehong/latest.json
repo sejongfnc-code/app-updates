@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "61111.18.34",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.34/mycatphonehong-61111.18.34.apk",
-  "sha256": "2cee90e3332ad95f90c3d330a7cd30e42a2544c01f48a02f2d2e7a7d111a69fc",
-  "notes": "영상통화가 올 때 받을 수 없으면 옆 볼륨 버튼을 눌러 벨소리만 끄고 진동으로 바꿀 수 있어요. 폰의 원래 음량 설정은 건드리지 않아요.",
-  "size": 47916312
+  "versionCode": 126,
+  "versionName": "61111.18.35",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.35/mycatphonehong-61111.18.35.apk",
+  "sha256": "c5d5de80c4cc3e91889aed74468a242f1ef9212609dd4070ec69a0a0a1ec884f",
+  "notes": "저녁·밤에 외출해도 집 신호가 20분 넘게 끊기면 외출로 보고 영상통화가 와요. 주인 폰이 와이파이와 모바일 데이터를 오갈 때 바로 다시 연결돼요. 유튜브 놀이 영상이 31개에서 54개로 늘었고 종류별로 돌아가며 나오며 영상 시작 지점도 매번 달라져요.",
+  "size": 47916320
 }
