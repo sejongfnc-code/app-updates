@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "61212.0.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.24/holecapture-61212.0.24.apk",
-  "sha256": "75de5cdbf7ed8cc13029dfedae49c525ea75f17fae6046dfb933db23af2d33b0",
-  "notes": "아래 내비게이션 바 캡쳐 버튼을 이전 동그라미와 가운데 점 디자인으로 되돌렸어요. 조금 더 크게, 더 밝게 바꿨고 위치는 그대로예요.",
-  "size": 43352258
+  "versionCode": 25,
+  "versionName": "61212.0.25",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.25/holecapture-61212.0.25.apk",
+  "sha256": "1ba9d7f8b20ec32f1bbb40844af34cb1489225c61a1346ff28007793e256c57d",
+  "notes": "아래 내비게이션 바가 숨는 화면(전체화면 영상 등)에서는 내비바 캡쳐 버튼도 같이 사라지고, 내비게이션 바가 다시 보이면 버튼도 다시 나오게 고쳤어요.",
+  "size": 43352262
 }
