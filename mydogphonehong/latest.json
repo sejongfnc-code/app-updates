@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "61212.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mydogphonehong-v61212.0.2/mydogphonehong-61212.0.2.apk",
-  "sha256": "22050c6d4f8f8613f88c7a7f3b2e0574f3ba8f4f840c4275ca89c4feaa3ee7c5",
-  "notes": "집멍폰 자동 사진은 화면의 주요 이름표에 강아지가 있을 때만 보내요. 방이나 천장처럼 강아지가 아닌 장면은 보내지 않아요.",
-  "size": 46990377
+  "versionCode": 3,
+  "versionName": "61212.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mydogphonehong-v61212.0.3/mydogphonehong-61212.0.3.apk",
+  "sha256": "8472833e43a81a439eaa8b3e114e4df5a6752adfe79a88f330291a649d5ea34a",
+  "notes": "영상통화가 올 때 받을 수 없으면 옆 볼륨 버튼을 눌러 벨소리만 끄고 진동으로 바꿀 수 있어요. 폰의 원래 음량 설정은 건드리지 않아요.",
+  "size": 47680405
 }
