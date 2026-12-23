@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "61212.0.28",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.28/holecapture-61212.0.28.apk",
-  "sha256": "6c19ebce7e61e8330e34804edb779ed5d4baadf27aeb5bb370a06072259ae570",
-  "notes": "캡쳐 후 3초 'no' 대기 시간 동안 미리 정리를 시작하고, 저장 때 같은 사진을 다시 읽고 다시 압축하던 단계와 홀캡쳐의 불필요한 대기·중복 읽기를 없애 더 빨리 저장돼요. 화질은 그대로예요.",
-  "size": 44460014
+  "versionCode": 29,
+  "versionName": "61212.0.29",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.29/holecapture-61212.0.29.apk",
+  "sha256": "8e72590453d05346c8a012c6ef35b96f4c19729855c2d265eb35a78360b1b4a9",
+  "notes": "밝은 창문·하늘이나 어두운 공연·야경 사진에서 머리나 하단이 잘리던 문제를 고치고, 정리 중 작업 화면 왼쪽 원본 사진이 하얗게 비어 보이던 문제도 바로 보이도록 수정했어요.",
+  "size": 43401414
 }
