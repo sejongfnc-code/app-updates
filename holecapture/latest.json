@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "61212.0.29",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.29/holecapture-61212.0.29.apk",
-  "sha256": "8e72590453d05346c8a012c6ef35b96f4c19729855c2d265eb35a78360b1b4a9",
-  "notes": "밝은 창문·하늘이나 어두운 공연·야경 사진에서 머리나 하단이 잘리던 문제를 고치고, 정리 중 작업 화면 왼쪽 원본 사진이 하얗게 비어 보이던 문제도 바로 보이도록 수정했어요.",
-  "size": 43401414
+  "versionCode": 30,
+  "versionName": "61212.0.30",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.30/holecapture-61212.0.30.apk",
+  "sha256": "f3f64f829e24ae6bc67c1f32d316de4bdd91e6fa1450a0c9216cb481fff19658",
+  "notes": "앱을 다시 켜도 지난 정리 내역이 홈 화면에 남아 있어요. 원본과 결과를 나란히 보고, 눌러서 전·후를 크게 비교할 수 있고, ✕로 한 장씩 또는 '전체 지우기'로 내역만 지울 수 있어요(갤러리 사진은 그대로).",
+  "size": 43466946
 }
