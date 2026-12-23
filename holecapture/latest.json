@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "61212.0.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.26/holecapture-61212.0.26.apk",
-  "sha256": "2c6c437fedb091a3bfe95a5fdd11a7624aae33dd30573c0bb913a498c2ded274",
-  "notes": "내비바 캡쳐 버튼이 내비게이션 바가 사라지고 나타나는 속도에 맞춰 더 빠르게 같이 사라지고 나타나도록 개선했어요.",
-  "size": 43352258
+  "versionCode": 27,
+  "versionName": "61212.0.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.27/holecapture-61212.0.27.apk",
+  "sha256": "86235dc220fa1b8b8997a7327d31c22da4e0e5ca0fd7432e92e9f15886d819bb",
+  "notes": "메인 사진 사각형만 자동으로 찾아 잘라낸 뒤 그 안의 글자·아이콘만 지우도록 개선했어요. 사진을 못 찾은 화면(글자만 있는 화면 등)은 정리 없이 원본만 저장돼요.",
+  "size": 43385030
 }
