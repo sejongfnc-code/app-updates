@@ -1,10 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "61207.32.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.10/simplecut-61207.32.10.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.10/simplecut-61207.32.10.apk",
-  "sha256": "08d73f20a7990442c6e0da2fdbed367d002c16b2d916a8ce41a8396a982897a4",
+  "versionCode": 85,
+  "versionName": "61207.32.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.11/simplecut-61207.32.11.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.11/simplecut-61207.32.11.apk",
+  "sha256": "5b2f581a9cd05c92990b95979717fff2f22dcd252a1643acfd8f390bf6aaa81e",
   "package": "com.smh.simplecut",
-  "notes": "갤러리 등에서 영상·사진을 공유하기로 레드컷에 바로 불러와 새 프로젝트로 열 수 있어요 (한 개·여러 개, 영상+사진 섞어서도 가능).",
-  "size": 60134838
+  "notes": "전환 효과 검은 빈 화면 없는 A→B 교차 전환(와이프·서클·줌 블러 추가), 오버레이 혼합 7종 실시간 반영, 속도 곡선 분할/트림 정밀화, 텍스트 분할 키프레임 보존 및 편집 UX 개선",
+  "size": 60137114
 }
