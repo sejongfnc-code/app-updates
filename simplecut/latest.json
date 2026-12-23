@@ -1,10 +1,10 @@
 {
-  "versionCode": 87,
-  "versionName": "61207.32.13",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.13/simplecut-61207.32.13.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.13/simplecut-61207.32.13.apk",
-  "sha256": "c0246305eacd2a3a99ed372503725f4bdfd053f56059517b6b1e277dce5df787",
+  "versionCode": 88,
+  "versionName": "61207.32.14",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.14/simplecut-61207.32.14.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.14/simplecut-61207.32.14.apk",
+  "sha256": "3c381957ee813225d616fda4694f1ed68d55354bc92f90c7596a1257b30cd6a1",
   "package": "com.smh.simplecut",
-  "notes": "이미지 클립·오버레이 분할 시 키프레임 보존, 정지 화면 속도 곡선·속성·리플 연동 보정, 클립 복제·중간삽입·오버레이 전환 리플 연동 확장, 교차 전환 꼬리 키프레임 튐·짧은 클립 크래시 방지, 비트 분할 단일 UNDO 지원",
-  "size": 60167358
+  "notes": "타임라인 왼쪽 트림 시 키프레임·자막 단어타이밍 제자리 보정, 프로젝트 끝 초과 오버레이 속도 곡선 유지, 클립 교체 오버레이·속도곡선·편집속성·리플연동 지원, 커버·비트 변경 시 불필요한 플레이어 재빌드 방지",
+  "size": 60172310
 }
