@@ -1,10 +1,10 @@
 {
-  "versionCode": 88,
-  "versionName": "61207.32.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.14/simplecut-61207.32.14.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.14/simplecut-61207.32.14.apk",
-  "sha256": "3c381957ee813225d616fda4694f1ed68d55354bc92f90c7596a1257b30cd6a1",
+  "versionCode": 89,
+  "versionName": "61207.32.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.15/simplecut-61207.32.15.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.15/simplecut-61207.32.15.apk",
+  "sha256": "96098ed00a35f89e445920af2d7f4db57862a1c6c68d4e740884d01965b28ea9",
   "package": "com.smh.simplecut",
-  "notes": "타임라인 왼쪽 트림 시 키프레임·자막 단어타이밍 제자리 보정, 프로젝트 끝 초과 오버레이 속도 곡선 유지, 클립 교체 오버레이·속도곡선·편집속성·리플연동 지원, 커버·비트 변경 시 불필요한 플레이어 재빌드 방지",
-  "size": 60172310
+  "notes": "구간 내보내기 스레드 안전성 및 경계 정합성 수정, 프로젝트 저장 .bak 백업·원자성 강화 및 깨진 JSON 자동 복구, 자막 병합/일괄 위치/빈 텍스트 엣지 케이스 및 타임라인 짧은 조각 트림·스냅·패널 한글 라벨 잘림 수정",
+  "size": 60180094
 }
