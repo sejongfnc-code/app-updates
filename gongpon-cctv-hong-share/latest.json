@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "61024.29.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.5/gongpon-cctv-hong-share-61024.29.5-vc60.apk",
-  "sha256": "a2c75ef0b59dc4369f0fce37c04494d7eecf71a4df63c4f1e61b3f7e9045f878",
-  "notes": "홍판(공유버전) 전용 무터치 자동 업데이트 첫 버전이에요. 이 버전부터 새 버전은 앱이 알아서 받아 업데이트해요.",
+  "versionCode": 61,
+  "versionName": "61024.29.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.6/gongpon-cctv-hong-share-61024.29.6-vc61.apk",
+  "sha256": "38e8a5264ee592bcea826087729e5049bffbdfe9b9d47515f64ba455fdd565b3",
+  "notes": "사람 감지 빨간 구간이 더 정확해졌어요. 노란 구간 안에서 사람이 화면에 보이는 동안은 가만히 있어도 빨간색으로 표시되고, 사람이 사라지면 바로 끝나요. (상반신·부분 가림 인식 개선, 검사 해상도·주기 상향)",
   "size": 43298855
 }
