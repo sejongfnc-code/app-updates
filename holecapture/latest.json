@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "61212.0.27",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.27/holecapture-61212.0.27.apk",
-  "sha256": "86235dc220fa1b8b8997a7327d31c22da4e0e5ca0fd7432e92e9f15886d819bb",
-  "notes": "메인 사진 사각형만 자동으로 찾아 잘라낸 뒤 그 안의 글자·아이콘만 지우도록 개선했어요. 사진을 못 찾은 화면(글자만 있는 화면 등)은 정리 없이 원본만 저장돼요.",
-  "size": 43385030
+  "versionCode": 28,
+  "versionName": "61212.0.28",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.28/holecapture-61212.0.28.apk",
+  "sha256": "6c19ebce7e61e8330e34804edb779ed5d4baadf27aeb5bb370a06072259ae570",
+  "notes": "캡쳐 후 3초 'no' 대기 시간 동안 미리 정리를 시작하고, 저장 때 같은 사진을 다시 읽고 다시 압축하던 단계와 홀캡쳐의 불필요한 대기·중복 읽기를 없애 더 빨리 저장돼요. 화질은 그대로예요.",
+  "size": 44460014
 }
