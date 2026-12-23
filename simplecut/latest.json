@@ -1,10 +1,10 @@
 {
-  "versionCode": 85,
-  "versionName": "61207.32.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.11/simplecut-61207.32.11.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.11/simplecut-61207.32.11.apk",
-  "sha256": "5b2f581a9cd05c92990b95979717fff2f22dcd252a1643acfd8f390bf6aaa81e",
+  "versionCode": 86,
+  "versionName": "61207.32.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.12/simplecut-61207.32.12.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.12/simplecut-61207.32.12.apk",
+  "sha256": "47a54a45ff8803cdd07222a5353e857b63879d23fd3b514bf1d7addcbab7bdef",
   "package": "com.smh.simplecut",
-  "notes": "전환 효과 검은 빈 화면 없는 A→B 교차 전환(와이프·서클·줌 블러 추가), 오버레이 혼합 7종 실시간 반영, 속도 곡선 분할/트림 정밀화, 텍스트 분할 키프레임 보존 및 편집 UX 개선",
-  "size": 60137114
+  "notes": "메인 영상 트랙 오디오 파형 표시, 메인 편집 시 자막·오버레이·오디오 리플/링크 연동 토글, 전환·신체 효과 라이브 미니 애니메이션 미리보기, 속도 곡선 자동 장면 분할 지원 및 키프레임 그래프 라벨 잘림 수정",
+  "size": 60166062
 }
