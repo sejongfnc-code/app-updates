@@ -1,0 +1,8 @@
+{
+  "versionCode": 60,
+  "versionName": "61024.29.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.5/gongpon-cctv-hong-share-61024.29.5-vc60.apk",
+  "sha256": "a2c75ef0b59dc4369f0fce37c04494d7eecf71a4df63c4f1e61b3f7e9045f878",
+  "notes": "홍판(공유버전) 전용 무터치 자동 업데이트 첫 버전이에요. 이 버전부터 새 버전은 앱이 알아서 받아 업데이트해요.",
+  "size": 43298855
+}
