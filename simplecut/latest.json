@@ -1,10 +1,10 @@
 {
-  "versionCode": 86,
-  "versionName": "61207.32.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.12/simplecut-61207.32.12.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.12/simplecut-61207.32.12.apk",
-  "sha256": "47a54a45ff8803cdd07222a5353e857b63879d23fd3b514bf1d7addcbab7bdef",
+  "versionCode": 87,
+  "versionName": "61207.32.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.13/simplecut-61207.32.13.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.13/simplecut-61207.32.13.apk",
+  "sha256": "c0246305eacd2a3a99ed372503725f4bdfd053f56059517b6b1e277dce5df787",
   "package": "com.smh.simplecut",
-  "notes": "메인 영상 트랙 오디오 파형 표시, 메인 편집 시 자막·오버레이·오디오 리플/링크 연동 토글, 전환·신체 효과 라이브 미니 애니메이션 미리보기, 속도 곡선 자동 장면 분할 지원 및 키프레임 그래프 라벨 잘림 수정",
-  "size": 60166062
+  "notes": "이미지 클립·오버레이 분할 시 키프레임 보존, 정지 화면 속도 곡선·속성·리플 연동 보정, 클립 복제·중간삽입·오버레이 전환 리플 연동 확장, 교차 전환 꼬리 키프레임 튐·짧은 클립 크래시 방지, 비트 분할 단일 UNDO 지원",
+  "size": 60167358
 }
