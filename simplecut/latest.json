@@ -1,10 +1,10 @@
 {
-  "versionCode": 91,
-  "versionName": "61207.32.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.17/simplecut-61207.32.17.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.17/simplecut-61207.32.17.apk",
-  "sha256": "c2decaef71c7d6b7b4c70a0cd2911470add34f1c432908f4e5ae5ba61f58b3fc",
+  "versionCode": 92,
+  "versionName": "61207.32.18",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.18/simplecut-61207.32.18.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.18/simplecut-61207.32.18.apk",
+  "sha256": "6fc0ce6fbe68b8a3de0c9844331207069c68f158e7878c46f1736ceb5d833368",
   "package": "com.smh.simplecut",
-  "notes": "선명도·선명하게 머릿결 울렁임 수정(선명도: 조밀한 2링 가우시안 + 휘도 전용 국소 대비, 선명하게: 휘도 전용 CAS 샤프닝·오버슈트 제한)",
-  "size": 60219158
+  "notes": "자막 위치 일괄 변경: 미리보기에서 자동 캡션 하나를 끌면 전체 자막이 같이 이동(크기 조절도 함께). 자막 선택 시 '전체 같이 이동' 켜기/끄기, '위치 모두 적용' 추가",
+  "size": 60222450
 }
