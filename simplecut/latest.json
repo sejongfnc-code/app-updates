@@ -1,10 +1,10 @@
 {
-  "versionCode": 92,
-  "versionName": "61207.32.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.18/simplecut-61207.32.18.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.18/simplecut-61207.32.18.apk",
-  "sha256": "6fc0ce6fbe68b8a3de0c9844331207069c68f158e7878c46f1736ceb5d833368",
+  "versionCode": 93,
+  "versionName": "61207.32.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.19/simplecut-61207.32.19.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.19/simplecut-61207.32.19.apk",
+  "sha256": "db4333fca2f345fecb96061fc38c2db23e5cbc42cbbe2bc4e114556635452034",
   "package": "com.smh.simplecut",
-  "notes": "자막 위치 일괄 변경: 미리보기에서 자동 캡션 하나를 끌면 전체 자막이 같이 이동(크기 조절도 함께). 자막 선택 시 '전체 같이 이동' 켜기/끄기, '위치 모두 적용' 추가",
-  "size": 60222450
+  "notes": "글자색 안 바뀌는 버그 수정(노래방 채우기·그라데이션 즉시 반영), 한국어 템플릿 24종 추가(총 50종: 예능·뷰티·네온·감성 등), 선명도·선명하게 머릿결 울렁임 추가 개선(축소 RGSS·DoG 선명도·무링잉 CAS)",
+  "size": 60232850
 }
