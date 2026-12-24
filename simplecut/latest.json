@@ -1,10 +1,10 @@
 {
-  "versionCode": 95,
-  "versionName": "61207.32.21",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.21/simplecut-61207.32.21.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.21/simplecut-61207.32.21.apk",
-  "sha256": "51090f21e420a0022ed1938f8587852aa541f6e272b79f3fe70420afbe40aebe",
+  "versionCode": 96,
+  "versionName": "61207.32.22",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.22/simplecut-61207.32.22.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.22/simplecut-61207.32.22.apk",
+  "sha256": "4160a036e576a68eab478197982389c3ae8d968ca767bad877b7f6d13e769987",
   "package": "com.smh.simplecut",
-  "notes": "인스타 내보내기 머릿결 울렁거림 추가 수정(인코더 operating-rate 정상화로 저품질 고속 인코딩 해제, 60초 이하 영상 4초 분할 없이 단일 패스 연속 인코딩)",
-  "size": 61943182
+  "notes": "머릿결 울렁거림 추가 개선(좁은 9-tap 축소 필터를 ds>1.01 광폭 무링잉 5x5 등방 가우시안 면적 평균 필터로 교체)",
+  "size": 61942326
 }
