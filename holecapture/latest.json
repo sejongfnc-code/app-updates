@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "61212.0.31",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.31/holecapture-61212.0.31.apk",
-  "sha256": "5e33d40224a7381ba24394e81aa4dcd567928bebb7c605b22af16f35f34a0384",
-  "notes": "이전 내역은 이제 홈 화면에 자동으로 보이지 않고, '🕘 이전 내역' 버튼을 눌렀을 때만 따로 열려요. 이전 내역 화면에서 원본과 결과를 나란히 보고, 눌러서 전·후를 크게 비교하고, ✕나 '전체 지우기'로 내역만 지울 수 있어요(갤러리 사진은 그대로).",
-  "size": 43466950
+  "versionCode": 32,
+  "versionName": "61212.0.32",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.32/holecapture-61212.0.32.apk",
+  "sha256": "8416620a309ac7341d11e81c95f640cc4fc7293c1cbcacca48e862af86dd3749",
+  "notes": "인물 사진 정리 시 눈·얼굴이 AI 지우개로 지워지지 않도록 얼굴 보호를 추가하고, 하단 흰 여백·노란 T 아이콘 미크롭 및 어두운 배경 위 음소거(🔇) 아이콘 미제거 오류를 고쳤어요.",
+  "size": 43466946
 }
