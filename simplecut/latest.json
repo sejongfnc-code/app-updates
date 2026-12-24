@@ -1,10 +1,10 @@
 {
-  "versionCode": 96,
-  "versionName": "61207.32.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.22/simplecut-61207.32.22.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.22/simplecut-61207.32.22.apk",
-  "sha256": "4160a036e576a68eab478197982389c3ae8d968ca767bad877b7f6d13e769987",
+  "versionCode": 97,
+  "versionName": "61207.32.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.23/simplecut-61207.32.23.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.23/simplecut-61207.32.23.apk",
+  "sha256": "cc8022e3fd4955df4a621ec37ae344da368913392f42659a4145bd72f57c2766",
   "package": "com.smh.simplecut",
-  "notes": "머릿결 울렁거림 추가 개선(좁은 9-tap 축소 필터를 ds>1.01 광폭 무링잉 5x5 등방 가우시안 면적 평균 필터로 교체)",
-  "size": 61942326
+  "notes": "스마트 HDR 머릿결 울렁거림·흰 배경 회색화 수정(밝기 지도 2패스 4x4 면적 평균 축소, 세부 과증폭 제거, 음수 노출 이동 차단, 하이라이트 숄더 완화, 통계 시간 안정화) · 분할화면/PIP 축소 클립 사전 축소 보강",
+  "size": 61942570
 }
