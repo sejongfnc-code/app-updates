@@ -1,8 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "61024.29.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.7/gongpon-cctv-hong-share-61024.29.7-vc62.apk",
-  "sha256": "6c74370520f4a2a3a771bb37fb018bc609a084f9f8172610d8925f28829bc1b9",
-  "notes": "사람 감지가 2중으로 강해졌어요. 관절 인식이 못 잡아도 사람 크기로 움직이는 덩어리(복도를 빠르게 지나가는 사람, 검은 옷, 옆모습)가 지나가면 노란 구간 안에 바로 빨간 선이 표시돼요. (전체 조명 변화·작은 물체는 제외)",
-  "size": 43298855
+  "versionCode": 63,
+  "versionName": "61024.29.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.8/gongpon-cctv-hong-share-61024.29.8-vc63.apk",
+  "sha256": "5073339f7835af389908da4f6b0508b9ed6512db3602dd3fbf733ba78bbe2434",
+  "size": 43298983,
+  "sizeBytes": 43298983,
+  "notes": "알람 즉시 스냅샷(알림창 사진·기록 썸네일·로컬 저장), 블랙박스식 9초 빠른 클립 저장·직결 재생, 타임라인 파랑 클리핑·10분 공백 제거로 노랑/빨강 즉시 표시, 20분 숨김 무장 제거(60초 예측 쿨다운) 및 사람·소리 분리"
 }
