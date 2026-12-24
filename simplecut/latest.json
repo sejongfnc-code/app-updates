@@ -1,10 +1,10 @@
 {
-  "versionCode": 90,
-  "versionName": "61207.32.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.16/simplecut-61207.32.16.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.16/simplecut-61207.32.16.apk",
-  "sha256": "f809fabfb07608866cade5e365de2a393df3cae69ef66b62da49f87ef5c47ca5",
+  "versionCode": 91,
+  "versionName": "61207.32.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.17/simplecut-61207.32.17.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.17/simplecut-61207.32.17.apk",
+  "sha256": "c2decaef71c7d6b7b4c70a0cd2911470add34f1c432908f4e5ae5ba61f58b3fc",
   "package": "com.smh.simplecut",
-  "notes": "AI 자막 의역 옵션 추가(Gemini 무료 키·OpenAI 호환 API 지원, 앞뒤 문맥 기반 구어체/해요체/반말 의역, 연결 테스트 및 실패 시 무료 번역 자동 폴백), 무료 문맥 번역(runContext) 분할 개선",
-  "size": 60215530
+  "notes": "선명도·선명하게 머릿결 울렁임 수정(선명도: 조밀한 2링 가우시안 + 휘도 전용 국소 대비, 선명하게: 휘도 전용 CAS 샤프닝·오버슈트 제한)",
+  "size": 60219158
 }
