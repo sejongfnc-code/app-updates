@@ -1,10 +1,10 @@
 {
-  "versionCode": 94,
-  "versionName": "61207.32.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.20/simplecut-61207.32.20.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.20/simplecut-61207.32.20.apk",
-  "sha256": "e57f9f364aa2fdca1a4fcf14c51f91dde07d50985238533b99f803e0c5cdbb0b",
+  "versionCode": 95,
+  "versionName": "61207.32.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.21/simplecut-61207.32.21.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.21/simplecut-61207.32.21.apk",
+  "sha256": "51090f21e420a0022ed1938f8587852aa541f6e272b79f3fe70420afbe40aebe",
   "package": "com.smh.simplecut",
-  "notes": "인스타 내보내기 머릿결 울렁거림 수정(9-tap 등방 축소·1.04~1.25배 미세 축소 프리필터·동영상 품질 무링잉 샤프닝, 2초 GOP·VBR·H.264 High Profile·비트레이트 상향, 동일 fps VFR 불규칙 프레임 드롭 제거)",
-  "size": 61942478
+  "notes": "인스타 내보내기 머릿결 울렁거림 추가 수정(인코더 operating-rate 정상화로 저품질 고속 인코딩 해제, 60초 이하 영상 4초 분할 없이 단일 패스 연속 인코딩)",
+  "size": 61943182
 }
