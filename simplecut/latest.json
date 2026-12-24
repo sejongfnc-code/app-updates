@@ -1,10 +1,10 @@
 {
-  "versionCode": 97,
-  "versionName": "61207.32.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.23/simplecut-61207.32.23.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.23/simplecut-61207.32.23.apk",
-  "sha256": "cc8022e3fd4955df4a621ec37ae344da368913392f42659a4145bd72f57c2766",
+  "versionCode": 98,
+  "versionName": "61207.32.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.24/simplecut-61207.32.24.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.24/simplecut-61207.32.24.apk",
+  "sha256": "2ec8bef38682322a5bbf594683748e0eaba13b4417dfed9a91b8ce6bfdc85b30",
   "package": "com.smh.simplecut",
-  "notes": "스마트 HDR 머릿결 울렁거림·흰 배경 회색화 수정(밝기 지도 2패스 4x4 면적 평균 축소, 세부 과증폭 제거, 음수 노출 이동 차단, 하이라이트 숄더 완화, 통계 시간 안정화) · 분할화면/PIP 축소 클립 사전 축소 보강",
-  "size": 61942570
+  "notes": "신기능 3종 추가: ① 영화 캡쳐 분위기 복제(레터박스·자막 제외, 3영역 색감·피부톤 보호·내 필터 저장) ② 내 영상 3초 훅 자동 앞배치(1.5/2/3초, 1~3순위 추천·원본 무손상) ③ 워터마크 제거(캡컷 엔딩 자동 컷 + 구석 워터마크 반투명 역산/배경 채움)",
+  "size": 62007838
 }
