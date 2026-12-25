@@ -1,7 +1,7 @@
 {
   "packageName": "com.dotgee.quickcopy",
-  "versionCode": 1,
-  "versionName": "61225.0.1",
-  "sha256": "9da1afb20f8dfbc341721257b472e8508567778dd91af8f023ce3d0855594198",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/quickcopy-v61225.0.1/quickcopy-61225.0.1.apk"
+  "versionCode": 2,
+  "versionName": "61225.1.0",
+  "sha256": "d7a58d6ccd027a6984ec9fc56fb2d9acf48881ef4306b8a26f58f7ae8d383e66",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/quickcopy-v61225.1.0/quickcopy-61225.1.0.apk"
 }
