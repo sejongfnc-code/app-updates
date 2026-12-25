@@ -1,10 +1,10 @@
 {
-  "versionCode": 101,
-  "versionName": "61207.32.27",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.27/simplecut-61207.32.27.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.27/simplecut-61207.32.27.apk",
-  "sha256": "6cc9ee7a4f157f7e1c8cb3f29a6b5bfbcbcca35d1c2f361dbf5f64c940d975ed",
+  "versionCode": 102,
+  "versionName": "61207.32.28",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.28/simplecut-61207.32.28.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.28/simplecut-61207.32.28.apk",
+  "sha256": "0ff5f98485560ae4d127e5aaf391d0553ccd45d4d7e60247d04a570a7fa6326b",
   "package": "com.smh.simplecut",
-  "notes": "인물 체형·비율 실시간 GPU 보정(얼굴 V라인·허리 라인·다리 비율) + ASMR 속삭임 강조·바이노럴 3D 공간음향 + 앞/뒤 삭제 버튼 정리 + 자막·화면번역 가림 전체 삭제 보강",
-  "size": 62065666
+  "notes": "앞뒤 클립 자동 화질·색상 통일(기본 ON) + 컷 경계 자연스럽게 잇기, AI 자동 하이라이트 쇼츠 컷, AI 인물 추적 9:16, 사진 색감 복제",
+  "size": 62127630
 }
