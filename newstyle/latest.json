@@ -1,8 +1,8 @@
 {
-  "versionCode": 178,
-  "versionName": "61010.62.31",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.31/newstyle-61010.62.31.apk",
-  "sha256": "a8afac739aefb440278ebdd357819069daf9a33cdd90d760c4ea231f13a66c15",
-  "notes": "키를 길게 눌러 상용구 목록 위아래 끝으로 끌 때 목록이 너무 빨리 지나가 원하는 문구를 고르기 어렵던 문제 수정",
+  "versionCode": 179,
+  "versionName": "61010.62.32",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.32/newstyle-61010.62.32.apk",
+  "sha256": "dd10495aaebab1935354c1700cf8f786068ee891ee914d7d07110581aa88f7c4",
+  "notes": "한글 DEL이 받침 하나만 지우도록 수정하고, DEL을 누르고 있을 때 오타를 지운 뒤 멀쩡한 글자 앞에서 아주 짧게 멈추도록 함",
   "size": 24641069
 }
