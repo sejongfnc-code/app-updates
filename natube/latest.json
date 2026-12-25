@@ -1,8 +1,8 @@
 {
-  "versionCode": 2525,
-  "versionName": "61123.20.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.0/natube-61123.20.0.apk",
-  "sha256": "ec98084fb426560fc4c071550049f8e5c03a1b43d6acef60ca4212052daab7c8",
-  "notes": "기록 왼쪽에 무료영화 버튼. 무료영화는 최신순.",
-  "size": 14720452
+  "versionCode": 2526,
+  "versionName": "61123.20.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.1/natube-61123.20.1.apk",
+  "sha256": "7aeeaa3b98f9068413d0e8b0c4e0f713da0c48f17d9326bb165f8d45a789842c",
+  "notes": "무료영화 버튼을 누르면 앱 안에서 Plex 무료영화를 엽니다. 주소 변경 가능.",
+  "size": 14721188
 }
