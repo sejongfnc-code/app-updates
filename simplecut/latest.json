@@ -1,7 +1,7 @@
 {
-  "package": "com.smh.simplecut",
-  "versionCode": 110,
-  "versionName": "61207.32.36",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.36/simplecut-61207.32.36.apk",
-  "sha256": "0f3a9afe87cd4979eda4a00951949b893b0df08031802560f2124a43fa839193"
+  "versionCode": 111,
+  "versionName": "61207.32.37",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.37/simplecut-61207.32.37.apk",
+  "sha256": "dce6fee3625be16893d9f642cd634de6e4d3f128060b14d641b660b6bebaa4ab",
+  "notes": "필터 미리보기 즉시 반영 · 5초 검은 화면 및 완료 영상 불러오기 멈춤 수정 · 타임라인 스크럽 개선 · '업스케일' 문구 통일"
 }
