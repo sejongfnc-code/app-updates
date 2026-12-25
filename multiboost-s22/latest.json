@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.4.0/MultiBoost-S22-v1.4.0.apk",
-  "sha256": "c6829e1d486e97e246854db53fc8caab753219cace5c7e4ac9bccab0aa760cba",
-  "sizeBytes": 5783479,
-  "releaseNotes": "무료 광고형 전환(보상형 동영상 광고 시청 후 24시간 이용), 대시보드 상단 중간 추천 우리 앱 배너 추가"
+  "versionCode": 8,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.4.1/MultiBoost-S22-v1.4.1.apk",
+  "sha256": "f0a4de932629276098bc9c5e6530f817f87b54ffd3314992fda18504ffc25f52",
+  "sizeBytes": 5783468,
+  "releaseNotes": "스토어용 v1.4.1: 멀티부스트 S22 전용 AdMob 실제 ID 적용 (보상형 동영상 광고 시청 후 24시간 이용, 추천 우리 앱 배너)"
 }
