@@ -1,10 +1,10 @@
 {
-  "versionCode": 99,
-  "versionName": "61207.32.25",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.25/simplecut-61207.32.25.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.25/simplecut-61207.32.25.apk",
-  "sha256": "9f26636a76af843f2c7adee977892468f240ddd52a8f4b2f85b5fa0fb41e48cf",
+  "versionCode": 100,
+  "versionName": "61207.32.26",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.26/simplecut-61207.32.26.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.26/simplecut-61207.32.26.apk",
+  "sha256": "e7f3963a4854501927b2ae7b1e75665cb93497ee13b3ada3ba5693ea0141b1b6",
   "package": "com.smh.simplecut",
-  "notes": "화면 글자 번역 자막·조각난 자막도 '전체 같이 이동'·'위치 모두 적용'으로 한 번에 위치 조정 (기존 프로젝트 포함, 가림 상자 제외)",
-  "size": 62010846
+  "notes": "4K 리마스터 다단계 GPU 복원(디블로킹·시간축 노이즈 제거·경량 CNN 디테일 복원·고비트레이트) + 한국어 자막 완전 자연화(어절·조사 줄바꿈·깜빡임 제거·군말 정리·찾기/바꾸기·합치기/나누기·핵심어 강조·스타일 모두 적용)",
+  "size": 62045434
 }
