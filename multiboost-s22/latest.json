@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 6,
-  "versionName": "1.3.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.3.2/MultiBoost-S22-v1.3.2.apk",
-  "sha256": "23f7e235fd94cba00b937f6798a66762d82b64e24bac00bd5929108ff658946b",
-  "sizeBytes": 2239974,
-  "releaseNotes": "RAM Plus 중복 카드 통합, 인앱 사용설명서 강화, 플레이스토어 출시 준비(AAB)"
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.4.0/MultiBoost-S22-v1.4.0.apk",
+  "sha256": "c6829e1d486e97e246854db53fc8caab753219cace5c7e4ac9bccab0aa760cba",
+  "sizeBytes": 5783479,
+  "releaseNotes": "무료 광고형 전환(보상형 동영상 광고 시청 후 24시간 이용), 대시보드 상단 중간 추천 우리 앱 배너 추가"
 }
