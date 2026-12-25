@@ -1,1 +1,8 @@
-{"versionCode": 2524, "versionName": "61123.19.10", "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.19.10/natube-61123.19.10.apk", "sha256": "594c17b5f755e4c0e7cd4d4d893d29a516061f49c5184bf44378c293c1f0ce51", "notes": "검색 결과 쇼츠에 조회수와 올린 때 표시", "size": 14702953}
+{
+  "versionCode": 2525,
+  "versionName": "61123.20.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.0/natube-61123.20.0.apk",
+  "sha256": "ec98084fb426560fc4c071550049f8e5c03a1b43d6acef60ca4212052daab7c8",
+  "notes": "기록 왼쪽에 무료영화 버튼. 무료영화는 최신순.",
+  "size": 14720452
+}
