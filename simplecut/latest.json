@@ -1,10 +1,10 @@
 {
-  "versionCode": 102,
-  "versionName": "61207.32.28",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.28/simplecut-61207.32.28.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.28/simplecut-61207.32.28.apk",
-  "sha256": "0ff5f98485560ae4d127e5aaf391d0553ccd45d4d7e60247d04a570a7fa6326b",
+  "versionCode": 103,
+  "versionName": "61207.32.29",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.29/simplecut-61207.32.29.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.29/simplecut-61207.32.29.apk",
+  "sha256": "4add39526529783392bd6bfd02f8f6303b13f40c5910600edd5c3999a1f33b78",
   "package": "com.smh.simplecut",
-  "notes": "앞뒤 클립 자동 화질·색상 통일(기본 ON) + 컷 경계 자연스럽게 잇기, AI 자동 하이라이트 쇼츠 컷, AI 인물 추적 9:16, 사진 색감 복제",
-  "size": 62127630
+  "notes": "트렌드 연출 24종(사람 뒤 글자·글자 속 영상·한글 검색) + 영화 효과음·BGM 31종 확충 + 내 효과음 무제한 추가/검색 + 전용 4K AI 허브",
+  "size": 63975810
 }
