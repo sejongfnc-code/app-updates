@@ -1,8 +1,8 @@
 {
-  "versionCode": 2527,
-  "versionName": "61123.20.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.2/natube-61123.20.2.apk",
-  "sha256": "801763427494d9443859ab9aed102e9d9d7fca0985821c6633b85f01415dc604",
-  "notes": "무료영화 웹화면을 데스크톱 버전으로 엽니다. 화면 상태를 저장할 때 앱이 꺼지던 문제를 고쳤습니다.",
-  "size": 14721199
+  "versionCode": 2528,
+  "versionName": "61123.20.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.3/natube-61123.20.3.apk",
+  "sha256": "4dd7c21c9ce2344291ca9e8681b3873ec6c4fc98fdd78bd8638e4bf16475d409",
+  "notes": "무료영화에서 새 창 링크를 같은 화면에서 엽니다. 보호된 영상 재생을 허용합니다.",
+  "size": 14721198
 }
