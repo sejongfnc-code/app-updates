@@ -1,10 +1,10 @@
 {
-  "versionCode": 100,
-  "versionName": "61207.32.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.26/simplecut-61207.32.26.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.26/simplecut-61207.32.26.apk",
-  "sha256": "e7f3963a4854501927b2ae7b1e75665cb93497ee13b3ada3ba5693ea0141b1b6",
+  "versionCode": 101,
+  "versionName": "61207.32.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.27/simplecut-61207.32.27.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.27/simplecut-61207.32.27.apk",
+  "sha256": "6cc9ee7a4f157f7e1c8cb3f29a6b5bfbcbcca35d1c2f361dbf5f64c940d975ed",
   "package": "com.smh.simplecut",
-  "notes": "4K 리마스터 다단계 GPU 복원(디블로킹·시간축 노이즈 제거·경량 CNN 디테일 복원·고비트레이트) + 한국어 자막 완전 자연화(어절·조사 줄바꿈·깜빡임 제거·군말 정리·찾기/바꾸기·합치기/나누기·핵심어 강조·스타일 모두 적용)",
-  "size": 62045434
+  "notes": "인물 체형·비율 실시간 GPU 보정(얼굴 V라인·허리 라인·다리 비율) + ASMR 속삭임 강조·바이노럴 3D 공간음향 + 앞/뒤 삭제 버튼 정리 + 자막·화면번역 가림 전체 삭제 보강",
+  "size": 62065666
 }
