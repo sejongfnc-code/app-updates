@@ -1,8 +1,8 @@
 {
-  "versionCode": 179,
-  "versionName": "61010.62.32",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.32/newstyle-61010.62.32.apk",
-  "sha256": "dd10495aaebab1935354c1700cf8f786068ee891ee914d7d07110581aa88f7c4",
-  "notes": "한글 DEL이 받침 하나만 지우도록 수정하고, DEL을 누르고 있을 때 오타를 지운 뒤 멀쩡한 글자 앞에서 아주 짧게 멈추도록 함",
+  "versionCode": 180,
+  "versionName": "61010.62.33",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.33/newstyle-61010.62.33.apk",
+  "sha256": "06114655ed05e96b3a793db20053b8c8565692b051e2469cb82400615b18e734",
+  "notes": "DEL을 누르고 있을 때 지우는 속도를 이전 속도로 되돌림. 받침 단위 삭제와 오타 뒤 짧은 멈춤은 유지",
   "size": 24641069
 }
