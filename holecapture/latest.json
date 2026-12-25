@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "61212.0.33",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.33/holecapture-61212.0.33.apk",
-  "sha256": "1346e86c6f2b4ff10fc335a96dd099e3deee193013bf77ab5a7b3166a651ed8a",
-  "notes": "61212.0.26 안정판(12/22 기준) 롤백",
-  "size": 43352262
+  "versionCode": 34,
+  "versionName": "61212.0.34",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.34/holecapture-61212.0.34.apk",
+  "sha256": "4e48ae1fa9f699e244a9afdc01445ae945cd7208d51e80503440962bd969b40f",
+  "notes": "61212.0.33(12/22 안정판 0.26 코드) 기준 속도 개선 - 결과 픽셀 동일",
+  "size": 44395802
 }
