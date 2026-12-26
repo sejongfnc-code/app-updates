@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "61010.62.36",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.36/newstyle-61010.62.36.apk",
-  "sha256": "9bffe95d2ad72e1ed745cad77c21a1da35be52727490c23f5a0386c10e8be1e3",
-  "notes": "원본 전용: Shizuku 무터치 자동업뎃 추가(설정 화면 ‘무터치 자동업뎃’ 버튼). DEL 한 번 누르기는 끝 단어만 자모 단위로, 그 앞 글자와 띄어쓰기 뒤는 한 글자씩 지워요. 오타 자동수정: 해즤아→해줘, 가칵→각각. ㄱ을 오른쪽으로 끌면 ㅋㅋㅋㅋㅋㅋ(6개).",
-  "size": 24690473
+  "versionCode": 184,
+  "versionName": "61010.62.37",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.37/newstyle-61010.62.37.apk",
+  "sha256": "d9e433cf8096faee300b0dbfef76b4f0ec469ebb8057e35c188b78587fc16e17",
+  "notes": "원본 전용: Shizuku 없이 레드컷과 같은 방식으로 손 안 대고 자동 업데이트돼요(Android 12 이상). 설정의 '무터치 자동업뎃' 버튼은 없앴어요. DEL 한 번 누르기는 끝 단어만 자모 단위로, 그 앞 글자와 띄어쓰기 뒤는 한 글자씩 지워요. 오타 자동수정: 해즤아→해줘, 가칵→각각. ㄱ을 오른쪽으로 끌면 ㅋㅋㅋㅋㅋㅋ(6개).",
+  "size": 24657489
 }
