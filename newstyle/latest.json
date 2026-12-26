@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "61010.62.38",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.38/newstyle-61010.62.38.apk",
-  "sha256": "a250cb793d53730c4d78e9eccbec4637c81506dd546f7fb5934a3795341612a4",
-  "notes": "DEL 한 번 누르면 글자(음절) 하나를 통째로 지워요. 입력 중인 글자도 통째로 지워져요. 오타 자동수정: 적으히→적응이. 62.37 기능 유지: Shizuku 없이 레드컷 방식 자동 업데이트, ㄱ 드래그 ㅋㅋㅋㅋㅋㅋ, 기존 오타 규칙.",
-  "size": 24657489
+  "versionCode": 186,
+  "versionName": "61010.62.39",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.39/newstyle-61010.62.39.apk",
+  "sha256": "730133babc25a5e6fb4bd57665fb16411e9540bd85ddce8581914af2c2e8c0b2",
+  "notes": "원본 전용: DEL 처음 몇 번은 자음·모음을 하나씩 지우고, 그 뒤로는 한 글자씩 지워요. 설정에서 ON/OFF와 2텀·3텀·4텀·5텀을 고를 수 있어요(기본 ON, 3텀). 실시간 오타 수정 ON/OFF와 내 오타 추가·관리 기능을 추가했어요. DEL 길게 누르기 빠른 반복, 오타 뒤 잠깐 멈춤, 3초 길게 누르면 전체 삭제, 복원 버튼 3개는 그대로예요.",
+  "size": 24673873
 }
