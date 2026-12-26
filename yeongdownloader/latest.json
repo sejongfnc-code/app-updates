@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "61208.0.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.9/yeongdownloader-61208.0.9.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.9/yeongdownloader-61208.0.9.apk",
-  "sha256": "07c0c1ff6091ef6bb5fbe75301ddb8085858a44efe675ec5cbb541524e74bfba",
+  "versionCode": 10,
+  "versionName": "61208.1.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.0/yeongdownloader-61208.1.0.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.0/yeongdownloader-61208.1.0.apk",
+  "sha256": "397fe07be1f8f11c63d31e875d27336fa4a1c64b5c5e9d490e29a5cd6a891277",
   "package": "com.yeongdownloader",
-  "notes": "인스타그램 영상 받기를 고쳤어요. 다운로드 엔진을 최신으로 바꿨고, 목록 카드에 원본 링크가 남아 눌러서 복사할 수 있어요.",
-  "size": 76322925
+  "notes": "인스타그램 로그인을 한 번 해 두면 연령 제한 릴스·스토리도 받을 수 있어요. 업데이트 설치 중 화면이 멈출 수 있던 문제도 고쳤어요.",
+  "size": 76364721
 }
