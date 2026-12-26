@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "61010.62.35",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.35/newstyle-61010.62.35.apk",
-  "sha256": "7e283b9c04ef6abdbfae50c7dceff2d2964aff4d2a4d5668de80dcc7c0b499d2",
-  "notes": "DEL 꾹 누르기 전체 삭제를 2초에서 3초로 변경. 입력 중 명백한 오타 자동수정: 하ㅓ봐→해봐, 해브ㅏ→해봐, 모ㅓㄴ지→뭔지, 박워→바꿔, 이거드→이거도(뒤에 ㄹ이 오면 이거들로 그대로). 해주·이름·멀쩡한 단어·ㅋㅋ/ㅎㅎ/ㅠㅠ/ㅜ ㅜ는 바꾸지 않음.",
-  "size": 24657453
+  "versionCode": 183,
+  "versionName": "61010.62.36",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.36/newstyle-61010.62.36.apk",
+  "sha256": "9bffe95d2ad72e1ed745cad77c21a1da35be52727490c23f5a0386c10e8be1e3",
+  "notes": "원본 전용: Shizuku 무터치 자동업뎃 추가(설정 화면 ‘무터치 자동업뎃’ 버튼). DEL 한 번 누르기는 끝 단어만 자모 단위로, 그 앞 글자와 띄어쓰기 뒤는 한 글자씩 지워요. 오타 자동수정: 해즤아→해줘, 가칵→각각. ㄱ을 오른쪽으로 끌면 ㅋㅋㅋㅋㅋㅋ(6개).",
+  "size": 24690473
 }
