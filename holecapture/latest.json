@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "61212.0.36",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.36/holecapture-61212.0.36.apk",
-  "sha256": "2d3751b39a273aa26d11c2f4d8ccc0cda86db66580fb3b9e00c9c63b5757470a",
-  "notes": "수정할 사진(원본)·수정후 사진(결과)이 안 뜨던 문제 근본 수정(카드 뷰 일치 검사 보강, 불안정한 0.34 미리보기 생략·3초 선처리 제거, 안전한 속도 개선 3종 유지)",
-  "size": 43368638
+  "versionCode": 37,
+  "versionName": "61212.0.37",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.37/holecapture-61212.0.37.apk",
+  "sha256": "2d30340e64ad2637ed8da40780859fb9b025867174345558855c5677610a255e",
+  "notes": "흰 배경 피드 미크롭(릴스 오판) 수정, 인물 머리·머리카락 오지움(edgeBandDisks 오탐) 수정, 세로 사진 검은 머리 띠로 얼굴이 잘리던 문제(LetterboxClean) 수정",
+  "size": 43368646
 }
