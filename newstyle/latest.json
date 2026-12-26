@@ -1,8 +1,8 @@
 {
-  "versionCode": 180,
-  "versionName": "61010.62.33",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.33/newstyle-61010.62.33.apk",
-  "sha256": "06114655ed05e96b3a793db20053b8c8565692b051e2469cb82400615b18e734",
-  "notes": "DEL을 누르고 있을 때 지우는 속도를 이전 속도로 되돌림. 받침 단위 삭제와 오타 뒤 짧은 멈춤은 유지",
-  "size": 24641069
+  "versionCode": 181,
+  "versionName": "61010.62.34",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.34/newstyle-61010.62.34.apk",
+  "sha256": "8e3864a9afcb4db54d9ea49092d3810d3792f0cb018e1b1efe6ebaa60d5a0676",
+  "notes": "DEL 한 번 누르기는 받침·자모 하나씩 지움. DEL 길게 누르기는 이전 속도로 글자 하나씩 지움. DEL 2초 누르면 입력창 전체 삭제. 위쪽 두 노란점 사이에 전체복원·한글자복원·삭제전복원 추가.",
+  "size": 24657453
 }
