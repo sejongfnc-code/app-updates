@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "61208.0.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.8/yeongdownloader-61208.0.8.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.8/yeongdownloader-61208.0.8.apk",
-  "sha256": "98950dd34c84502b2ba5e12c7f5b4cd0148c674cd4518c5615c733cfb9b181f1",
+  "versionCode": 9,
+  "versionName": "61208.0.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.9/yeongdownloader-61208.0.9.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.0.9/yeongdownloader-61208.0.9.apk",
+  "sha256": "07c0c1ff6091ef6bb5fbe75301ddb8085858a44efe675ec5cbb541524e74bfba",
   "package": "com.yeongdownloader",
-  "notes": "이모지가 들어간 제목 때문에 영상 저장이 실패하던 문제를 고쳤어요.",
-  "size": 76403409
+  "notes": "인스타그램 영상 받기를 고쳤어요. 다운로드 엔진을 최신으로 바꿨고, 목록 카드에 원본 링크가 남아 눌러서 복사할 수 있어요.",
+  "size": 76322925
 }
