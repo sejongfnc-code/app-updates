@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "61208.1.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.0/yeongdownloader-61208.1.0.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.0/yeongdownloader-61208.1.0.apk",
-  "sha256": "397fe07be1f8f11c63d31e875d27336fa4a1c64b5c5e9d490e29a5cd6a891277",
+  "versionCode": 11,
+  "versionName": "61208.1.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.1/yeongdownloader-61208.1.1.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.1/yeongdownloader-61208.1.1.apk",
+  "sha256": "431c3241d175708b1d97cab031e05295d2323ef053683759c2a04caa5faf96e9",
   "package": "com.yeongdownloader",
-  "notes": "인스타그램 로그인을 한 번 해 두면 연령 제한 릴스·스토리도 받을 수 있어요. 업데이트 설치 중 화면이 멈출 수 있던 문제도 고쳤어요.",
-  "size": 76364721
+  "notes": "업데이트 설치 화면이 열리지 않던 문제를 고쳤어요.",
+  "size": 76365785
 }
