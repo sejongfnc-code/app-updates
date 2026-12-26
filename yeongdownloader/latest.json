@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "61208.1.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.1/yeongdownloader-61208.1.1.apk",
-  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.1/yeongdownloader-61208.1.1.apk",
-  "sha256": "431c3241d175708b1d97cab031e05295d2323ef053683759c2a04caa5faf96e9",
+  "versionCode": 12,
+  "versionName": "61208.1.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.2/yeongdownloader-61208.1.2.apk",
+  "url": "https://github.com/sejongfnc-code/app-updates/releases/download/yeongdownloader-v61208.1.2/yeongdownloader-61208.1.2.apk",
+  "sha256": "b3867f48e145a35d8e89053cba4a0a2c81a020f3486a970035f8d03fc0e08642",
   "package": "com.yeongdownloader",
-  "notes": "업데이트 설치 화면이 열리지 않던 문제를 고쳤어요.",
-  "size": 76365785
+  "notes": "인스타그램 로그인 화면이 하얗게 비어 보이던 문제를 고쳤어요. 로그인하면 실패했던 인스타 다운로드를 다시 시도해요.",
+  "size": 76377333
 }
