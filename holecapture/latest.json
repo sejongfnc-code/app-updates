@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "61212.0.34",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.34/holecapture-61212.0.34.apk",
-  "sha256": "4e48ae1fa9f699e244a9afdc01445ae945cd7208d51e80503440962bd969b40f",
-  "notes": "61212.0.33(12/22 안정판 0.26 코드) 기준 속도 개선 - 결과 픽셀 동일",
-  "size": 44395802
+  "versionCode": 35,
+  "versionName": "61212.0.35",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.35/holecapture-61212.0.35.apk",
+  "sha256": "af8fee58569db074fe60cdaf4b0a6573748e4c8680c3db5d508572a658fb7b4a",
+  "notes": "'1. no'로 미리 정리한 홀캡쳐가 버려질 때 이전 작업 사진이 사라지던 문제 수정, 원본 미리보기 다시 읽기 보강",
+  "size": 43368642
 }
