@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "61212.2.27",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.2.27/datecatch-61212.2.27.apk",
-  "sha256": "99bb8baf51ad057358746db2d5e101fa76d43cfc76e9984311f7ff3aa70dc4fb",
-  "notes": "네이버 캘린더에 없거나 지운 일정에 시작 전(60·40·20분) 알림이 뜨던 문제를 고쳤어요. 시작 전 알림에 알람 끄기 버튼이 생겼고, 목록에서 지우면 그 일정의 알림도 함께 정리돼요.",
-  "size": 8504795
+  "versionCode": 36,
+  "versionName": "61212.3.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.3.0/datecatch-61212.3.0.apk",
+  "sha256": "a888633bf044ca1496bb6707ddd36593b8a99e351b5f40f1a83dd803026dc60a",
+  "notes": "취소를 누르면 같은 일정의 알림과 3분 재알림이 모두 멈추고 다시 뜨지 않아요. 알림과 화면 카드에 보류 버튼이 생겼어요. 보류를 누르면 지금 알림만 닫히고 3분 뒤 다시 알려드려요.",
+  "size": 8508791
 }
