@@ -1,8 +1,8 @@
 {
-  "versionCode": 128,
-  "versionName": "61111.18.36",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.36/mycatphonehong-61111.18.36.apk",
-  "sha256": "9862b3a9eabddca122fec6b5d02d26d3529dd35d3e11dd67c61f9334521a1be7",
-  "notes": "고양이가 20초 보일 때 직전 4~10초 틈의 0% 프레임에서 먼저 울려 발신이 막히고 30초 잠기던 엇박자를 고쳤어요. 이제 실제로 화면에 보일 때만 충족돼 외출 중 자동 영상통화가 안정적으로 걸려요.",
-  "size": 47916330
+  "versionCode": 130,
+  "versionName": "61111.18.37",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.37/mycatphonehong-61111.18.37.apk",
+  "sha256": "a621310bea12be85449cb464ab559f07431e60a6d902155b8604a9a6378ad1fe",
+  "notes": "보호자 폰(안드로이드 16)에서 통화 대기 서비스가 꺼져 영상통화가 안 오던 문제를 고쳤어요. 이미 켜져 있는 대기 서비스를 다시 켤 때 바로 앞 서비스로 올리지 않아 시스템이 서비스를 종료하던 부분을 막았습니다.",
+  "size": 47916312
 }
