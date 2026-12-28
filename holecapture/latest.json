@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "61212.0.37",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.37/holecapture-61212.0.37.apk",
-  "sha256": "2d30340e64ad2637ed8da40780859fb9b025867174345558855c5677610a255e",
-  "notes": "흰 배경 피드 미크롭(릴스 오판) 수정, 인물 머리·머리카락 오지움(edgeBandDisks 오탐) 수정, 세로 사진 검은 머리 띠로 얼굴이 잘리던 문제(LetterboxClean) 수정",
-  "size": 43368646
+  "versionCode": 38,
+  "versionName": "61212.0.38",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.38/holecapture-61212.0.38.apk",
+  "sha256": "6166a103d4aa46f510ee436983bd142710a3bed4fe3ba1eac29ce2219fdd4fb1",
+  "notes": "간혹 발생하는 캡쳐 실패 3가지 원인 수정: 시스템 일시 오류/창 캡쳐 실패 시 전체 화면 폴백·1회 자동 재시도, 타임아웃 세대 번호·진행 창 복원 보강, 화면 이미지 복사 sRGB 폴백·창 캡쳐 폴백 추가",
+  "size": 43385030
 }
