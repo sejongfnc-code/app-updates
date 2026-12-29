@@ -1,9 +1,9 @@
 {
   "package": "com.smh.simplecut",
-  "versionCode": 126,
-  "versionName": "61207.32.52",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.52/simplecut-61207.32.52.apk",
-  "sha256": "729643a8d770f17dbc4ff6a09f24d282af3cb455f0faba2dd0052b323797b082",
-  "size": 63774679,
-  "notes": "3D 줌은 사진 전용: 메인 화면과 편집 화면의 업스케일 창에서 갤러리 사진을 선택해 보낼 수 있어요. 영상은 보내지 않아요. AI 확장 창을 열면 원본 영상이 선택한 비율의 가운데에 보이고, AI가 채울 바깥 영역이 표시돼요. 편집 화면에서 업스케일·영상 길이 연장·3D 줌 창을 열어도 원본 영상이 위에 계속 보여요."
+  "versionCode": 127,
+  "versionName": "61207.32.53",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.53/simplecut-61207.32.53.apk",
+  "sha256": "9487f2d2f0d8a44efbb6a6ce38d92f3b930afbd3076902406766ed13e540e12e",
+  "size": 63811055,
+  "notes": "신체 효과(26종)·동영상 효과(103종) 캡컷급 개편: 번개 눈·레이저 눈·영혼 이탈·초사이언 번개·불꽃 오라·다중 네온 링·홀로그램·헤일로 블러·화염 프레임·만화 집중선 등 추가. 효과를 누르면 바로 적용되지 않고 위 화면과 예시 카드로 먼저 확인한 뒤 오른쪽 ✓로 적용해요. 선택창을 3열 넓은 화면으로 키웠어요."
 }
