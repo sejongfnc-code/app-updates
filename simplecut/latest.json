@@ -1,7 +1,9 @@
 {
   "package": "com.smh.simplecut",
-  "versionCode": 124,
-  "versionName": "61207.32.50",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.50/simplecut-61207.32.50.apk",
-  "sha256": "040344010e91d86d90de8de59d5bbb0ba06e958189bcf836b63ecc08e5e0542e"
+  "versionCode": 125,
+  "versionName": "61207.32.51",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.51/simplecut-61207.32.51.apk",
+  "sha256": "11c2c2e5f44ce5cf1e403eb8366c77cff03a2e68426adb24ff901b5da4c0e4b6",
+  "size": 63748723,
+  "notes": "AI 기능 정리: 시선 맞춤·음성 아이솔레이션·평면 3D 줌 제거, Colab AI 확장(정밀 모드)·영상 길이 연장·진짜 3D 줌 추가, 대본 기반 편집 및 군말 실제 영상·오디오 컷 지원, 상업용 라이선스(Apache 2.0) 모델 정비"
 }
