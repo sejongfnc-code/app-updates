@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 12,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.2/MultiBoost-S22-v1.6.2.apk",
-  "sha256": "34aad14a5ecec707855e1f0eda01bd29b38b9aef0da708514414366cc47acf86",
-  "sizeBytes": 15241798,
-  "releaseNotes": "v1.6.2: 끄기/정리 때 백그라운드 실행 권한을 default 로 되돌려 제한되던 문제 수정, 항상 allow. 사용자 앱 백그라운드 제한 전체 해제 및 유지, 텔레그램 등 메신저 절전 예외·am kill 제외, 스냅샷 정리"
+  "versionCode": 13,
+  "versionName": "1.6.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.3/MultiBoost-S22-v1.6.3.apk",
+  "sha256": "ebe098d1dc853b51d8730b95559d61d01d7b95fbab1bd3745d28f0c9b362a4a9",
+  "sizeBytes": 15258184,
+  "releaseNotes": "v1.6.3: 원터치 Shizuku 자동 시작 안정화(Android 16 설정 redaction·spake2 R8 보존·페어링 만료 방지), 1회 페어링 후 자동 연결·부스트 적용, OFF 시 권한 보유할 때만 개발자 옵션 스위치 OFF, Shizuku 미연결 시 설정 모드 즉시 적용"
 }
