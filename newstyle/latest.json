@@ -1,8 +1,8 @@
 {
-  "versionCode": 189,
-  "versionName": "61010.62.42",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.42/newstyle-61010.62.42.apk",
-  "sha256": "5523affe13c7fd9eaac8d4f9b5d9dffd739a1ade37442cf11088dc46b54dce4c",
-  "notes": "원본 전용: 키를 누를 때 아주 작고 짧은 터치음이 나요. 설정 화면의 ‘키 누를 때 진동’ 바로 아래 ‘키 터치음’에서 켜고 끌 수 있어요(기본 ON). 좌우 화살표 소리는 그대로예요.",
-  "size": 24692273
+  "versionCode": 190,
+  "versionName": "61010.62.43",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.43/newstyle-61010.62.43.apk",
+  "sha256": "01b66a9eb6821e3703b7757e9d32cf353641354aa7588298c2a12567994e68bc",
+  "notes": "원본 전용: 키 터치음을 더 작고 짧은 고음의 ‘킷’ 소리로 바꿨어요.",
+  "size": 24691389
 }
