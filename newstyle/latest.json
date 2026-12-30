@@ -1,8 +1,8 @@
 {
-  "versionCode": 192,
-  "versionName": "61010.62.45",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.45/newstyle-61010.62.45.apk",
-  "sha256": "170687c03fd5f5be8c3ae2d987ac6a2f49d98fc58a8f8fedb6ea03f81ef54529",
-  "notes": "원본 전용: 키 터치음을 더 작고 부드러운 새 소리 5종(키·사뿐·보송·도닥·포근)으로 바꿨어요.",
-  "size": 24698430
+  "versionCode": 193,
+  "versionName": "61010.62.46",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.46/newstyle-61010.62.46.apk",
+  "sha256": "bcad38d650ed9f7aab1e4df6a4b189fc6b6579cd3d43a7f2197a8491d6570c22",
+  "notes": "원본 전용: 설정 화면을 열면 맨 위에 업데이트 확인·다운로드 진행률·설치 상태가 바로 표시되고, 스크롤해도 계속 보여요.",
+  "size": 24714814
 }
