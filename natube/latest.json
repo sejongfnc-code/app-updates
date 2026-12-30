@@ -1,8 +1,8 @@
 {
-  "versionCode": 2528,
-  "versionName": "61123.20.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.3/natube-61123.20.3.apk",
-  "sha256": "4dd7c21c9ce2344291ca9e8681b3873ec6c4fc98fdd78bd8638e4bf16475d409",
-  "notes": "무료영화에서 새 창 링크를 같은 화면에서 엽니다. 보호된 영상 재생을 허용합니다.",
-  "size": 14721198
+  "versionCode": 2530,
+  "versionName": "61123.20.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.4/natube-61123.20.4.apk",
+  "sha256": "5118e5a01b5a8c729b5df75508bc728e44288a3a4f1f342e8edd68050ededccb",
+  "notes": "와이파이 스마트TV 전송(Google Cast v2 + DLNA/UPnP) 추가. 영상 상세 화면 오른쪽 TV OFF/ON 버튼으로 같은 와이파이 TV에 바로 재생합니다.",
+  "size": 14754285
 }
