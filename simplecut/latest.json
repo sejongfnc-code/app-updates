@@ -1,9 +1,9 @@
 {
   "package": "com.smh.simplecut",
-  "versionCode": 129,
-  "versionName": "61207.32.55",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.55/simplecut-61207.32.55.apk",
-  "sha256": "40d0d1ca736be419d5d10af864fc6245631413220a3c80df549bb38430b18aef",
-  "size": 70094308,
-  "notes": "영상을 분할한 직후 미리보기에 '미리보기를 못 만들었어요'가 뜨던 문제를 고쳤어요. 원본 영상을 읽을 수 있는데 재생기 오류만 난 경우에는 '원본 영상 다시 연결' 버튼이 보이지 않아요."
+  "versionCode": 130,
+  "versionName": "61207.32.56",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/simplecut-v61207.32.56/simplecut-61207.32.56.apk",
+  "sha256": "01de7424ca0be31a78cb61af6f94b733501b7c817b1886b6962e5a974d621f82",
+  "size": 70106256,
+  "notes": "영상을 분할한 직후 미리보기가 버벅이거나 '미리보기를 못 만들었어요'가 뜨고 뒷부분이 안 보이던 문제를 고쳤어요. 단순 분할에서는 재생기를 다시 만들지 않고, 재생기 교체 시 이전 재생기를 먼저 완전히 해제하며, 합성 재생기 오류가 나면 기본 재생기로 자동 전환해요."
 }
