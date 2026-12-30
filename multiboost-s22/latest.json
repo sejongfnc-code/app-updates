@@ -3,7 +3,7 @@
   "versionCode": 12,
   "versionName": "1.6.2",
   "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.2/MultiBoost-S22-v1.6.2.apk",
-  "sha256": "a6fc047266e542e8bcdd4ded72a9e72c03e4d3721250bae13a61d486fea6abe0",
-  "sizeBytes": 15241789,
+  "sha256": "34aad14a5ecec707855e1f0eda01bd29b38b9aef0da708514414366cc47acf86",
+  "sizeBytes": 15241798,
   "releaseNotes": "v1.6.2: 끄기/정리 때 백그라운드 실행 권한을 default 로 되돌려 제한되던 문제 수정, 항상 allow. 사용자 앱 백그라운드 제한 전체 해제 및 유지, 텔레그램 등 메신저 절전 예외·am kill 제외, 스냅샷 정리"
 }
