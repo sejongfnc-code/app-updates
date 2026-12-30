@@ -1,8 +1,8 @@
 {
-  "versionCode": 2530,
-  "versionName": "61123.20.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.4/natube-61123.20.4.apk",
-  "sha256": "5118e5a01b5a8c729b5df75508bc728e44288a3a4f1f342e8edd68050ededccb",
-  "notes": "와이파이 스마트TV 전송(Google Cast v2 + DLNA/UPnP) 추가. 영상 상세 화면 오른쪽 TV OFF/ON 버튼으로 같은 와이파이 TV에 바로 재생합니다.",
-  "size": 14754285
+  "versionCode": 2531,
+  "versionName": "61123.20.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.5/natube-61123.20.5.apk",
+  "sha256": "9545bab29c4f500677dd805323617f782b80762249f12c64d266cbe9712b8447",
+  "notes": "TV 전송 수정: 프록시 HTTP 응답 헤더를 바로잡고, TV를 누른 뒤 연결 진행과 오류 메시지를 바로 보여 줍니다.",
+  "size": 14754303
 }
