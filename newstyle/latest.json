@@ -1,8 +1,8 @@
 {
-  "versionCode": 190,
-  "versionName": "61010.62.43",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.43/newstyle-61010.62.43.apk",
-  "sha256": "01b66a9eb6821e3703b7757e9d32cf353641354aa7588298c2a12567994e68bc",
-  "notes": "원본 전용: 키 터치음을 더 작고 짧은 고음의 ‘킷’ 소리로 바꿨어요.",
-  "size": 24691389
+  "versionCode": 191,
+  "versionName": "61010.62.44",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.44/newstyle-61010.62.44.apk",
+  "sha256": "02c5b06891d4d10c9af0d84d74f1cb2aa4fc7149e838615f3cdb703c45838708",
+  "notes": "원본 전용: 키 터치음의 울림을 없애고 짧게 끝나는 ‘낏’ 소리로 바꿨어요. 설정의 키 터치음에서 낏·틱·톡·착·딸깍 중 하나를 고를 수 있어요.",
+  "size": 24698622
 }
