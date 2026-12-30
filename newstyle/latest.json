@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "61010.62.41",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.41/newstyle-61010.62.41.apk",
-  "sha256": "115faa7ff675ca02f204675752c95503d3d90d462efc6fe1a1c440cacfbc990a",
-  "notes": "원본 전용: 오타 추가·관리 창에서 오타를 추가하거나 창을 다시 열면 맨 위로 이동하고 오타 입력칸에 바로 입력할 수 있어요. 삭제할 때는 보던 위치를 유지해요.",
-  "size": 24673873
+  "versionCode": 189,
+  "versionName": "61010.62.42",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.42/newstyle-61010.62.42.apk",
+  "sha256": "5523affe13c7fd9eaac8d4f9b5d9dffd739a1ade37442cf11088dc46b54dce4c",
+  "notes": "원본 전용: 키를 누를 때 아주 작고 짧은 터치음이 나요. 설정 화면의 ‘키 누를 때 진동’ 바로 아래 ‘키 터치음’에서 켜고 끌 수 있어요(기본 ON). 좌우 화살표 소리는 그대로예요.",
+  "size": 24692273
 }
