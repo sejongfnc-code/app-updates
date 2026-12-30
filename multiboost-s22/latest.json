@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 9,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.5.0/MultiBoost-S22-v1.5.0.apk",
-  "sha256": "d42f9814f78c9b395dfb0561d2cf0291d8c6768210f4afc53fa3456da3becba0",
-  "sizeBytes": 5816225,
-  "releaseNotes": "v1.5.0: 원터치 부스트 통합, 앱 잠금/동결 제거(am kill 안전 정리), 자사·사이드로드·최근30일·금융·포그라운드 자동 보호, 최초 스냅샷 100% 원복, 구버전 잠긴 앱 자동 해제, 은행앱 사용 모드"
+  "versionCode": 10,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.0/MultiBoost-S22-v1.6.0.apk",
+  "sha256": "f89184baa1b0b32a91c82b525ee4af97a6e37d4172b5976568258d933621e97a",
+  "sizeBytes": 15225256,
+  "releaseNotes": "v1.6.0: 10분 미사용 시 자동 끄기(화면 10분 연속 꺼짐 → 전체 원복), 끌 때 확인창 없이 원상복구 후 무선·USB 디버깅·개발자 옵션 끄기(은행앱 사용 가능, 토글 기본 ON), 앱 안에서 Shizuku 자동 연결·시작(WRITE_SECURE_SETTINGS + 내장 무선 ADB, 처음 1회 페어링), Shizuku 없이 설정 원복"
 }
