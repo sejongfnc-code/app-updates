@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 13,
-  "versionName": "1.6.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.3/MultiBoost-S22-v1.6.3.apk",
-  "sha256": "ebe098d1dc853b51d8730b95559d61d01d7b95fbab1bd3745d28f0c9b362a4a9",
-  "sizeBytes": 15258184,
-  "releaseNotes": "v1.6.3: 원터치 Shizuku 자동 시작 안정화(Android 16 설정 redaction·spake2 R8 보존·페어링 만료 방지), 1회 페어링 후 자동 연결·부스트 적용, OFF 시 권한 보유할 때만 개발자 옵션 스위치 OFF, Shizuku 미연결 시 설정 모드 즉시 적용"
+  "versionCode": 14,
+  "versionName": "1.6.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.4/MultiBoost-S22-v1.6.4.apk",
+  "sha256": "7bb39bcdaf8383b030f70391df0e64c7f45305a8d03eebad0b25cd95223c7d2b",
+  "sizeBytes": 15274570,
+  "releaseNotes": "v1.6.4: 미페어링 시 켜기에서 1회 페어링 안내(나중에 그냥 켜기 선택 가능), 페어링 후 Shizuku 권한 부여 및 전체 부스트 전환, 멀티부스트 자동 복귀"
 }
