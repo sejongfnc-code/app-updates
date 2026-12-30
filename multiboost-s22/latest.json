@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 11,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.1/MultiBoost-S22-v1.6.1.apk",
-  "sha256": "7cace4004811f24b3d4fee54da552ccbc2e3e0c0906219e0e61cb0be416f7726",
-  "sizeBytes": 15241796,
-  "releaseNotes": "v1.6.1: 페어링을 Shizuku 방식으로 변경(알림의 '코드 입력'으로 페어링 창을 띄운 채 코드 입력), Shizuku 13.5/13.6 시작 명령 보강, 내장 ADB 명령 시간 제한, 설정 직접 쓰기 반영 확인, 자동 시작 실패 시 디버깅 켜짐 안내"
+  "versionCode": 12,
+  "versionName": "1.6.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.2/MultiBoost-S22-v1.6.2.apk",
+  "sha256": "a6fc047266e542e8bcdd4ded72a9e72c03e4d3721250bae13a61d486fea6abe0",
+  "sizeBytes": 15241789,
+  "releaseNotes": "v1.6.2: 끄기/정리 때 백그라운드 실행 권한을 default 로 되돌려 제한되던 문제 수정, 항상 allow. 사용자 앱 백그라운드 제한 전체 해제 및 유지, 텔레그램 등 메신저 절전 예외·am kill 제외, 스냅샷 정리"
 }
