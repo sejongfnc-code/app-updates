@@ -1,9 +1,9 @@
 {
   "packageName": "com.dotgee.multiboost",
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.0/MultiBoost-S22-v1.6.0.apk",
-  "sha256": "f89184baa1b0b32a91c82b525ee4af97a6e37d4172b5976568258d933621e97a",
-  "sizeBytes": 15225256,
-  "releaseNotes": "v1.6.0: 10분 미사용 시 자동 끄기(화면 10분 연속 꺼짐 → 전체 원복), 끌 때 확인창 없이 원상복구 후 무선·USB 디버깅·개발자 옵션 끄기(은행앱 사용 가능, 토글 기본 ON), 앱 안에서 Shizuku 자동 연결·시작(WRITE_SECURE_SETTINGS + 내장 무선 ADB, 처음 1회 페어링), Shizuku 없이 설정 원복"
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.6.1/MultiBoost-S22-v1.6.1.apk",
+  "sha256": "7cace4004811f24b3d4fee54da552ccbc2e3e0c0906219e0e61cb0be416f7726",
+  "sizeBytes": 15241796,
+  "releaseNotes": "v1.6.1: 페어링을 Shizuku 방식으로 변경(알림의 '코드 입력'으로 페어링 창을 띄운 채 코드 입력), Shizuku 13.5/13.6 시작 명령 보강, 내장 ADB 명령 시간 제한, 설정 직접 쓰기 반영 확인, 자동 시작 실패 시 디버깅 켜짐 안내"
 }
