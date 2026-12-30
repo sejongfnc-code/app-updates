@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "61024.29.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.9/gongpon-cctv-hong-share-61024.29.9-vc64.apk",
-  "sha256": "a9b41e2eb97cc36da3c63a3cfb1f7435541ef9b1a5b4a0c7f7c41f30a85babbc",
-  "size": 43371403,
-  "sizeBytes": 43371403,
-  "notes": "뷰어 고우선 FCM 푸시 수신·토큰 등록·중복 알림 방지, 뷰어 배터리 절전 예외 요청 및 삼성 '절전 예외 앱' 안내 팝업(ON/OFF 버튼·왼쪽 위 X 닫기), 화면 꺼짐 알림 채널 보강"
+  "versionCode": 65,
+  "versionName": "61024.29.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.10/gongpon-cctv-hong-share-61024.29.10-vc65.apk",
+  "sha256": "e16cde92746c2ad9b3e28d54227335e4f724c648c874a0a56e436f2c947205d7",
+  "size": 43371399,
+  "sizeBytes": 43371399,
+  "notes": "실시간 영상 연결 안정화"
 }
