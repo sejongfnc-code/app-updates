@@ -1,8 +1,8 @@
 {
-  "versionCode": 187,
-  "versionName": "61010.62.40",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.40/newstyle-61010.62.40.apk",
-  "sha256": "b618e57d4ba9dff5235e0eb1124a3972317ea090a965617d35c4f058ff044f21",
-  "notes": "원본 전용: 키보드 입력과 DEL 삭제 때 입력창과 설정을 반복해서 읽던 부분을 줄여 입력 지연과 버벅임을 개선했어요. 실시간 오타 수정, 내 오타 등록, DEL 2~5텀, 3초 전체 삭제, 복원 버튼 3개, 자동 업데이트는 그대로예요.",
+  "versionCode": 188,
+  "versionName": "61010.62.41",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/newstyle-v61010.62.41/newstyle-61010.62.41.apk",
+  "sha256": "115faa7ff675ca02f204675752c95503d3d90d462efc6fe1a1c440cacfbc990a",
+  "notes": "원본 전용: 오타 추가·관리 창에서 오타를 추가하거나 창을 다시 열면 맨 위로 이동하고 오타 입력칸에 바로 입력할 수 있어요. 삭제할 때는 보던 위치를 유지해요.",
   "size": 24673873
 }
