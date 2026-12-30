@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "61024.29.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.8/gongpon-cctv-hong-share-61024.29.8-vc63.apk",
-  "sha256": "5073339f7835af389908da4f6b0508b9ed6512db3602dd3fbf733ba78bbe2434",
-  "size": 43298983,
-  "sizeBytes": 43298983,
-  "notes": "알람 즉시 스냅샷(알림창 사진·기록 썸네일·로컬 저장), 블랙박스식 9초 빠른 클립 저장·직결 재생, 타임라인 파랑 클리핑·10분 공백 제거로 노랑/빨강 즉시 표시, 20분 숨김 무장 제거(60초 예측 쿨다운) 및 사람·소리 분리"
+  "versionCode": 64,
+  "versionName": "61024.29.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.9/gongpon-cctv-hong-share-61024.29.9-vc64.apk",
+  "sha256": "a9b41e2eb97cc36da3c63a3cfb1f7435541ef9b1a5b4a0c7f7c41f30a85babbc",
+  "size": 43371403,
+  "sizeBytes": 43371403,
+  "notes": "뷰어 고우선 FCM 푸시 수신·토큰 등록·중복 알림 방지, 뷰어 배터리 절전 예외 요청 및 삼성 '절전 예외 앱' 안내 팝업(ON/OFF 버튼·왼쪽 위 X 닫기), 화면 꺼짐 알림 채널 보강"
 }
