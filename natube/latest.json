@@ -1,8 +1,8 @@
 {
-  "versionCode": 2545,
-  "versionName": "61123.20.19",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.19/natube-61123.20.19.apk",
-  "sha256": "8677105cc833edc932eb7f31ad591a925bcba9f5d6a4474eb32c3417193dae1e",
-  "notes": "TV 연결 중 화면이 꺼져 있거나 잠겨 있어도 소리업 두 번은 다음 영상, 소리다운 두 번은 이전 영상으로 넘어갑니다. 두 번 누르는 시간을 0.55초로 늘렸습니다.",
-  "size": 14837452
+  "versionCode": 2546,
+  "versionName": "61123.20.20",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.20/natube-61123.20.20.apk",
+  "sha256": "620910581075fa471e8fd216234f7cb00544402546ed6260b2c617ba8739914f",
+  "notes": "메인창 아래 미니 플레이어의 X를 누르면 재생이 멈추고 창이 닫히며, 다시 저절로 열리지 않도록 수정했습니다.",
+  "size": 14837456
 }
