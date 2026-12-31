@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "61024.29.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.10/gongpon-cctv-hong-share-61024.29.10-vc65.apk",
-  "sha256": "e16cde92746c2ad9b3e28d54227335e4f724c648c874a0a56e436f2c947205d7",
-  "size": 43371399,
-  "sizeBytes": 43371399,
-  "notes": "실시간 영상 연결 안정화"
+  "versionCode": 66,
+  "versionName": "61024.29.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.11/gongpon-cctv-hong-share-61024.29.11-vc66.apk",
+  "sha256": "ab0775f25c7ad027d39d8834e746cb15110afd07b89e8e0b89f0e02222968c07",
+  "size": 43371403,
+  "sizeBytes": 43371403,
+  "notes": "알림을 누르면 새 사람 움직임 영상이 열리고, 움직임 기록 목록에 새 감지가 바로 표시됩니다"
 }
