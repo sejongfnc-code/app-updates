@@ -1,0 +1,9 @@
+{
+  "package": "com.dotgee.myjarvis",
+  "versionCode": 1,
+  "versionName": "61231.0.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v61231.0.1/myjarvis-61231.0.1.apk",
+  "sha256": "5720054ce5113834dbb9fcdd25f13918b6a84ad0ecb2938761c72035de8846e9",
+  "size": 15758609,
+  "notes": "내 폰 안의 자비스(MyJarvis) 원본 프로토타입 첫 릴리스: 이어폰 통화 모드, 2단 하이브리드 AI 두뇌, Room+FTS5 기억 금고, 카톡·문자 말투 학습 & RemoteInput 답장, 한국어 OCR, 뉴스타일로 호환 타자 자동완성, 아라팀장 브리지"
+}
