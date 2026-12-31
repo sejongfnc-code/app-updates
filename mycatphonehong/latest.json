@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "61111.18.39",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.39/mycatphonehong-61111.18.39.apk",
-  "sha256": "9c7ea10eb1e21f8c7964a62b117403e5720e73eb3737ebc013bd547923980a9f",
-  "notes": "보호자 폰에서 영상통화를 거절했는데 같은 전화가 다시 떠서 한 번 더 울리던 문제를 고쳤어요. 다른 동작은 그대로예요.",
-  "size": 47932705
+  "versionCode": 136,
+  "versionName": "61111.18.40",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.40/mycatphonehong-61111.18.40.apk",
+  "sha256": "67db0e517e629d4de819bbaa597b52221a79b667e6d884b358419b368c039e59",
+  "notes": "냥폰 알림 소리를 짧은 고양이 '먀~' 소리로 바꿨어요. 영상통화 벨소리는 그대로예요.",
+  "size": 47940860
 }
