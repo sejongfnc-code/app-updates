@@ -1,12 +1,12 @@
 {
   "packageName": "com.dotgee.multiboost",
   "edition": "hong",
-  "versionCode": 27,
-  "versionName": "1.7.7-hong",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.7-hong/MultiBoost-S22-v1.7.7-hong.apk",
-  "sha256": "bef36e6c1003a8e3256554365ce60b2bde7a787ff792808ad578f74818f33936",
-  "sizeBytes": 15501190,
+  "versionCode": 28,
+  "versionName": "1.7.8-hong",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.8-hong/MultiBoost-S22-v1.7.8-hong.apk",
+  "sha256": "b2e401089fdffcd8b44f9acdf87deebeca31323ee749713f0fa0634e769e3f2f",
+  "sizeBytes": 15501199,
   "minSdk": 29,
-  "publishedAt": "2026-12-31T10:37:04Z",
-  "releaseNotes": "성공 전기 효과가 소리만 나고 보이지 않던 문제 수정, 바깥에서 모여 응집되는 하얀 번개 효과"
+  "publishedAt": "2026-12-31T10:43:10Z",
+  "releaseNotes": "앱을 다시 열 때와 네트워크 재연결 시에도 자동 업데이트 확인, 주기 확인 1시간, 부스트 전환이 끝난 뒤 설치"
 }
