@@ -1,8 +1,8 @@
 {
-  "versionCode": 2543,
-  "versionName": "61123.20.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.17/natube-61123.20.17.apk",
-  "sha256": "3504ecd37a98c2faed2e6c486a370a1cf9a9ff43b7ae5be2510cdd7200487322",
-  "notes": "TV 연결 중 폰이 백그라운드이거나 화면이 꺼져도 TV 재생이 멈추지 않게 유지하고, 폰 볼륨키로 TV 볼륨을 조절합니다. 업데이트 설치 창이 한 번에 뜨도록 개선했습니다.",
-  "size": 14821061
+  "versionCode": 2544,
+  "versionName": "61123.20.18",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.18/natube-61123.20.18.apk",
+  "sha256": "38a1109466200cfd2d55fd901738ea457e567fe8db5bdb3333acc494cdb7c47a",
+  "notes": "상태창에서 TV 영상 이전/일시정지·재생/다음을 바로 누를 수 있고, 홍튜브를 켜 놓고 TV로 볼 때 소리업 두 번은 다음 영상, 소리다운 두 번은 이전 영상으로 넘어갑니다.",
+  "size": 14821077
 }
