@@ -1,8 +1,8 @@
 {
-  "versionCode": 2535,
-  "versionName": "61123.20.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.9/natube-61123.20.9.apk",
-  "sha256": "bc42cf7521650bd0667be62d49455e43e487cc91cc467eb258c6f4263d5f50f2",
-  "notes": "TV 전송 HLS 세그먼트 오분류 수정: 유튜브 hls_playlist 경로의 영상 조각을 재생목록으로 잘못 보내던 문제를 고쳤습니다.",
-  "size": 14754296
+  "versionCode": 2536,
+  "versionName": "61123.20.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.10/natube-61123.20.10.apk",
+  "sha256": "a40b9b38616c3419947e66335f5b25fca915dbdc751a442dea740c331884ea23",
+  "notes": "TV 전송 방식 전환: Cast TV에서 유튜브 앱으로 영상을 바로 열어 빠르게 재생합니다.",
+  "size": 14770693
 }
