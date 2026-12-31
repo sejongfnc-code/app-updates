@@ -1,8 +1,8 @@
 {
-  "versionCode": 2539,
-  "versionName": "61123.20.13",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.13/natube-61123.20.13.apk",
-  "sha256": "5437262160a419fb452bd47ea533e550dfb0f14ba53fde59af49661b948f3a18",
-  "notes": "TV 다음/이전 영상 튕김 수정(세션 유지), 한국어·원본 음성 우선, 1080p 화질 상향, 4스레드 병렬 다운로드+다음 영상 미리받기, 메인 홈 당겨서 새로고침 리셋",
-  "size": 14788261
+  "versionCode": 2540,
+  "versionName": "61123.20.14",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.14/natube-61123.20.14.apk",
+  "sha256": "7792fac337209e467d404b9678854f7804c34e69384380e006601c8f295c1174",
+  "notes": "TV 다음 영상 미리받기 이어쓰기(6워커 병렬), 최소 1080p 화질 유지, 나갔다 와도 TV ON 패널 열림 유지, 영화줄거리/뮤비 등 비슷한 성향 추천 우선",
+  "size": 14804650
 }
