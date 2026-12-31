@@ -1,8 +1,8 @@
 {
-  "versionCode": 2544,
-  "versionName": "61123.20.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.18/natube-61123.20.18.apk",
-  "sha256": "38a1109466200cfd2d55fd901738ea457e567fe8db5bdb3333acc494cdb7c47a",
-  "notes": "상태창에서 TV 영상 이전/일시정지·재생/다음을 바로 누를 수 있고, 홍튜브를 켜 놓고 TV로 볼 때 소리업 두 번은 다음 영상, 소리다운 두 번은 이전 영상으로 넘어갑니다.",
-  "size": 14821077
+  "versionCode": 2545,
+  "versionName": "61123.20.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.19/natube-61123.20.19.apk",
+  "sha256": "8677105cc833edc932eb7f31ad591a925bcba9f5d6a4474eb32c3417193dae1e",
+  "notes": "TV 연결 중 화면이 꺼져 있거나 잠겨 있어도 소리업 두 번은 다음 영상, 소리다운 두 번은 이전 영상으로 넘어갑니다. 두 번 누르는 시간을 0.55초로 늘렸습니다.",
+  "size": 14837452
 }
