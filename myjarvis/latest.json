@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "70101.0.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.3/myjarvis-70101.0.3.apk",
-  "sha256": "35dbe45f1cc867fcaa85418c6bb7c20ecf1e36195157e8f862670e1ff1111751",
-  "notes": "자비스 70101.0.3 — 상단 4칸 균등 탭 바, 1분 초기 학습 원탭 자동 실행, 동문서답 원천 차단, 무료 Gemini AI 연결 및 테스트"
+  "versionCode": 5,
+  "versionName": "70101.0.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.4/myjarvis-70101.0.4.apk",
+  "sha256": "e906c42e28e288db08b0f9f43efe87e3c579d974b0ddfe9c57eee8ae846961f5",
+  "notes": "자비스 70101.0.4 — 첫 화면·폰 학습 탭에 제한된 설정 3단계 세트 버튼(1 접근성 설정 열기 → 2 앱 정보 열기 → 3 카톡·알림 접근 켜기 → 4 학습), 자동 업데이트 설치 창 표시 수정, 업데이트 확인 캐시 방지"
 }
