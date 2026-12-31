@@ -1,8 +1,8 @@
 {
-  "versionCode": 2548,
-  "versionName": "61123.20.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.22/natube-61123.20.22.apk",
-  "sha256": "a572ebfc950384005950c35a595ca6a09478a2a499aa1f27877c3f1c185ce1f2",
-  "notes": "유튜브 임시 차단을 줄이기 위해 다음 영상 미리받기를 없애고 TV 다운로드 요청을 순차적으로 줄였습니다. 유튜브가 로그인 확인을 요구하면 재시도하지 않고 중단하며, 홈 새로고침에 5초 대기를 적용했습니다.",
-  "size": 14837455
+  "versionCode": 2549,
+  "versionName": "61123.20.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.23/natube-61123.20.23.apk",
+  "sha256": "93917558c37eff7153651ef44f610e5d2172b62eb44e8a611a33d6ec3d2f869f",
+  "notes": "와이파이에서 유튜브 봇 확인 차단이 감지되면 TV 연결은 와이파이에 유지한 채 유튜브 요청과 영상 다운로드만 폰 모바일 데이터(5G/LTE) IP로 자동 우회합니다.",
+  "size": 14837460
 }
