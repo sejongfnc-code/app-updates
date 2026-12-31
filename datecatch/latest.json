@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "61212.3.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.3.0/datecatch-61212.3.0.apk",
-  "sha256": "a888633bf044ca1496bb6707ddd36593b8a99e351b5f40f1a83dd803026dc60a",
-  "notes": "취소를 누르면 같은 일정의 알림과 3분 재알림이 모두 멈추고 다시 뜨지 않아요. 알림과 화면 카드에 보류 버튼이 생겼어요. 보류를 누르면 지금 알림만 닫히고 3분 뒤 다시 알려드려요.",
+  "versionCode": 37,
+  "versionName": "61212.3.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.3.1/datecatch-61212.3.1.apk",
+  "sha256": "c1a0873330b65e61e75096582e65f0585ff4641ece208e9abf7f8ea45f7a1a83",
+  "notes": "배송·택배 안내 문자는 일정으로 띄우지 않아요. 14시~16시처럼 범위로 적힌 시간은 시작 시간의 일정 하나로 잡아요. 한 글에서 나온 일정 중 하나를 취소하면 같은 글의 나머지 일정도 함께 취소되고 알림과 3분 재알림이 멈춰요.",
   "size": 8508791
 }
