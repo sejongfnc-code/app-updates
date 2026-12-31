@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "61111.18.38",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.38/mycatphonehong-61111.18.38.apk",
-  "sha256": "9dce36bf2ba19dd8d85f20ba983c17bec3105b4d50075ce3e6b0c93a29ada496",
-  "notes": "놀이 영상을 54개에서 148개로 늘리고 공 영상 종류를 추가했어요. 비슷한 영상은 한 묶음으로 보고 번갈아 틀며, 종류 순서는 한 바퀴마다 새로 섞어서 같은 종류가 연달아 나오지 않게 했어요.",
+  "versionCode": 134,
+  "versionName": "61111.18.39",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.39/mycatphonehong-61111.18.39.apk",
+  "sha256": "9c7ea10eb1e21f8c7964a62b117403e5720e73eb3737ebc013bd547923980a9f",
+  "notes": "보호자 폰에서 영상통화를 거절했는데 같은 전화가 다시 떠서 한 번 더 울리던 문제를 고쳤어요. 다른 동작은 그대로예요.",
   "size": 47932705
 }
