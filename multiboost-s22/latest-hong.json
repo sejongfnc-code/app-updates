@@ -1,12 +1,12 @@
 {
   "packageName": "com.dotgee.multiboost",
   "edition": "hong",
-  "versionCode": 25,
-  "versionName": "1.7.5-hong",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.5-hong/MultiBoost-S22-v1.7.5-hong.apk",
-  "sha256": "846a2b5af84ee8052d0bac79f44453acc95cd44b04711f3a3128cfa2445a5b32",
-  "sizeBytes": 15501201,
+  "versionCode": 26,
+  "versionName": "1.7.6-hong",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.6-hong/MultiBoost-S22-v1.7.6-hong.apk",
+  "sha256": "58c4942aeeb8d781fac750d5e24728cb5c199e1d71dd61878dcd3a391b88b19a",
+  "sizeBytes": 15501212,
   "minSdk": 29,
-  "publishedAt": "2026-12-31T06:34:50Z",
-  "releaseNotes": "OFF 후 바로 ON 시 정리·adbd 종료 대기 및 큐잉, 단계별 제한 시간 분리, Shizuku 바인딩·권한 요청 안정화, 개발자 옵션 양방향 탐색·하이라이트 인텐트, 기본 부스트 폴백 복구"
+  "publishedAt": "2026-12-31T07:09:53Z",
+  "releaseNotes": "Wi-Fi 미연결 시 안내 카드와 Wi-Fi 연결 버튼, Wi-Fi 연결 시 전체 부스트 자동 전환, OFF 부분 원복 시 창 없음, 이미 페어링된 기기는 페어링 화면 생략, 무선 디버깅 화면 직접 열기"
 }
