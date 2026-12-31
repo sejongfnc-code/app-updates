@@ -1,8 +1,8 @@
 {
-  "versionCode": 2536,
-  "versionName": "61123.20.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.10/natube-61123.20.10.apk",
-  "sha256": "a40b9b38616c3419947e66335f5b25fca915dbdc751a442dea740c331884ea23",
-  "notes": "TV 전송 방식 전환: Cast TV에서 유튜브 앱으로 영상을 바로 열어 빠르게 재생합니다.",
-  "size": 14770693
+  "versionCode": 2537,
+  "versionName": "61123.20.11",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.11/natube-61123.20.11.apk",
+  "sha256": "b7788929df28f5ca749ed63d1d586e6c2366cd2fbf04fcb56a021810f17fd68a",
+  "notes": "TV ON을 누르면 기존 화면 안에서 스마트TV 패널이 열립니다. 이전/다음 영상, 추천 영상 대기열, TV 소리 조절을 넣었습니다.",
+  "size": 14770803
 }
