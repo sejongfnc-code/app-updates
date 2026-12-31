@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "61231.0.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v61231.0.1/myjarvis-61231.0.1.apk",
-  "sha256": "12e8b0d5aff4a01ea140aface17f9b643242ed24c76797c90c27faa80d71ecc1",
-  "notes": "대표님 맞춤형 최고 비서 자비스 61231.0.1 (전 폴더 학습 두뇌 + 폰 전체 조용한 학습·즉답 + 럭셔리 아이콘)"
+  "versionCode": 3,
+  "versionName": "70101.0.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.2/myjarvis-70101.0.2.apk",
+  "sha256": "22d4cabba1bde9422b1bf7022e4472f38bcc7970a8fd2fea06c4f7d93052544b",
+  "notes": "Android SQLite FTS4 호환 수정 및 실행 안정화"
 }
