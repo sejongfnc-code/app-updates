@@ -1,8 +1,8 @@
 {
-  "versionCode": 2542,
-  "versionName": "61123.20.16",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.16/natube-61123.20.16.apk",
-  "sha256": "51e081e89ac3248101d868967882506f13b32dd35985178e2be259599a6c84c7",
-  "notes": "TV 연결 시 초반 10초 분량만 먼저 받아 바로 재생하고, 시청 중 나머지를 백그라운드로 이어받습니다(호환 불가 시 기존 MP4 자동 전환).",
-  "size": 14821040
+  "versionCode": 2543,
+  "versionName": "61123.20.17",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.17/natube-61123.20.17.apk",
+  "sha256": "3504ecd37a98c2faed2e6c486a370a1cf9a9ff43b7ae5be2510cdd7200487322",
+  "notes": "TV 연결 중 폰이 백그라운드이거나 화면이 꺼져도 TV 재생이 멈추지 않게 유지하고, 폰 볼륨키로 TV 볼륨을 조절합니다. 업데이트 설치 창이 한 번에 뜨도록 개선했습니다.",
+  "size": 14821061
 }
