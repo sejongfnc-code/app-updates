@@ -1,8 +1,8 @@
 {
-  "versionCode": 2537,
-  "versionName": "61123.20.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.11/natube-61123.20.11.apk",
-  "sha256": "b7788929df28f5ca749ed63d1d586e6c2366cd2fbf04fcb56a021810f17fd68a",
-  "notes": "TV ON을 누르면 기존 화면 안에서 스마트TV 패널이 열립니다. 이전/다음 영상, 추천 영상 대기열, TV 소리 조절을 넣었습니다.",
-  "size": 14770803
+  "versionCode": 2538,
+  "versionName": "61123.20.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.12/natube-61123.20.12.apk",
+  "sha256": "82b26352289b7c280f52e56573a2aaee56f133432858bb277f009269da00ab3b",
+  "notes": "TV 캐스트 광고없는 단일 MP4 로컬 재생 전환(CC1AD845) 및 백그라운드 전환 시 별도 창/화면 사라짐 방지",
+  "size": 14787193
 }
