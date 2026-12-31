@@ -1,8 +1,8 @@
 {
-  "versionCode": 2538,
-  "versionName": "61123.20.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.12/natube-61123.20.12.apk",
-  "sha256": "82b26352289b7c280f52e56573a2aaee56f133432858bb277f009269da00ab3b",
-  "notes": "TV 캐스트 광고없는 단일 MP4 로컬 재생 전환(CC1AD845) 및 백그라운드 전환 시 별도 창/화면 사라짐 방지",
-  "size": 14787193
+  "versionCode": 2539,
+  "versionName": "61123.20.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.13/natube-61123.20.13.apk",
+  "sha256": "5437262160a419fb452bd47ea533e550dfb0f14ba53fde59af49661b948f3a18",
+  "notes": "TV 다음/이전 영상 튕김 수정(세션 유지), 한국어·원본 음성 우선, 1080p 화질 상향, 4스레드 병렬 다운로드+다음 영상 미리받기, 메인 홈 당겨서 새로고침 리셋",
+  "size": 14788261
 }
