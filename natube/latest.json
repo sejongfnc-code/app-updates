@@ -1,8 +1,8 @@
 {
-  "versionCode": 2549,
-  "versionName": "61123.20.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.23/natube-61123.20.23.apk",
-  "sha256": "93917558c37eff7153651ef44f610e5d2172b62eb44e8a611a33d6ec3d2f869f",
-  "notes": "와이파이에서 유튜브 봇 확인 차단이 감지되면 TV 연결은 와이파이에 유지한 채 유튜브 요청과 영상 다운로드만 폰 모바일 데이터(5G/LTE) IP로 자동 우회합니다.",
-  "size": 14837460
+  "versionCode": 2550,
+  "versionName": "61123.20.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.24/natube-61123.20.24.apk",
+  "sha256": "cfe3d1dc5c907a74183e76c3e65e03563de51b54b13cb087feb0fa86ef0f3205",
+  "notes": "모바일 데이터 IP 우회 시 기존 와이파이 봇토큰(poToken)·visitorData 캐시를 즉시 초기화하고 BotGuard 서버까지 모바일 IP로 통일해 영상을 새로 불러옵니다.",
+  "size": 14837472
 }
