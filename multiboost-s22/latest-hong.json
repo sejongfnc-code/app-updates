@@ -1,7 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.4-hong",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.4-hong/MultiBoost-S22-v1.7.4-hong.apk",
-  "sha256": "bd6f09b39476d95bd406a7dc15c9ca56870d75239b25f065abc2a96cf56a875a",
-  "size": 15484819
+  "packageName": "com.dotgee.multiboost",
+  "edition": "hong",
+  "versionCode": 25,
+  "versionName": "1.7.5-hong",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.5-hong/MultiBoost-S22-v1.7.5-hong.apk",
+  "sha256": "846a2b5af84ee8052d0bac79f44453acc95cd44b04711f3a3128cfa2445a5b32",
+  "sizeBytes": 15501201,
+  "minSdk": 29,
+  "publishedAt": "2026-12-31T06:34:50Z",
+  "releaseNotes": "OFF 후 바로 ON 시 정리·adbd 종료 대기 및 큐잉, 단계별 제한 시간 분리, Shizuku 바인딩·권한 요청 안정화, 개발자 옵션 양방향 탐색·하이라이트 인텐트, 기본 부스트 폴백 복구"
 }
