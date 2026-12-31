@@ -1,8 +1,8 @@
 {
-  "versionCode": 2532,
-  "versionName": "61123.20.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.6/natube-61123.20.6.apk",
-  "sha256": "5a25d8595dc1114aa0e97ea37ed4e697c337216cd56307e07d1744ac1b261a22",
-  "notes": "TV 전송 전면 수정: 유튜브 영상 원본 인증(UA/POST), 와이파이 IP 탐색, 삼성·LG DLNA 호환성 및 연결 상태 표시를 개선했습니다.",
-  "size": 14754290
+  "versionCode": 2533,
+  "versionName": "61123.20.7",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.7/natube-61123.20.7.apk",
+  "sha256": "32b06d4e2dc47dac8d7d0e287a7ae0c6206843633653289ca3660631365474c4",
+  "notes": "TV 전송(Cast IDLE/ERROR) 수정: 홍튜브 자체 유튜브 스트림 엔진(YoutubeHttpDataSource)과 정확한 Range/206 프록시로 TV 재생 호환성을 고쳤습니다.",
+  "size": 14754309
 }
