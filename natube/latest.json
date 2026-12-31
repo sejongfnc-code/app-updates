@@ -1,8 +1,8 @@
 {
-  "versionCode": 2546,
-  "versionName": "61123.20.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.20/natube-61123.20.20.apk",
-  "sha256": "620910581075fa471e8fd216234f7cb00544402546ed6260b2c617ba8739914f",
-  "notes": "메인창 아래 미니 플레이어의 X를 누르면 재생이 멈추고 창이 닫히며, 다시 저절로 열리지 않도록 수정했습니다.",
-  "size": 14837456
+  "versionCode": 2547,
+  "versionName": "61123.20.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.21/natube-61123.20.21.apk",
+  "sha256": "5695986d9e6e05aecc6fafb340bc313e4605f327a1de085cca620c23f856d27e",
+  "notes": "TV 실시간 스트리밍(HLS)에서 2~4MB 단위로 묶어 요청해 유튜브 403 차단을 막고, 중간에 오류가 나도 주소를 자동 갱신해 끝까지 이어받도록 수정했습니다.",
+  "size": 14837435
 }
