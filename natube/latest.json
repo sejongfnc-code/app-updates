@@ -1,8 +1,8 @@
 {
-  "versionCode": 2533,
-  "versionName": "61123.20.7",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.7/natube-61123.20.7.apk",
-  "sha256": "32b06d4e2dc47dac8d7d0e287a7ae0c6206843633653289ca3660631365474c4",
-  "notes": "TV 전송(Cast IDLE/ERROR) 수정: 홍튜브 자체 유튜브 스트림 엔진(YoutubeHttpDataSource)과 정확한 Range/206 프록시로 TV 재생 호환성을 고쳤습니다.",
-  "size": 14754309
+  "versionCode": 2534,
+  "versionName": "61123.20.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.8/natube-61123.20.8.apk",
+  "sha256": "3fd79b1b95bca06415332bb31ce3a29add5780c99cfb013df91ed269d641f68a",
+  "notes": "TV 전송 HLS 프록시 지원: 유튜브 HLS(.m3u8) 영상도 로컬 CORS 프록시로 TV에서 재생할 수 있도록 수정했습니다.",
+  "size": 14754295
 }
