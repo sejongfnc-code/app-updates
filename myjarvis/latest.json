@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "70101.0.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.2/myjarvis-70101.0.2.apk",
-  "sha256": "22d4cabba1bde9422b1bf7022e4472f38bcc7970a8fd2fea06c4f7d93052544b",
-  "notes": "Android SQLite FTS4 호환 수정 및 실행 안정화"
+  "versionCode": 4,
+  "versionName": "70101.0.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.3/myjarvis-70101.0.3.apk",
+  "sha256": "35dbe45f1cc867fcaa85418c6bb7c20ecf1e36195157e8f862670e1ff1111751",
+  "notes": "자비스 70101.0.3 — 상단 4칸 균등 탭 바, 1분 초기 학습 원탭 자동 실행, 동문서답 원천 차단, 무료 Gemini AI 연결 및 테스트"
 }
