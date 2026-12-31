@@ -1,12 +1,12 @@
 {
   "packageName": "com.dotgee.multiboost",
   "edition": "hong",
-  "versionCode": 29,
-  "versionName": "1.7.9-hong",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.7.9-hong/MultiBoost-S22-v1.7.9-hong.apk",
-  "sha256": "cd627ca05ff54534ec822ccc9131a9b7dfe5add2da00cd61e270e36caa3ef70a",
-  "sizeBytes": 15517593,
+  "versionCode": 30,
+  "versionName": "1.8.0-hong",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/multiboost-s22-v1.8.0-hong/MultiBoost-S22-v1.8.0-hong.apk",
+  "sha256": "1809443478d5288bad251107b2d78d81c4e97ad30e151f27ddd0f02941abfdde",
+  "sizeBytes": 15517590,
   "minSdk": 29,
-  "publishedAt": "2026-12-31T10:54:16Z",
-  "releaseNotes": "전체 부스트 성공 시 ON 버튼을 화면으로 가져와 번개를 표시하고, 첫 화면 프레임에 맞춰 소리·진동을 시작합니다."
+  "publishedAt": "2026-12-31T11:06:19Z",
+  "releaseNotes": "부스트 전환이 끝난 뒤 자동 업데이트 설치, 성공 전기 효과는 버튼 테두리를 감싸는 흰색 전기"
 }
