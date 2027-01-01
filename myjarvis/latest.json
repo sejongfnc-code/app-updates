@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "70101.2.5",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.5/jarvislink-70101.2.5.apk",
-  "sha256": "50bbae3cd6810d7e3e6e3e70b9489066325a081b4943a7cd0037d6f1bb16eed9",
-  "notes": "자비스링크 70101.2.5 — 메인 화면 오른쪽 '보고창'에서 연결·버전·작업·오류 기록 확인, 아라팀장 원격 지시(trigger_update)로 업데이트 실행, 설정의 웹훅 키 입력칸 붙여넣기 버튼 추가"
+  "versionCode": 9,
+  "versionName": "70101.2.6",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.6/jarvislink-70101.2.6.apk",
+  "sha256": "7ef5c50aeffc631ff76e3ae2da26d8074faf7f5303002981bf41e5e87ed3799c",
+  "notes": "자비스링크 70101.2.6 — 웹훅 키 입력칸을 안드로이드 기본 입력칸으로 변경, 붙여넣기 결과 안내, 붙여넣고 바로 연결 버튼 추가"
 }
