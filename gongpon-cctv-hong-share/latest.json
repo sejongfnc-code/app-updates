@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "61024.29.11",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.11/gongpon-cctv-hong-share-61024.29.11-vc66.apk",
-  "sha256": "ab0775f25c7ad027d39d8834e746cb15110afd07b89e8e0b89f0e02222968c07",
-  "size": 43371403,
-  "sizeBytes": 43371403,
-  "notes": "알림을 누르면 새 사람 움직임 영상이 열리고, 움직임 기록 목록에 새 감지가 바로 표시됩니다"
+  "versionCode": 68,
+  "versionName": "61024.29.12",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.12/gongpon-cctv-hong-share-61024.29.12-vc68.apk",
+  "sha256": "50ce7df3ec8d12125b73a500524a29b4b8329f2225586c0d35942b0f0c214c23",
+  "size": 43370059,
+  "sizeBytes": 43370059,
+  "notes": "알림 제목이 카메라 이름부터 표시됩니다 (예: 집폰 - 움직임, 집폰 - 사람)"
 }
