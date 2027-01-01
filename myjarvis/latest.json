@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "70101.2.20",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.20/jarvislink-70101.2.20.apk",
-  "sha256": "d123329d43eb10722a5c48d5820132ac41cb967cdb5a7eded954342f5588f3ef",
-  "notes": "밝고 단정한 라이트 테마 전면 재설계(중복 칩 제거·채팅창 최대화), 1회 학습 발음 교정 사전(계지역·계지 옆·계지영→개지엽), 카톡 실제 입력·검증·전송 및 도구 호출 6회 확장, 카톡↔문자 채널 혼용 코드 차단, 업데이트 직후 음성 인식 오류 반복 근본 수정"
+  "versionCode": 24,
+  "versionName": "70101.2.21",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.21/jarvislink-70101.2.21.apk",
+  "sha256": "d5db40ed134171230883a98680e00984a8d881d79c123945f8cc559f6e4199bc",
+  "notes": "카톡 검색창 이름 입력 근본 수정(상단 검색창 범용 탐색·입력 검증·붙여넣기 폴백·IME_ENTER), 검색창 아래 결과 행만 클릭, 단계별 실패 진단과 화면 UI 트리 요약"
 }
