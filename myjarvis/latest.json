@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "70101.2.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.4/jarvislink-70101.2.4.apk",
-  "sha256": "1c347a1aefadcce86e7f2c57f7103a796920e2f34e04f053abbfa23ed3ab9ddd",
-  "notes": "자비스링크 70101.2.4 — 설치 권한 허용 후 업데이트가 이어지지 않던 문제 수정, 앱 화면에서 설치 창 직접 실행, 설정에 '지금 업데이트 확인' 추가"
+  "versionCode": 8,
+  "versionName": "70101.2.5",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.5/jarvislink-70101.2.5.apk",
+  "sha256": "50bbae3cd6810d7e3e6e3e70b9489066325a081b4943a7cd0037d6f1bb16eed9",
+  "notes": "자비스링크 70101.2.5 — 메인 화면 오른쪽 '보고창'에서 연결·버전·작업·오류 기록 확인, 아라팀장 원격 지시(trigger_update)로 업데이트 실행, 설정의 웹훅 키 입력칸 붙여넣기 버튼 추가"
 }
