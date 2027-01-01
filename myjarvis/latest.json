@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "70101.2.25",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.25/jarvislink-70101.2.25.apk",
-  "sha256": "42416f2228f66c818ea8d44a99ce8f22660bb4e2501c7c328faf5e54823f0ce2",
-  "notes": "Gemini 모델 HTTP 400(thinkingBudget=0) 제거, flash-lite 3종 폴백, 1순위 일시 오류 재시도 및 오류 진단 강화",
-  "sizeBytes": 1736500
+  "versionCode": 29,
+  "versionName": "70101.2.26",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.26/jarvislink-70101.2.26.apk",
+  "sha256": "c087dc88b4cce91375dd0d8e2751a2ceff5e0487ccb0a22fbc9da2cb925ee603",
+  "notes": "대용량 동영상 폰 자동 압축(720p/480p) + 1.8MB 스트리밍 분할 업로드(최대 100MB) + PC 원본 병합",
+  "sizeBytes": 2308593
 }
