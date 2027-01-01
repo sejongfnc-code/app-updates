@@ -1,8 +1,8 @@
 {
-  "versionCode": 2551,
-  "versionName": "61123.21.0",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.21.0/natube-61123.21.0.apk",
-  "sha256": "9e46b0b0bdbadebc9c28d6bfeead4d5bb0c582c01c4a91b8ed3dffdccd02f1c3",
-  "notes": "TV 연결 중 폰 화면에 지금 나오는 영상 제목·썸네일 표시, 다음/이전 영상 시 바로 갱신",
-  "size": 14437603
+  "versionCode": 2552,
+  "versionName": "61123.21.1",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.21.1/natube-61123.21.1.apk",
+  "sha256": "2e35876589f183970ded63e511429dce9ed8d5b84b2850bdadaab23268720866",
+  "notes": "TV 연결 리모컨 창이 버튼 누를 때 움직이지 않게 고정, 알림창 TV 미디어 카드에서 영상 전환 시 제목·재생 상태 즉시 갱신",
+  "size": 14437580
 }
