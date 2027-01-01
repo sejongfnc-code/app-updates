@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "70101.2.6",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.6/jarvislink-70101.2.6.apk",
-  "sha256": "7ef5c50aeffc631ff76e3ae2da26d8074faf7f5303002981bf41e5e87ed3799c",
-  "notes": "자비스링크 70101.2.6 — 웹훅 키 입력칸을 안드로이드 기본 입력칸으로 변경, 붙여넣기 결과 안내, 붙여넣고 바로 연결 버튼 추가"
+  "versionCode": 11,
+  "versionName": "70101.2.8",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.8/jarvislink-70101.2.8.apk",
+  "sha256": "193e239368eeabf14e0c9b0066c2e39073b49aa91f3e9e3b1377ad234c9057b8",
+  "notes": "자비스링크 70101.2.8 — 아라팀장 직통 채팅, 무전기 음성 모드(말하면 바로 전송·답장 자동 음성), 더 크고 편한 채팅창"
 }
