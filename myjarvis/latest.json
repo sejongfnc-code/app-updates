@@ -1,7 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "70101.2.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.24/jarvislink-70101.2.24.apk",
-  "sha256": "f6fcfa026d149b9c5e1e10f556f16e387b479b1284cde8e3716787ae505d0a16",
-  "notes": "카톡 8초 스플래시 스마트 대기·채팅 탭 강제 전환(지금/쇼츠 탭 검색 차단), 아라팀장 방 동영상 전송, 스마트 폴링 및 제미나이 첫 응답 속도 개선"
+  "versionCode": 28,
+  "versionName": "70101.2.25",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.25/jarvislink-70101.2.25.apk",
+  "sha256": "42416f2228f66c818ea8d44a99ce8f22660bb4e2501c7c328faf5e54823f0ce2",
+  "notes": "Gemini 모델 HTTP 400(thinkingBudget=0) 제거, flash-lite 3종 폴백, 1순위 일시 오류 재시도 및 오류 진단 강화",
+  "sizeBytes": 1736500
 }
