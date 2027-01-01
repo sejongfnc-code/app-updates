@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "70101.2.8",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.8/jarvislink-70101.2.8.apk",
-  "sha256": "193e239368eeabf14e0c9b0066c2e39073b49aa91f3e9e3b1377ad234c9057b8",
-  "notes": "자비스링크 70101.2.8 — 아라팀장 직통 채팅, 무전기 음성 모드(말하면 바로 전송·답장 자동 음성), 더 크고 편한 채팅창"
+  "versionCode": 12,
+  "versionName": "70101.2.9",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.9/jarvislink-70101.2.9.apk",
+  "sha256": "ce9ae72ceffc76f77e8b77adca541049e53d58a29251a2a86e06462ed86755c3",
+  "notes": "답장 음성 기본 속도를 1.5배속으로 높이고, 설정에서 1.0~2.0배속 조절 및 원격 속도 변경을 지원합니다."
 }
