@@ -1,8 +1,8 @@
 {
-  "versionCode": 2550,
-  "versionName": "61123.20.24",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.20.24/natube-61123.20.24.apk",
-  "sha256": "cfe3d1dc5c907a74183e76c3e65e03563de51b54b13cb087feb0fa86ef0f3205",
-  "notes": "모바일 데이터 IP 우회 시 기존 와이파이 봇토큰(poToken)·visitorData 캐시를 즉시 초기화하고 BotGuard 서버까지 모바일 IP로 통일해 영상을 새로 불러옵니다.",
-  "size": 14837472
+  "versionCode": 2551,
+  "versionName": "61123.21.0",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.21.0/natube-61123.21.0.apk",
+  "sha256": "9e46b0b0bdbadebc9c28d6bfeead4d5bb0c582c01c4a91b8ed3dffdccd02f1c3",
+  "notes": "TV 연결 중 폰 화면에 지금 나오는 영상 제목·썸네일 표시, 다음/이전 영상 시 바로 갱신",
+  "size": 14437603
 }
