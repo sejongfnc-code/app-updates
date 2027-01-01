@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "70101.2.23",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.23/jarvislink-70101.2.23.apk",
-  "sha256": "c3e6251931d8dc294daec1d80f465dccbf4a11b9f265cd6c0e56fc8ce5f0edcc",
-  "notes": "카톡 검색 결과 행 진입 수정: 검색 결과의 상대방 행을 실제로 눌러 대화방에 들어가고, 클릭으로 안 넘어가면 좌표 직접 터치. 이미 검색된 결과가 보이면 검색창을 다시 누르지 않고 결과 행으로 바로 진입"
+  "versionCode": 27,
+  "versionName": "70101.2.24",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.24/jarvislink-70101.2.24.apk",
+  "sha256": "f6fcfa026d149b9c5e1e10f556f16e387b479b1284cde8e3716787ae505d0a16",
+  "notes": "카톡 8초 스플래시 스마트 대기·채팅 탭 강제 전환(지금/쇼츠 탭 검색 차단), 아라팀장 방 동영상 전송, 스마트 폴링 및 제미나이 첫 응답 속도 개선"
 }
