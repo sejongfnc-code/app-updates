@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "70101.2.18",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.18/jarvislink-70101.2.18.apk",
-  "sha256": "4fc5a1bb2c4c244d2cf9eeac52f6e1f5035ff57abc63a4fbba690cbd3225578e",
-  "notes": "티키타카 띵띵 알림음 제거, 커스텀 소리 트리거(3회 녹음), 한글 유사 발음 매칭, 카톡 방 자동 검색·입력, 구글 포토 검색 연동"
+  "versionCode": 22,
+  "versionName": "70101.2.19",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.19/jarvislink-70101.2.19.apk",
+  "sha256": "6866e56154bdebd95b73c456a0b706ef1245ccb9fcc59c3f1e759ff59aff6d37",
+  "notes": "아라 목소리 100~1000%(10배) 연속 볼륨 게이지, 내 말풍선 전용 재전송·취소 버튼, 아라방 지연 0초 즉시 읽기 + ntfy 초저지연 복구, 아라방 티키타카 자동 꺼짐 방지, 카톡 유사 발음 검색·대화방 입력 강화"
 }
