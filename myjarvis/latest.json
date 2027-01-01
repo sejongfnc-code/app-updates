@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "70101.2.3",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.3/jarvislink-70101.2.3.apk",
-  "sha256": "ffbbb79c0a9ada72847caed7c72473ea68b6adea3843d3829759fadb500fb194",
-  "notes": "자비스링크 70101.2.3 — 아라팀장 웹훅 Bearer 인증으로 HTTP 401 오류 수정, 설정의 아라팀장 웹훅 키에서 저장 후 자동 연결 및 등록"
+  "versionCode": 7,
+  "versionName": "70101.2.4",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.4/jarvislink-70101.2.4.apk",
+  "sha256": "1c347a1aefadcce86e7f2c57f7103a796920e2f34e04f053abbfa23ed3ab9ddd",
+  "notes": "자비스링크 70101.2.4 — 설치 권한 허용 후 업데이트가 이어지지 않던 문제 수정, 앱 화면에서 설치 창 직접 실행, 설정에 '지금 업데이트 확인' 추가"
 }
