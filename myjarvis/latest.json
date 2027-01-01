@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "70101.2.13",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.13/jarvislink-70101.2.13.apk",
-  "sha256": "5214c717773958d65ccce65710bbfb0a1e566dfa5ae7ee224890a5953364c784",
-  "notes": "카톡 알림·문자·통화·일정 및 원격 명령 결과가 코드(JSON)로 보이지 않고 읽기 편한 한글로 표시되도록 수정했습니다. 카톡 알림에 포함된 사진을 미리보기로 표시합니다. 자비스 단독 모드의 답변은 글자로만 표시하고, 아라팀장의 답장은 음성 설정에 따라 읽어 줍니다. 두 모드 모두 자동 이어듣기가 더 안정적으로 계속되도록 수정했습니다."
+  "versionCode": 17,
+  "versionName": "70101.2.14",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.14/jarvislink-70101.2.14.apk",
+  "sha256": "3043205fc4ef980536a78836192f249dc81dc211da216525ff58e20ec0299b43",
+  "notes": "일반 공간 갤러리에서 최신 사업자등록증 등 서류 사진을 AI로 찾아 보여 주고, 통화 녹음·사진 파일을 제 컴퓨터(아라팀장)로 바로 전송하는 기능을 추가했습니다. 보안폴더는 기존대로 완전 차단됩니다. 자비스 화면이 켜져 있는 동안 화면 꺼짐 방지. 채팅창 이미지 불러오기로 사진 속 글자를 읽고 요약합니다."
 }
