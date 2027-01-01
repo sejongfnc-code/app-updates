@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "70101.2.19",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.19/jarvislink-70101.2.19.apk",
-  "sha256": "6866e56154bdebd95b73c456a0b706ef1245ccb9fcc59c3f1e759ff59aff6d37",
-  "notes": "아라 목소리 100~1000%(10배) 연속 볼륨 게이지, 내 말풍선 전용 재전송·취소 버튼, 아라방 지연 0초 즉시 읽기 + ntfy 초저지연 복구, 아라방 티키타카 자동 꺼짐 방지, 카톡 유사 발음 검색·대화방 입력 강화"
+  "versionCode": 23,
+  "versionName": "70101.2.20",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.20/jarvislink-70101.2.20.apk",
+  "sha256": "d123329d43eb10722a5c48d5820132ac41cb967cdb5a7eded954342f5588f3ef",
+  "notes": "밝고 단정한 라이트 테마 전면 재설계(중복 칩 제거·채팅창 최대화), 1회 학습 발음 교정 사전(계지역·계지 옆·계지영→개지엽), 카톡 실제 입력·검증·전송 및 도구 호출 6회 확장, 카톡↔문자 채널 혼용 코드 차단, 업데이트 직후 음성 인식 오류 반복 근본 수정"
 }
