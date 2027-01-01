@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "70101.2.15",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.15/jarvislink-70101.2.15.apk",
-  "sha256": "68846fe83d2b0d0ae23daed15dd3fae3e8aa72fe6639f06a84e49698998e1b0f",
-  "notes": "자비스 단독 100% 텍스트 전용(무음) 및 아라팀장 대화만 음성 출력, 티키타카(연속 음성 대화) 기본 ON·오디오 포커스 해제·마이크 자동 복구·중간 끊김 방지, 응답 속도 및 Gemini TTS 1.8초 초저지연 폴백 개선."
+  "versionCode": 19,
+  "versionName": "70101.2.16",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.16/jarvislink-70101.2.16.apk",
+  "sha256": "c6ea2510d38fba8da3d5d11f06309ad180c999650a31b74e2b2ce3affc29eed8",
+  "notes": "아라팀장 목소리만 앱 안에서 개별 증폭(기본 170%, 폰 볼륨·유튜브 소리 유지), 자비스 방과 아라팀장 방 분리(🤖 자비스 | 🎙️ 아라팀장 | ⚡ 기능 탭), 초저지연 모델 우선·타임아웃 단축·25초 자동 취소와 중지 버튼, 사진 선택기 개선과 갤러리 서류 검색 최적화."
 }
