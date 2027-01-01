@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "70101.0.4",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.0.4/myjarvis-70101.0.4.apk",
-  "sha256": "e906c42e28e288db08b0f9f43efe87e3c579d974b0ddfe9c57eee8ae846961f5",
-  "notes": "자비스 70101.0.4 — 첫 화면·폰 학습 탭에 제한된 설정 3단계 세트 버튼(1 접근성 설정 열기 → 2 앱 정보 열기 → 3 카톡·알림 접근 켜기 → 4 학습), 자동 업데이트 설치 창 표시 수정, 업데이트 확인 캐시 방지"
+  "versionCode": 6,
+  "versionName": "70101.2.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.3/jarvislink-70101.2.3.apk",
+  "sha256": "ffbbb79c0a9ada72847caed7c72473ea68b6adea3843d3829759fadb500fb194",
+  "notes": "자비스링크 70101.2.3 — 아라팀장 웹훅 Bearer 인증으로 HTTP 401 오류 수정, 설정의 아라팀장 웹훅 키에서 저장 후 자동 연결 및 등록"
 }
