@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "70101.2.22",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.22/jarvislink-70101.2.22.apk",
-  "sha256": "ec666fbe56bc09839721913a1d8915a02eb16628c6fc3221ef82afbfd8dd823f",
-  "notes": "인터페이스 색상 6종(블루·에메랄드·바이올렛·오렌지·로즈·블랙) 선택과 화면 모드(라이트/다크/시스템) 추가. 설정 상단 🎨 화면 테마 & 색상 카드에서 탭 즉시 반영, 영구 저장"
+  "versionCode": 26,
+  "versionName": "70101.2.23",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.23/jarvislink-70101.2.23.apk",
+  "sha256": "c3e6251931d8dc294daec1d80f465dccbf4a11b9f265cd6c0e56fc8ce5f0edcc",
+  "notes": "카톡 검색 결과 행 진입 수정: 검색 결과의 상대방 행을 실제로 눌러 대화방에 들어가고, 클릭으로 안 넘어가면 좌표 직접 터치. 이미 검색된 결과가 보이면 검색창을 다시 누르지 않고 결과 행으로 바로 진입"
 }
