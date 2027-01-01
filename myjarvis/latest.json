@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "70101.2.17",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.17/jarvislink-70101.2.17.apk",
-  "sha256": "5911dbd3d739396846f8f53b29886e632ee99912594384b95af5d45d0040ab35",
-  "notes": "최근 카메라·갤러리 사진 조회 수정: 일반 공간 갤러리 사진을 바로 찾아 미리보기와 갤러리 열기로 보여 줌(보안폴더만 영구 차단), 최근 사진 빠른 조회와 전체 갤러리 검색, 사진 권한이 없으면 권한 창 바로 표시, 기능 탭에 최근 카메라 사진 보기·전체 갤러리 검색 버튼 추가."
+  "versionCode": 21,
+  "versionName": "70101.2.18",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.18/jarvislink-70101.2.18.apk",
+  "sha256": "4fc5a1bb2c4c244d2cf9eeac52f6e1f5035ff57abc63a4fbba690cbd3225578e",
+  "notes": "티키타카 띵띵 알림음 제거, 커스텀 소리 트리거(3회 녹음), 한글 유사 발음 매칭, 카톡 방 자동 검색·입력, 구글 포토 검색 연동"
 }
