@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "70101.2.9",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.9/jarvislink-70101.2.9.apk",
-  "sha256": "ce9ae72ceffc76f77e8b77adca541049e53d58a29251a2a86e06462ed86755c3",
-  "notes": "답장 음성 기본 속도를 1.5배속으로 높이고, 설정에서 1.0~2.0배속 조절 및 원격 속도 변경을 지원합니다."
+  "versionCode": 13,
+  "versionName": "70101.2.10",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.10/jarvislink-70101.2.10.apk",
+  "sha256": "c4502d92aabc3ac656d9640191428dc722e21d2063ed08699cc392f11ebdb283",
+  "notes": "제미나이 자연스러운 한국어 AI 음성(1.5배속 지원·목소리 선택·미리듣기)과 고품질 구글 한국어 음성 자동 폴백을 추가했습니다."
 }
