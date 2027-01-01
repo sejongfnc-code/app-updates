@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "70101.2.12",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.12/jarvislink-70101.2.12.apk",
-  "sha256": "42d0c447859950f760b6c5f017896d07a721cb88730a29f5078211a185f3d1f8",
-  "notes": "자비스 단독 기본 모드 + 자동 이어듣기(티키타카) + 폰 기능 전체 유지. 자비스 단독 모드를 기본으로 전환해 아라팀장과 완전히 별개 존재로 움직이도록 분리하고, 아라팀장의 폰 명령 요청 시 자비스가 폰에서 처리해 보고하는 협업 구조를 정리했습니다. 자비스의 음성 답변이 끝나면 마이크가 자동으로 다시 켜지고, 대화창과 기능 화면 상단에 큰 대화·기능 탭을 고정했습니다."
+  "versionCode": 16,
+  "versionName": "70101.2.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.13/jarvislink-70101.2.13.apk",
+  "sha256": "5214c717773958d65ccce65710bbfb0a1e566dfa5ae7ee224890a5953364c784",
+  "notes": "카톡 알림·문자·통화·일정 및 원격 명령 결과가 코드(JSON)로 보이지 않고 읽기 편한 한글로 표시되도록 수정했습니다. 카톡 알림에 포함된 사진을 미리보기로 표시합니다. 자비스 단독 모드의 답변은 글자로만 표시하고, 아라팀장의 답장은 음성 설정에 따라 읽어 줍니다. 두 모드 모두 자동 이어듣기가 더 안정적으로 계속되도록 수정했습니다."
 }
