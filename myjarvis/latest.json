@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "70101.2.14",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.14/jarvislink-70101.2.14.apk",
-  "sha256": "3043205fc4ef980536a78836192f249dc81dc211da216525ff58e20ec0299b43",
-  "notes": "일반 공간 갤러리에서 최신 사업자등록증 등 서류 사진을 AI로 찾아 보여 주고, 통화 녹음·사진 파일을 제 컴퓨터(아라팀장)로 바로 전송하는 기능을 추가했습니다. 보안폴더는 기존대로 완전 차단됩니다. 자비스 화면이 켜져 있는 동안 화면 꺼짐 방지. 채팅창 이미지 불러오기로 사진 속 글자를 읽고 요약합니다."
+  "versionCode": 18,
+  "versionName": "70101.2.15",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.15/jarvislink-70101.2.15.apk",
+  "sha256": "68846fe83d2b0d0ae23daed15dd3fae3e8aa72fe6639f06a84e49698998e1b0f",
+  "notes": "자비스 단독 100% 텍스트 전용(무음) 및 아라팀장 대화만 음성 출력, 티키타카(연속 음성 대화) 기본 ON·오디오 포커스 해제·마이크 자동 복구·중간 끊김 방지, 응답 속도 및 Gemini TTS 1.8초 초저지연 폴백 개선."
 }
