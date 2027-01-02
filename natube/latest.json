@@ -1,8 +1,8 @@
 {
-  "versionCode": 2553,
-  "versionName": "61123.21.2",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.21.2/natube-61123.21.2.apk",
-  "sha256": "d0e97bf378f15b698863255e6cdc8303dfe57fa5bc3a97a5ffec57dce27ffa7b",
-  "notes": "TV 연결 리모컨 15초 앞뒤 이동 수정, TV 다음 영상: 관련 영상 중 안 본 영상 재생",
-  "size": 14453977
+  "versionCode": 2554,
+  "versionName": "61123.21.3",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/natube-v61123.21.3/natube-61123.21.3.apk",
+  "sha256": "b2df8a57a85f9e8acb4d555e8152c0772e64bc3ade9ad4ff7862ef6e3d35e73c",
+  "notes": "TV 일시정지 후 저절로 다시 재생되는 문제 수정",
+  "size": 14453978
 }
