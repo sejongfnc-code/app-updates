@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "70101.2.30",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.30/jarvislink-70101.2.30.apk",
-  "sha256": "11ac4bc02025ab686ce29738b72d4dd2c8865cc74353fe9559189fdb8f0115e0",
-  "notes": "이미지·영상 최대 300MB 양방향 전송 및 앱 내 보기·저장 기능 추가 + 나를 부르는 자유 호칭 설정 추가",
+  "versionCode": 34,
+  "versionName": "70101.2.31",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.31/jarvislink-70101.2.31.apk",
+  "sha256": "0eb91dca5341f11f6035dae4a48f9b39652e6aeea38fcbea1bd39ce22ac93c16",
+  "notes": "더블탭 따봉(👍) 칭찬 학습 기능 + 자비스/아라팀장/기능 탭을 입력창 바로 위로 이동",
   "sizeBytes": 2756929
 }
