@@ -1,8 +1,8 @@
 {
-  "versionCode": 136,
-  "versionName": "61111.18.40",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.40/mycatphonehong-61111.18.40.apk",
-  "sha256": "67db0e517e629d4de819bbaa597b52221a79b667e6d884b358419b368c039e59",
-  "notes": "냥폰 알림 소리를 짧은 고양이 '먀~' 소리로 바꿨어요. 영상통화 벨소리는 그대로예요.",
-  "size": 47940860
+  "versionCode": 137,
+  "versionName": "61111.18.41",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.41/mycatphonehong-61111.18.41.apk",
+  "sha256": "2412ab80bcd07ef45a4456ffb3aaaddb6605f771548b57ca8ce4471d0e8d06a7",
+  "notes": "기록 표시 정리: 놀이 중 20초 미달 대기가 '게임 중'으로 묶이던 것을 '20초 미달 대기'로 따로 세요. 감지 시청 시간은 고양이가 카메라에 실제로 보일 때만 쌓여요. 고양이가 보였는데 통화 없이 놀이가 끝나면 최장 연속 감지 시간과 통화가 안 걸린 이유를 한 줄 남겨요. 자동 통화 기준 20초는 그대로예요.",
+  "size": 47940857
 }
