@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "70101.2.31",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.31/jarvislink-70101.2.31.apk",
-  "sha256": "0eb91dca5341f11f6035dae4a48f9b39652e6aeea38fcbea1bd39ce22ac93c16",
-  "notes": "더블탭 따봉(👍) 칭찬 학습 기능 + 자비스/아라팀장/기능 탭을 입력창 바로 위로 이동",
-  "sizeBytes": 2756929
+  "versionCode": 35,
+  "versionName": "70101.2.32",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.32/jarvislink-70101.2.32.apk",
+  "sha256": "bd62d18d74a71584922f66b365a4ae50b022dd2373a774266b977169cea36dcb",
+  "notes": "아라팀장 목소리 4종(Aoede·Kore·Puck·Charon)을 AI 음성과 기기 음성 모두에서 확실히 구분되게 수정했습니다. 기본 목소리는 귀엽고 밝은 여성 Aoede이며, 미리 듣기와 일상 대화에 다정한 말투를 적용했습니다. 라이트·다크 모드 색상에 골드, 레드, 민트, 핑크, 스카이를 추가해 총 11가지 색상을 사용할 수 있습니다.",
+  "sizeBytes": 2773309
 }
