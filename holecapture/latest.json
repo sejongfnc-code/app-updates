@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "61212.0.40",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.40/holecapture-61212.0.40.apk",
-  "sha256": "cccee98e055b9212fb78229f4f36e2a525f2a4f1a692411d789b964c1d156f6e",
-  "notes": "캡쳐 안에 잘라낼 수 있는 네모난 사진이 없으면(글·문서·채팅·설정 화면, 화면 전체를 채운 사진 등) 정리하지 않고 원본만 저장",
-  "size": 43385026
+  "versionCode": 41,
+  "versionName": "61212.0.41",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/holecapture-v61212.0.41/holecapture-61212.0.41.apk",
+  "sha256": "852029785309f97843ead7aeaa39e8f3e746488f9622cc774b06a66c85a36eeb",
+  "notes": "이미지 안에 경계가 뚜렷한 하나의 큰 네모 사진 칸이 있을 때만 정리하고, 홈 화면·아이콘 격자·위젯·글 화면 등은 정리하지 않고 원본만 저장",
+  "size": 43401414
 }
