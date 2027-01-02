@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "61024.29.10",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.10/gongpon-cctv-hong-share-61024.29.10-vc65.apk",
-  "sha256": "e16cde92746c2ad9b3e28d54227335e4f724c648c874a0a56e436f2c947205d7",
-  "size": 43371399,
-  "sizeBytes": 43371399,
-  "notes": "실시간 영상 연결 안정화"
+  "versionCode": 69,
+  "versionName": "61024.29.13",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/gongpon-cctv-hong-share-v61024.29.13/gongpon-cctv-hong-share-61024.29.13-vc69.apk",
+  "sha256": "9fc7b2d70dd489d854eba529fb410ecb3897b4e1e35bd9caed5a5b7b859ab06d",
+  "size": 43370059,
+  "sizeBytes": 43370059,
+  "notes": "카메라가 켜질 때 꺼지던 문제를 고치고, 뷰어폰 실시간 보기는 백그라운드 1분 뒤 끊습니다"
 }
