@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "70101.2.29",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.29/jarvislink-70101.2.29.apk",
-  "sha256": "229da783d912c54955855fd60b17d52955bf78e3686cd52382b594230e294cb0",
-  "notes": "골드 Z 코어 새 아이콘 적용 + 카톡 실행 건너뛰기 버그 수정 + 아라팀장·자비스 티키타카 ON/OFF 분리",
-  "sizeBytes": 2724157
+  "versionCode": 33,
+  "versionName": "70101.2.30",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.30/jarvislink-70101.2.30.apk",
+  "sha256": "11ac4bc02025ab686ce29738b72d4dd2c8865cc74353fe9559189fdb8f0115e0",
+  "notes": "이미지·영상 최대 300MB 양방향 전송 및 앱 내 보기·저장 기능 추가 + 나를 부르는 자유 호칭 설정 추가",
+  "sizeBytes": 2756929
 }
