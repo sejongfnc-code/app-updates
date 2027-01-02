@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "70101.2.26",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.26/jarvislink-70101.2.26.apk",
-  "sha256": "c087dc88b4cce91375dd0d8e2751a2ceff5e0487ccb0a22fbc9da2cb925ee603",
-  "notes": "대용량 동영상 폰 자동 압축(720p/480p) + 1.8MB 스트리밍 분할 업로드(최대 100MB) + PC 원본 병합",
+  "versionCode": 30,
+  "versionName": "70101.2.27",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.27/jarvislink-70101.2.27.apk",
+  "sha256": "a22bf7319eba8f49d3ee9938bd182601054fe806a85ab90b4077ac60a188614b",
+  "notes": "동영상 분할 전송 안정화(429 백오프·청크 후 서명·HDR 10bit SDR 톤매핑·실패 진단 로그)",
   "sizeBytes": 2308593
 }
