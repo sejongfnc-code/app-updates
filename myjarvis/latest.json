@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "70101.2.27",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.27/jarvislink-70101.2.27.apk",
-  "sha256": "a22bf7319eba8f49d3ee9938bd182601054fe806a85ab90b4077ac60a188614b",
-  "notes": "동영상 분할 전송 안정화(429 백오프·청크 후 서명·HDR 10bit SDR 톤매핑·실패 진단 로그)",
+  "versionCode": 31,
+  "versionName": "70101.2.28",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.28/jarvislink-70101.2.28.apk",
+  "sha256": "50f69982e0c4c36dbff67df40576da0c00f86687b2d74d443586c9ac1417a906",
+  "notes": "카카오톡 열린 창 메인 리셋·답글 폴백 및 한국어 음성인식 N-best·호칭(아라야)·일상어(말귀/개지엽) 보정",
   "sizeBytes": 2308593
 }
