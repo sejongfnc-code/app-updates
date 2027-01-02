@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "61111.18.41",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.41/mycatphonehong-61111.18.41.apk",
-  "sha256": "2412ab80bcd07ef45a4456ffb3aaaddb6605f771548b57ca8ce4471d0e8d06a7",
-  "notes": "기록 표시 정리: 놀이 중 20초 미달 대기가 '게임 중'으로 묶이던 것을 '20초 미달 대기'로 따로 세요. 감지 시청 시간은 고양이가 카메라에 실제로 보일 때만 쌓여요. 고양이가 보였는데 통화 없이 놀이가 끝나면 최장 연속 감지 시간과 통화가 안 걸린 이유를 한 줄 남겨요. 자동 통화 기준 20초는 그대로예요.",
-  "size": 47940857
+  "versionCode": 138,
+  "versionName": "61111.18.42",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/mycatphonehong-v61111.18.42/mycatphonehong-61111.18.42.apk",
+  "sha256": "14e32f8bd9c4c82e5bf503e7a39dcf4b5cfa88205c019073ba14680696f60469",
+  "notes": "냥폰 자동 영상통화 기준을 고양이 감지 35% 이상 20초에서 15초로 줄였어요. 중간 10초 끊김 허용과 발신 직전 4초 확인은 그대로예요. 진단 기록 문구도 15초 기준으로 맞췄어요.",
+  "size": 47940878
 }
