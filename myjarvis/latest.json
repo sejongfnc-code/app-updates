@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "70101.2.28",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.28/jarvislink-70101.2.28.apk",
-  "sha256": "50f69982e0c4c36dbff67df40576da0c00f86687b2d74d443586c9ac1417a906",
-  "notes": "카카오톡 열린 창 메인 리셋·답글 폴백 및 한국어 음성인식 N-best·호칭(아라야)·일상어(말귀/개지엽) 보정",
-  "sizeBytes": 2308593
+  "versionCode": 32,
+  "versionName": "70101.2.29",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/myjarvis-v70101.2.29/jarvislink-70101.2.29.apk",
+  "sha256": "229da783d912c54955855fd60b17d52955bf78e3686cd52382b594230e294cb0",
+  "notes": "골드 Z 코어 새 아이콘 적용 + 카톡 실행 건너뛰기 버그 수정 + 아라팀장·자비스 티키타카 ON/OFF 분리",
+  "sizeBytes": 2724157
 }
