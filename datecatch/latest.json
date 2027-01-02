@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "61212.3.1",
-  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.3.1/datecatch-61212.3.1.apk",
-  "sha256": "c1a0873330b65e61e75096582e65f0585ff4641ece208e9abf7f8ea45f7a1a83",
-  "notes": "배송·택배 안내 문자는 일정으로 띄우지 않아요. 14시~16시처럼 범위로 적힌 시간은 시작 시간의 일정 하나로 잡아요. 한 글에서 나온 일정 중 하나를 취소하면 같은 글의 나머지 일정도 함께 취소되고 알림과 3분 재알림이 멈춰요.",
-  "size": 8508791
+  "versionCode": 38,
+  "versionName": "61212.3.2",
+  "apkUrl": "https://github.com/sejongfnc-code/app-updates/releases/download/datecatch-v61212.3.2/datecatch-61212.3.2.apk",
+  "sha256": "1cd40ad6dd6bc1590fcc4aa47d77a42517dc5fd8de8607f03ec41ed2567cc37d",
+  "notes": "통화 후 질문과 일정 후보 알림·화면 카드에 출처를 표시해요. 통화내역, 카톡, 문자, 파트너센터, 직접 추가한 앱에 따라 다른 문구가 나와요.",
+  "size": 8508971
 }
